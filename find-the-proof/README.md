@@ -54,6 +54,17 @@ The existing variants were kept unchanged. Each replaces one CV in its original 
 
 BM25 fell on average in both examples. Both DevOps keyword passes became screened out after rewording. Retrieval followed the corresponding sentence for 15/24 DevOps requirements and 17/21 HR requirements; it did not stay stable on every requirement.
 
+## What we measured
+
+| Test | Measured result | Sample size |
+|---|---|---|
+| Test A: reworded | DevOps keyword passes: 2 of 3 to 0 of 3. Corresponding quotes: 32 of 45 requirements. | 6 CV variants; 24 DevOps + 21 HR requirements |
+| Test B: keyword line | Keyword passes: 0 of 6 to 6 of 6. Quotes unchanged on 45 of 45 requirements. Keyword lines are filtered by design. | 6 CV variants; 24 DevOps + 21 HR requirements |
+| Labelled sentence retrieval | 24 of 32 labelled sentences retrieved: 12 of 17 DevOps, 12 of 15 HR. | 32 CV/requirement pairs with a labelled target |
+| ATS-SemBench | Evidence MRR: 0.613 versus keyword 0.179. Relevant line above trap: 0.700 versus 0.250. | 40 requirements, 81 lines; 40 trap pairs |
+
+These four headline rows are identical to the live page table. Source details and per-case measurements remain above and below.
+
 ## ATS-SemBench: sentence retrieval
 
 Previously measured on our ATS-SemBench: Evidence MRR **0.613 for HobbyLM-Embed versus 0.179 for keyword BM25**, across 40 requirements and 81 CV lines. The relevant line ranked above its paired trap line on **0.700 versus 0.250** of 40 pairs. These are retrieval measurements, not proof classification. The benchmark was built by us. These supplied benchmark measurements were retained rather than rerun in this session; the new example and variant results above were run on this Mac.
@@ -122,13 +133,44 @@ For every CV/requirement pair with a positive sentence label, we checked whether
 
 ## Run it locally
 
+After a one-time model download, it runs fully offline. CVs never leave your machine. No API keys, no outside AI service.
+
+After the one-time model download (about 564 MB), it runs with the internet off. We test this: `python offline_check.py` blocks all network access and runs the examples.
+
+On this Mac, the measured cached snapshot is 563,516,426 bytes (563.516426 decimal MB), including weights, tokenizer, configuration and model code, excluding Python dependencies. Both examples passed the socket-blocked check with zero connection attempts and byte-identical CSV and HTML. This Python-process test blocks socket connections, DNS and datagram entry points; it is not an operating-system firewall audit.
+
+CPU timing on this Mac: **9.26 seconds for 10 CVs × 8 requirements**, one normal cached-model CLI run including process startup and model loading. No model download is included in that timing. Runtime varies with the computer and environment.
+
+This branch is committed locally and has not been published to cookbook main. While the demo server is running locally, this copy-paste download uses its code-and-fictional-examples archive, with no model weights. Replace the fictional job and CV files with your own after checking the examples:
+
 ```bash
-python -m venv .venv
+curl -fL http://127.0.0.1:8790/tools/read-before-you-reject/download/find-the-proof.zip -o find-the-proof.zip
+unzip -q find-the-proof.zip
+cd find-the-proof
+python3 -m venv .venv
 source .venv/bin/activate
 pip install "sentence-transformers>=5" "transformers>=5" pypdf python-docx
+# This initial example run downloads the pinned model once.
 python find_proof.py examples/devops_engineer --out-dir output/devops_engineer
+# Generate the other normal reference for the offline check.
 python find_proof.py examples/hr_advisor --out-dir output/hr_advisor
+python offline_check.py
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+# Start with fictional inputs; replace these files with your own locally.
+cp examples/devops_engineer/job.txt job.txt
+mkdir -p my_cvs
+cp examples/devops_engineer/cvs/*.txt my_cvs/
+python find_proof.py --job job.txt --cvs my_cvs/
 ```
+
+Alternatively, on this Mac clone the already available local branch, then continue from the venv setup above:
+
+```bash
+git clone --branch find-the-proof /Users/prajhan/refuel/cookbook-find-the-proof cookbooks-hr
+cd cookbooks-hr/find-the-proof
+```
+
+Once the recipe is on public main, the equivalent public clone will be `git clone https://github.com/fuellabs-ai/cookbooks.git` followed by `cd cookbooks/find-the-proof`. That path is not asserted to contain this unpublished recipe yet. Installation and the one-time download need internet; the example and custom-CV commands after the offline environment flags need only the local cache. Do not delete the cache before offline use. Keep both normal output folders if rerunning offline_check.py, or recreate them with the two reference commands.
 
 The job folder contains `job.txt` with one requirement per line and `cvs/` with text, Markdown, PDF or DOCX files. You can also use `--job job.txt --cvs cv_folder/`. The outputs are `results.csv` and `report.html`.
 
@@ -203,7 +245,7 @@ skill mapping.
 - The closest sentence can be unrelated, generic, an interest or a negated statement. It can miss a more useful sentence in the same CV. Read the underlying CV.
 - Short skill names such as K8s are difficult. Exact keyword overlap is only a text annotation.
 - The examples and ATS-SemBench were built by us and are small. No claim of general hiring performance follows from them.
-- The inherited estimate of about 35 ms per text on a laptop CPU was not remeasured in this run. Model loading, caching and batch size affect speed.
+- The inherited estimate of about 35 ms per text on a laptop CPU was not remeasured per text. The new whole-pool measurement is 9.26 seconds for 10 CVs × 8 requirements including startup and cached-model loading. Model loading, caching and batch size affect speed.
 - Blind masking uses patterns and cannot remove every identity clue. Photos are not extracted; text can still contain personal details in unexpected formats.
 - Not for automated hiring decisions. A person decides.
 - English only. Scanned PDFs need OCR.
