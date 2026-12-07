@@ -241,7 +241,7 @@ skill mapping.
 
 ## Limits
 
-- Similarity scores do not tell proof from a mention of the topic (measured AUC 0.493 on our DevOps labels), so the tool quotes and a person judges.
+- Similarity scores do not tell proof from a mention of the topic (measured AUC 0.493 on our DevOps labels), so the tool quotes and a person judges. That AUC used 30 labelled sentence/requirement pairs.
 - The closest sentence can be unrelated, generic, an interest or a negated statement. It can miss a more useful sentence in the same CV. Read the underlying CV.
 - Short skill names such as K8s are difficult. Exact keyword overlap is only a text annotation.
 - The examples and ATS-SemBench were built by us and are small. No claim of general hiring performance follows from them.
