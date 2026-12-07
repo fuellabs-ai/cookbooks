@@ -1,0 +1,8 @@
+Imran Patel
+imran.patel@example.com | 07700 900109
+EXPERIENCE
+Cloud Engineer, Meridian Insurance (2019 - present)
+- Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.
+- Built automated build-and-release workflows in Azure DevOps for twelve .NET applications.
+- Wrote serverless functions in a dynamic language to automate backups.
+- Ran virtual machines and load balancers; no container platform in place yet.

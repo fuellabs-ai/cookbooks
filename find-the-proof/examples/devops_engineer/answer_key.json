@@ -1,0 +1,102 @@
+{
+  "aisha_khan.txt": {
+    "Hands-on experience running Kubernetes in production": "shown",
+    "Infrastructure as code with Terraform": "shown",
+    "Building CI/CD pipelines": "shown",
+    "Strong Python or Go scripting": "shown",
+    "Monitoring and observability with Prometheus and Grafana": "shown",
+    "Cloud infrastructure on AWS": "shown",
+    "On-call incident response": "shown",
+    "Mentoring junior engineers": "shown"
+  },
+  "ben_carter.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "chloe_evans.txt": {
+    "Hands-on experience running Kubernetes in production": "shown",
+    "Infrastructure as code with Terraform": "shown",
+    "Building CI/CD pipelines": "shown",
+    "Strong Python or Go scripting": "shown",
+    "Monitoring and observability with Prometheus and Grafana": "shown",
+    "Cloud infrastructure on AWS": "shown",
+    "On-call incident response": "shown",
+    "Mentoring junior engineers": "shown"
+  },
+  "daniel_osei.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "ethan_wright.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "farah_ali.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "george_hughes.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "hannah_lee.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "imran_patel.txt": {
+    "Hands-on experience running Kubernetes in production": "not_shown",
+    "Infrastructure as code with Terraform": "shown",
+    "Building CI/CD pipelines": "shown",
+    "Strong Python or Go scripting": "shown",
+    "Monitoring and observability with Prometheus and Grafana": "not_shown",
+    "Cloud infrastructure on AWS": "shown",
+    "On-call incident response": "not_shown",
+    "Mentoring junior engineers": "not_shown"
+  },
+  "jess_morgan.txt": {
+    "Hands-on experience running Kubernetes in production": "shown",
+    "Infrastructure as code with Terraform": "not_shown",
+    "Building CI/CD pipelines": "not_shown",
+    "Strong Python or Go scripting": "not_shown",
+    "Monitoring and observability with Prometheus and Grafana": "shown",
+    "Cloud infrastructure on AWS": "not_shown",
+    "On-call incident response": "shown",
+    "Mentoring junior engineers": "shown"
+  }
+}

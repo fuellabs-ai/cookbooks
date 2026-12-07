@@ -1,0 +1,15 @@
+Aisha Khan
+aisha.khan@example.com | 07700 900101 | Leeds LS1 4AB
+PROFILE
+Platform engineer who keeps payment systems boring and reliable.
+EXPERIENCE
+Platform Engineer, Ledgerly (2020 - present)
+- Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.
+- Declared every environment as HCL modules, reviewed through pull requests before apply.
+- Wrote GitHub Actions workflows that build, test and ship each service on merge.
+- Built internal Golang tooling that cut environment set-up from two days to 20 minutes.
+- Defined SLOs and built dashboards and alert rules that page the right team.
+- Carried the pager one week in four and led blameless post-mortems.
+- Coached two graduates until they could own deployments on their own.
+Infrastructure Engineer, NorthDocs (2017 - 2020)
+- Ran our estate on EC2, RDS and S3 across two regions.

@@ -1,0 +1,11 @@
+Ben Carter
+ben.carter@example.com | 07700 900102
+SKILLS
+Kubernetes, Terraform, CI/CD, Python, Go, AWS, Prometheus, Grafana, DevOps, Docker, on-call
+EXPERIENCE
+IT Support Analyst, CityPrint (2021 - present)
+- Reset passwords and set up laptops for new starters.
+- Completed an introductory online course on Kubernetes concepts.
+- Keen to learn Terraform and AWS in my next role.
+- Watched Grafana dashboards that the infrastructure team built.
+- Logged support tickets and escalated outages to the on-call engineer.

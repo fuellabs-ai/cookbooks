@@ -1,0 +1,11 @@
+Farah Ali
+farah.ali@example.com | 07700 900106
+Key skills: Kubernetes, production, Terraform, infrastructure as code, CI/CD pipelines, Python, Go, scripting, monitoring, observability, Prometheus, Grafana, AWS, cloud infrastructure, on-call, incident response, mentoring, junior engineers
+PROFILE
+As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.
+EXPERIENCE
+Cloud Engineer, Freelance (2020 - present)
+- Used the latest cloud technologies to boost operational efficiency and create value for stakeholders.
+- Led initiatives that simplified deployment processes and improved reliability.
+- Worked with cross-functional teams to build a culture of continuous improvement.
+- I excel in high-pressure environments and am skilled at juggling multiple priorities.

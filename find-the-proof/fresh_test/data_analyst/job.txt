@@ -1,0 +1,5 @@
+Writing SQL to answer business questions
+Building dashboards in Tableau or Power BI
+Cleaning and joining messy data in Python or R
+A/B test design and analysis
+Presenting findings to non-technical stakeholders

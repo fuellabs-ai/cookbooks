@@ -1,0 +1,10 @@
+Ethan Wright
+ethan.wright@example.com | 07700 900105
+PROFILE
+I am a results-driven DevOps professional with a passion for building scalable solutions and a proven track record of delivering high-quality infrastructure in fast-paced environments.
+EXPERIENCE
+DevOps Engineer, Various Clients (2021 - present)
+- Leveraged cutting-edge cloud technologies to drive operational efficiency and deliver value to stakeholders.
+- Spearheaded initiatives that streamlined deployment processes and enhanced reliability.
+- Collaborated with cross-functional teams to foster a culture of continuous improvement.
+- I thrive in fast-paced environments and am adept at managing multiple priorities.

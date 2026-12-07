@@ -1,0 +1,8 @@
+Hands-on experience running Kubernetes in production
+Infrastructure as code with Terraform
+Building CI/CD pipelines
+Strong Python or Go scripting
+Monitoring and observability with Prometheus and Grafana
+Cloud infrastructure on AWS
+On-call incident response
+Mentoring junior engineers

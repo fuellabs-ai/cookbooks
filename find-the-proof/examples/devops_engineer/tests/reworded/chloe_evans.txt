@@ -1,0 +1,11 @@
+Chloe Evans
+chloe.evans@example.com | 07700 900103
+EXPERIENCE
+Senior DevOps Engineer, Freightwise (2019 - present)
+- Ran the live container orchestration platform on Amazon's hosting for 60 services.
+- Declared networking, databases and access roles as reusable HCL modules.
+- Set up automated build, test and release workflows in Jenkins and GitLab for every team.
+- Automated routine operational jobs with small utilities in a dynamic language and small Golang services.
+- Set up metrics collection, dashboards and paging alerts through PagerDuty.
+- Took turns carrying the pager and led the response to major outages.
+- Coached three new graduates through their first year.

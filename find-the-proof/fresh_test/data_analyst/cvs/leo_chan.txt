@@ -1,0 +1,7 @@
+Leo Chan
+leo.chan@example.com | 07700 900305
+EXPERIENCE
+Junior Analyst, Northgate Credit Union (2023 - present)
+- Updated a monthly arrears spreadsheet using lookups.
+- Helped a senior analyst check figures in a quarterly report.
+- Learning SQL through an evening course.
