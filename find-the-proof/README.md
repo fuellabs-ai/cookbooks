@@ -1,6 +1,6 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/find-the-proof/walkthrough.ipynb)
 
-# Read before you reject
+# Say no to ATS
 
 Same CVs, job words rewritten: keyword ATS passes fell from 2 of 3 to 0 of 3 (DevOps); HobbyLM-Embed still quoted the same sentence for 32 of 45 requirements.
 
@@ -162,7 +162,7 @@ cp examples/devops_engineer/cvs/*.txt my_cvs/
 python find_proof.py --job job.txt --cvs my_cvs/
 ```
 
-Without git, download the same folder (code and fictional examples, no model weights) from https://fuellabs.in/embedtools/read-before-you-reject/download/find-the-proof.zip and unzip it. Installation and the one-time download need internet; the example and custom-CV commands after the offline environment flags need only the local cache. Do not delete the cache before offline use. Keep both normal output folders if rerunning offline_check.py, or recreate them with the two reference commands.
+Without git, download the same folder (code and fictional examples, no model weights) from https://fuellabs.in/embedtools/semantic-cv-search/download/find-the-proof.zip and unzip it. Installation and the one-time download need internet; the example and custom-CV commands after the offline environment flags need only the local cache. Do not delete the cache before offline use. Keep both normal output folders if rerunning offline_check.py, or recreate them with the two reference commands.
 
 The job folder contains `job.txt` with one requirement per line and `cvs/` with text, Markdown, PDF or DOCX files. You can also use `--job job.txt --cvs cv_folder/`. The outputs are `results.csv` and `report.html`.
 
