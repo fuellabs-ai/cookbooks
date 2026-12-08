@@ -67,7 +67,7 @@ These four headline rows are identical to the live page table. Source details an
 
 ## ATS-SemBench: sentence retrieval
 
-Previously measured on our ATS-SemBench: Evidence MRR **0.613 for HobbyLM-Embed versus 0.179 for keyword BM25**, across 40 requirements and 81 CV lines. The relevant line ranked above its paired trap line on **0.700 versus 0.250** of 40 pairs. These are retrieval measurements, not proof classification. The benchmark was built by us. These supplied benchmark measurements were retained rather than rerun in this session; the new example and variant results above were run on this Mac.
+Previously measured on our ATS-SemBench: Evidence MRR **0.613 for HobbyLM-Embed versus 0.179 for keyword BM25**, across 40 requirements and 81 CV lines. The relevant line ranked above its paired trap line on **0.700 versus 0.250** of 40 pairs. These are retrieval measurements, not proof classification. The benchmark was built by us. These supplied benchmark measurements were retained rather than rerun in this session; the new example and variant results above were run on a MacBook Air CPU (Apple Silicon).
 
 ## Test B: keyword stuffing
 
@@ -137,16 +137,15 @@ After a one-time model download, it runs fully offline. CVs never leave your mac
 
 After the one-time model download (about 564 MB), it runs with the internet off. We test this: `python offline_check.py` blocks all network access and runs the examples.
 
-On this Mac, the measured cached snapshot is 563,516,426 bytes (563.516426 decimal MB), including weights, tokenizer, configuration and model code, excluding Python dependencies. Both examples passed the socket-blocked check with zero connection attempts and byte-identical CSV and HTML. This Python-process test blocks socket connections, DNS and datagram entry points; it is not an operating-system firewall audit.
+On a MacBook Air (Apple Silicon), the measured cached snapshot is 563,516,426 bytes (563.516426 decimal MB), including weights, tokenizer, configuration and model code, excluding Python dependencies. Both examples passed the socket-blocked check with zero connection attempts and byte-identical CSV and HTML. This Python-process test blocks socket connections, DNS and datagram entry points; it is not an operating-system firewall audit.
 
-CPU timing on this Mac: **9.26 seconds for 10 CVs × 8 requirements**, one normal cached-model CLI run including process startup and model loading. No model download is included in that timing. Runtime varies with the computer and environment.
+CPU timing on a MacBook Air (Apple Silicon): **9.26 seconds for 10 CVs × 8 requirements**, one normal cached-model CLI run including process startup and model loading. No model download is included in that timing. Runtime varies with the computer and environment.
 
-This branch is committed locally and has not been published to cookbook main. While the demo server is running locally, this copy-paste download uses its code-and-fictional-examples archive, with no model weights. Replace the fictional job and CV files with your own after checking the examples:
+Copy and paste. Replace the fictional job and CV files with your own after checking the examples:
 
 ```bash
-curl -fL http://127.0.0.1:8790/tools/read-before-you-reject/download/find-the-proof.zip -o find-the-proof.zip
-unzip -q find-the-proof.zip
-cd find-the-proof
+git clone https://github.com/fuellabs-ai/cookbooks.git
+cd cookbooks/find-the-proof
 python3 -m venv .venv
 source .venv/bin/activate
 pip install "sentence-transformers>=5" "transformers>=5" pypdf python-docx
@@ -163,14 +162,7 @@ cp examples/devops_engineer/cvs/*.txt my_cvs/
 python find_proof.py --job job.txt --cvs my_cvs/
 ```
 
-Alternatively, on this Mac clone the already available local branch, then continue from the venv setup above:
-
-```bash
-git clone --branch find-the-proof /Users/prajhan/refuel/cookbook-find-the-proof cookbooks-hr
-cd cookbooks-hr/find-the-proof
-```
-
-Once the recipe is on public main, the equivalent public clone will be `git clone https://github.com/fuellabs-ai/cookbooks.git` followed by `cd cookbooks/find-the-proof`. That path is not asserted to contain this unpublished recipe yet. Installation and the one-time download need internet; the example and custom-CV commands after the offline environment flags need only the local cache. Do not delete the cache before offline use. Keep both normal output folders if rerunning offline_check.py, or recreate them with the two reference commands.
+Without git, download the same folder (code and fictional examples, no model weights) from https://fuellabs.in/embedtools/read-before-you-reject/download/find-the-proof.zip and unzip it. Installation and the one-time download need internet; the example and custom-CV commands after the offline environment flags need only the local cache. Do not delete the cache before offline use. Keep both normal output folders if rerunning offline_check.py, or recreate them with the two reference commands.
 
 The job folder contains `job.txt` with one requirement per line and `cvs/` with text, Markdown, PDF or DOCX files. You can also use `--job job.txt --cvs cv_folder/`. The outputs are `results.csv` and `report.html`.
 
