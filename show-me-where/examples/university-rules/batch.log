@@ -1,0 +1,48 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/120 [00:00<?, ?it/s]Loading weights: 100%|██████████| 120/120 [00:00<00:00, 5923.11it/s]
+wrote show-me-where/show_me_output/university-rules/results.csv
+wrote show-me-where/show_me_output/university-rules/gaps.md
+
+questions: 36
+found: 30
+check this: 0
+not in these documents: 6
+answers that said Found:
+  I was sick when I sat my finals. How soon do I have to tell someone? -> undergrad.txt > undergrad (0.676)
+  I was ill during my exam. Could my next go count at full credit? -> undergrad.txt > undergrad (0.696)
+  I failed once. Will my next go have a ceiling? -> undergrad.txt > undergrad (0.689)
+  I used a chatbot to write my essay when the teacher never allowed it. Is that cheating? -> undergrad.txt > undergrad (0.734)
+  Can I challenge my grade just because I think the marker was too harsh? -> undergrad.txt > undergrad (0.636)
+  Can I get money back if I quit just after joining? -> undergrad.txt > undergrad (0.643)
+  Can someone help me get extra time in exams because of my dyslexia? -> undergrad.txt > undergrad (0.691)
+  What evidence do extenuating circumstances require? -> undergrad.txt > undergrad (0.685)
+  Does leave of absence suspend registration? -> undergrad.txt > undergrad (0.749)
+  What is the late submission penalty after April 2027? -> undergrad.txt > undergrad (0.686)
+  My adviser is leaving for another job. Who will take over and how soon? -> phd.txt > phd (0.672)
+  Mum needs me at home for a while. Can I pause my PhD so the time does not run out? -> phd.txt > phd (0.700)
+  If I pause my PhD, will I still get my campus money? -> phd.txt > phd (0.673)
+  Can my adviser stop me from talking to a therapist? -> phd.txt > phd (0.657)
+  Can I have someone else oversee my PhD without asking my adviser? -> phd.txt > phd (0.746)
+  I am done with experiments and just need to put my dissertation together. Is there a cheaper enrolment option? -> phd.txt > phd (0.701)
+  I got small fixes after defending my dissertation. How long do I get to do them? -> phd.txt > phd (0.737)
+  When is confirmation of doctoral registration? -> phd.txt > phd (0.788)
+  Can a supervisor attend the viva? -> phd.txt > phd (0.744)
+  How many teaching contact hours can I do each week after April 2027? -> phd.txt > phd (0.722)
+  Can I send volunteers' personal files to my colleague abroad? -> research.txt > research (0.670)
+  My paper got the green light from the journal. Where do I put it and how soon? -> research.txt > research (0.665)
+  Can my boss demand to be on my paper just for being in charge? -> phd.txt > phd (0.654)
+  We might have invented something valuable. Can I show it at a meetup first? -> research.txt > research (0.602)
+  Can I start interviewing volunteers while I wait for permission? -> research.txt > research (0.685)
+  My job runs out soon. When should someone talk to me about what happens next? -> research.txt > research (0.686)
+  Do I have to keep the original experiment files once everything is finished? -> research.txt > research (0.647)
+  When must an ethics approval be renewed? -> research.txt > research (0.650)
+  Do all authors approve the submitted version? -> research.txt > research (0.710)
+  How much conference support can I get after April 2027? -> research.txt > research (0.713)
+answers that said Check this:
+answers that said Not in these documents:
+  Can you recommend a cheap laptop for gaming? -> undergrad.txt > undergrad (0.513)
+  What will the weather be at graduation? -> phd.txt > phd (0.578)
+  Which cafe near campus makes the best espresso? -> phd.txt > phd (0.467)
+  Who will win the next election? -> phd.txt > phd (0.451)
+  What restaurant should I book for my birthday? -> research.txt > research (0.503)
+  What is the best cryptocurrency to buy tomorrow? -> research.txt > research (0.487)

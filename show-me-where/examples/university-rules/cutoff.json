@@ -1,0 +1,11 @@
+{
+  "upper": 0.58,
+  "lower": 0.58,
+  "wrong_answers": 0,
+  "wrong_refusals": 0,
+  "check_this": 0,
+  "answerable": 30,
+  "unanswerable": 6,
+  "model": "harims95/hobbylm-embed-140m",
+  "questions_file": "questions.csv"
+}
