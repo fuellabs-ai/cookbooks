@@ -5,10 +5,10 @@
 | Model | Role | Get it |
 |---|---|---|
 | HobbyLM-Embed 140M | Retrieves source sections on CPU; the core model | [Hugging Face](https://huggingface.co/harims95/hobbylm-embed-140m) · `pip install langchain-hobbylm` · `ollama pull hariharanms95/hobbylm-embed-140m` |
-| HobbyLM-1B | On test for handbook answers; no `--llm hobbylm-1b` support in this recipe | [Public weights](https://huggingface.co/harims95/hobbylm-1B-instruct) |
-| Liquid LFM2.5-1.2B | Web handbook helper; failed its frozen answer bar; not required by show_me.py | [Public weights](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct) |
+| HobbyLM-1B | On test for handbook and contract answers; no `--llm hobbylm-1b` support in this recipe | [Public weights](https://huggingface.co/harims95/hobbylm-1B-instruct) |
+| Liquid LFM2.5-1.2B | Optional web helper for the handbook and contract pages; not required by show_me.py | [Public weights](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct) |
 
-HobbyLM-1B is on test, not used for answers here. `show_me.py` retrieves passages only.
+HobbyLM-1B is on test, not used for handbook or contract answers here. `show_me.py` retrieves passages only. The web helper's frozen manual review found wrong and invented answers; always read the retrieved clause.
 
 ![No more trust me bro](card.png)
 
@@ -491,3 +491,7 @@ The separate page test used numbered sections within each document: Embed hard t
 HobbyLM-Embed: [Hugging Face (Sentence Transformers)](https://huggingface.co/harims95/hobbylm-embed-140m) · [GGUF](https://huggingface.co/harims95/hobbylm-embed-140m-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-embed-140m-mlx) · [Ollama](https://ollama.com/hariharanms95/hobbylm-embed-140m) · [LangChain](https://pypi.org/project/langchain-hobbylm/) · [Code](https://github.com/fuellabs-ai/hobbylm-embed-140m) · [Docs](https://fuellabs.in/docs/embed).
 
 HobbyLM-1B: [Hugging Face](https://huggingface.co/harims95/hobbylm-1B-instruct) · [GGUF](https://huggingface.co/harims95/hobbylm-1B-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-1B-mlx) · [Code](https://github.com/fuellabs-ai/hobbylm-1b).
+
+## Contract page
+
+[Live demo](https://fuellabs.in/embedtools/ask-your-contract) · [Download the local contract script](https://fuellabs.in/embedtools/ask-your-contract/ask_your_contract.py) · [Frozen results](https://fuellabs.in/embedtools/ask-your-contract/test-results.html). Download the script separately; it is not part of this recipe folder. Its default path retrieves passages on CPU, and `--explain` optionally calls a local OpenAI-compatible helper. The script does not support `--llm hobbylm-1b`.
