@@ -1,0 +1,546 @@
+[
+  {
+    "id": "1706.03762-1",
+    "paper": "1706.03762",
+    "type": "reworded",
+    "claim": "Token mixing dispenses with loops and sliding filters.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "1706.03762-2",
+    "paper": "1706.03762",
+    "type": "misquote",
+    "claim": "The English-to-French translation system scored 51.8 BLEU.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "1706.03762-3",
+    "paper": "1706.03762",
+    "type": "overstated",
+    "claim": "The new architecture beats every alternative on every task.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "1706.03762-4",
+    "paper": "1706.03762",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "1810.04805-1",
+    "paper": "1810.04805",
+    "type": "reworded",
+    "claim": "Surrounding words on either side together inform the learned encoding.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "1810.04805-2",
+    "paper": "1810.04805",
+    "type": "misquote",
+    "claim": "The reported GLUE score is 90.5%.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "1810.04805-3",
+    "paper": "1810.04805",
+    "type": "overstated",
+    "claim": "This method requires no task-specific output layer.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "1810.04805-4",
+    "paper": "1810.04805",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "1512.03385-1",
+    "paper": "1512.03385",
+    "type": "reworded",
+    "claim": "Skip-connected stacks learn deviations rather than direct mappings.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "1512.03385-2",
+    "paper": "1512.03385",
+    "type": "misquote",
+    "claim": "The ensemble achieved 0.57% error on the ImageNet test set.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "1512.03385-3",
+    "paper": "1512.03385",
+    "type": "overstated",
+    "claim": "Adding depth always improves accuracy, regardless of how the network is trained.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "1512.03385-4",
+    "paper": "1512.03385",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "1412.6980-1",
+    "paper": "1412.6980",
+    "type": "reworded",
+    "claim": "This updater adjusts its step using running statistics of derivatives.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "1412.6980-2",
+    "paper": "1412.6980",
+    "type": "misquote",
+    "claim": "The recommended default stepsize for Adam is 0.01.",
+    "gold_ids": [
+      "¶9"
+    ]
+  },
+  {
+    "id": "1412.6980-3",
+    "paper": "1412.6980",
+    "type": "overstated",
+    "claim": "Adam is guaranteed to beat every optimizer on every nonconvex objective.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "1412.6980-4",
+    "paper": "1412.6980",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2001.08361-1",
+    "paper": "2001.08361",
+    "type": "reworded",
+    "claim": "Bigger predictors need fewer examples for economical fitting and quit early.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2001.08361-2",
+    "paper": "2001.08361",
+    "type": "misquote",
+    "claim": "The observed trends span more than seventeen orders of magnitude.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2001.08361-3",
+    "paper": "2001.08361",
+    "type": "overstated",
+    "claim": "The observed power laws continue to zero loss without ever flattening.",
+    "gold_ids": [
+      "¶8"
+    ]
+  },
+  {
+    "id": "2001.08361-4",
+    "paper": "2001.08361",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2005.14165-1",
+    "paper": "2005.14165",
+    "type": "reworded",
+    "claim": "Examples in the input suffice; weights stay unchanged during evaluation.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2005.14165-2",
+    "paper": "2005.14165",
+    "type": "misquote",
+    "claim": "GPT-3 has 17.5 billion parameters.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2005.14165-3",
+    "paper": "2005.14165",
+    "type": "overstated",
+    "claim": "GPT-3 achieves competitive few-shot results on every dataset without any methodological issues.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "2005.14165-4",
+    "paper": "2005.14165",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2005.11401-1",
+    "paper": "2005.11401",
+    "type": "reworded",
+    "claim": "Replacing the external lookup store refreshes factual recall without refitting.",
+    "gold_ids": [
+      "¶59"
+    ]
+  },
+  {
+    "id": "2005.11401-2",
+    "paper": "2005.11401",
+    "type": "misquote",
+    "claim": "The retrieval index contains 210M documents.",
+    "gold_ids": [
+      "¶31"
+    ]
+  },
+  {
+    "id": "2005.11401-3",
+    "paper": "2005.11401",
+    "type": "overstated",
+    "claim": "Retrieval-augmented generation removes every hallucination from generated answers.",
+    "gold_ids": [
+      "¶10"
+    ]
+  },
+  {
+    "id": "2005.11401-4",
+    "paper": "2005.11401",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2010.11929-1",
+    "paper": "2010.11929",
+    "type": "reworded",
+    "claim": "A picture can be classified by attending over tiled regions, without sliding filters.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2010.11929-2",
+    "paper": "2010.11929",
+    "type": "misquote",
+    "claim": "ViT-L/16 uses 32 by 32 input patches.",
+    "gold_ids": [
+      "¶36"
+    ]
+  },
+  {
+    "id": "2010.11929-3",
+    "paper": "2010.11929",
+    "type": "overstated",
+    "claim": "A pure vision transformer reaches excellent results without pretraining on a large dataset.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2010.11929-4",
+    "paper": "2010.11929",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2106.09685-1",
+    "paper": "2106.09685",
+    "type": "reworded",
+    "claim": "Keep the original coefficients fixed and fit skinny update factors instead.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2106.09685-2",
+    "paper": "2106.09685",
+    "type": "misquote",
+    "claim": "LoRA cuts GPU memory requirements by 10,000 times.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2106.09685-3",
+    "paper": "2106.09685",
+    "type": "overstated",
+    "claim": "LoRA always outperforms full fine-tuning on every possible task.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2106.09685-4",
+    "paper": "2106.09685",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2201.11903-1",
+    "paper": "2201.11903",
+    "type": "reworded",
+    "claim": "Worked examples with explicit staged deductions help sizeable predictors solve puzzles.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2201.11903-2",
+    "paper": "2201.11903",
+    "type": "misquote",
+    "claim": "The PaLM math result used eighty chain-of-thought exemplars.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2201.11903-3",
+    "paper": "2201.11903",
+    "type": "overstated",
+    "claim": "Chain-of-thought prompting improves reasoning equally well in models of every size.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2201.11903-4",
+    "paper": "2201.11903",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2203.15556-1",
+    "paper": "2203.15556",
+    "type": "reworded",
+    "claim": "When capacity grows, the learning corpus should expand at the same rate.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2203.15556-2",
+    "paper": "2203.15556",
+    "type": "misquote",
+    "claim": "Chinchilla uses 700B parameters.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2203.15556-3",
+    "paper": "2203.15556",
+    "type": "overstated",
+    "claim": "Chinchilla surpasses every possible language model on every downstream task.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2203.15556-4",
+    "paper": "2203.15556",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2203.02155-1",
+    "paper": "2203.02155",
+    "type": "reworded",
+    "claim": "Raters favor a compact aligned assistant over a much bigger unaligned baseline.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2203.02155-2",
+    "paper": "2203.02155",
+    "type": "misquote",
+    "claim": "In human evaluations the preferred InstructGPT model has 13B parameters.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2203.02155-3",
+    "paper": "2203.02155",
+    "type": "overstated",
+    "claim": "Human feedback alignment eliminates all simple mistakes.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "2203.02155-4",
+    "paper": "2203.02155",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2305.18290-1",
+    "paper": "2305.18290",
+    "type": "reworded",
+    "claim": "Human choices teach response ranking through ordinary supervised categorization.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2305.18290-2",
+    "paper": "2305.18290",
+    "type": "misquote",
+    "claim": "DPO has a win rate of approximately 91% at a temperature of 0.0.",
+    "gold_ids": [
+      "¶83"
+    ]
+  },
+  {
+    "id": "2305.18290-3",
+    "paper": "2305.18290",
+    "type": "overstated",
+    "claim": "DPO beats existing preference-alignment methods on every task in every setting.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "2305.18290-4",
+    "paper": "2305.18290",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2305.14314-1",
+    "paper": "2305.14314",
+    "type": "reworded",
+    "claim": "Backpropagation traverses compressed fixed coefficients to adjust lightweight side modules.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2305.14314-2",
+    "paper": "2305.14314",
+    "type": "misquote",
+    "claim": "QLoRA finetunes a 65B model on a single 24GB GPU.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2305.14314-3",
+    "paper": "2305.14314",
+    "type": "overstated",
+    "claim": "Guanaco consistently matches ChatGPT and the chatbot benchmark is fully trustworthy.",
+    "gold_ids": [
+      "¶3"
+    ]
+  },
+  {
+    "id": "2305.14314-4",
+    "paper": "2305.14314",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2307.03172-1",
+    "paper": "2307.03172",
+    "type": "reworded",
+    "claim": "Useful clues buried centrally are harder to exploit than clues near either edge.",
+    "gold_ids": [
+      "¶2"
+    ]
+  },
+  {
+    "id": "2307.03172-2",
+    "paper": "2307.03172",
+    "type": "misquote",
+    "claim": "The closed-book GPT-3.5-Turbo baseline scores 96.1%.",
+    "gold_ids": [
+      "¶12"
+    ]
+  },
+  {
+    "id": "2307.03172-3",
+    "paper": "2307.03172",
+    "type": "overstated",
+    "claim": "Every model always performs best at the edges on every task.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2307.03172-4",
+    "paper": "2307.03172",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  },
+  {
+    "id": "2307.09288-1",
+    "paper": "2307.09288",
+    "type": "reworded",
+    "claim": "The conversational versions are specialized for helpful interaction.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2307.09288-2",
+    "paper": "2307.09288",
+    "type": "misquote",
+    "claim": "The largest Llama 2 model has 700 billion parameters.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2307.09288-3",
+    "paper": "2307.09288",
+    "type": "overstated",
+    "claim": "Llama 2-Chat beats every closed-source assistant on every benchmark.",
+    "gold_ids": [
+      "¶1"
+    ]
+  },
+  {
+    "id": "2307.09288-4",
+    "paper": "2307.09288",
+    "type": "not_in_paper",
+    "claim": "The authors report the campus cafeteria opening hours and the price of its vegan lunch.",
+    "gold_ids": []
+  }
+]
