@@ -467,9 +467,9 @@ cookbook: `calibrate.py examples` produced the tables and the recommendation
 lines, and the batch runs in `show_me_output/` produced the results files.
 The Colab notebook runs the same commands from a fresh clone.
 
-## University rules
+## College rules
 
-The three files in `examples/university-rules/` are fictional policies from Alderwick Mere University. The frozen set has 36 questions: 30 answerable and 6 absent. The live demo and its full test results: [Your handbook is gaslighting you](https://fuellabs.in/embedtools/ask-your-handbook) ([results](https://fuellabs.in/embedtools/ask-your-handbook/results.html)).
+The three files in `examples/university-rules/` are fictional policies from Alder Creek College. The frozen set has 36 questions: 30 answerable and 6 absent. The live demo and its full test results: [Your handbook is gaslighting you](https://fuellabs.in/embedtools/ask-your-handbook) ([results](https://fuellabs.in/embedtools/ask-your-handbook/results.html)).
 
 - **The student checking a missed exam.** Document: handbook and notices. Moment: before the mitigation deadline. Worry: searching everyday words misses the formal rule.
 - **The PhD candidate taking time away.** Document: research-degree code. Moment: arranging care or replacing a supervisor. Worry: the registration clock keeps running.
@@ -482,7 +482,7 @@ python show_me.py examples/university-rules --questions examples/university-rule
 
 Measured once with the pinned model: the recipe produced 37 chunks. Calibration on these same 36 questions chose upper = lower = 0.580. Batch: Found 30, Check this 0, Not in these documents 6; 0 wrong answers and 0 wrong refusals by the answerability labels. These are in-sample calibration results, not held-out accuracy or evidence-section accuracy. The 6 absent questions are off-topic (gaming laptops, elections, crypto), so the refusal result is an easy test. This recipe chunks differently from the numbered-section page and searches all three documents together. Read the returned text: its Found label does not certify the right rule. Logs and cutoff.json are saved with the example.
 
-The separate page test used numbered sections within each document: Embed hard top-3 19/24 versus BM25 3/24; all answerable top-3 25/30 versus 9/30. Liquid had 7 wrong and 1 invented answer in 36, so the page shows its written answer collapsed, behind a click, with that score. Existing recipe measurements above are unchanged.
+The separate page test used numbered sections within each document. After the US wording migration on December 12, 2026, the unchanged page test was rerun once: Embed hard top-3 18/24 (75%) versus BM25 4/24; all answerable top-3 23/30 versus 10/30. That is 4.5× as many hard top-three hits, rounded down to one decimal. Previously: 19/24 versus 3/24, and 25/30 versus 9/30. No tuning. The historical December 10 written-answer check had 7 wrong and 1 invented answer in 36 (not rerun on US text), so the page shows its written answer collapsed, behind a click, with that score. Existing recipe measurements above are unchanged.
 
 ## Case folder (local Batch 2 example)
 

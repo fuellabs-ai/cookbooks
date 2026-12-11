@@ -1,55 +1,55 @@
 SAMPLE DATA, fictional. All names, rules and dates are invented for this demo.
-Alderwick Mere University — Undergraduate Handbook
+Alder Creek College — Undergraduate Handbook
 Published 1 January 2027. Read together with the notices at the end.
 
 [Page 1]
 1. Extenuating circumstances
 1.1 An application for extenuating circumstances must reach the assessment office within five working days of the affected assessment. Independent contemporaneous evidence of the impairment is required.
-1.2 Acute medical incapacity may justify an uncapped first sit where the panel accepts that performance was materially impaired. Approval replaces the original attempt rather than awarding additional marks.
+1.2 Acute medical incapacity may justify a retake without a grade cap, treated as the original attempt where the panel accepts that performance was materially impaired. Approval replaces the original attempt rather than awarding additional grades.
 1.3 A self-certification declaration covers a single period of up to seven calendar days. Repeated declarations require corroboration from an appropriate professional.
 1.4 Evidence must identify the period affected and the functional impact. A diagnosis without dates or an account of impact is insufficient.
-1.5 The panel records its reasons and communicates the outcome through the student portal. Medical evidence is restricted to authorised assessment staff.
+1.5 The panel records its reasons and communicates the outcome through the student portal. Medical evidence is restricted to authorized assessment staff.
 1.6 Foreseeable travel arrangements and ordinary employment commitments do not constitute grounds for mitigation. Students remain responsible for arranging attendance.
 
 [Page 2]
 2. Extensions and late submission
-2.1 An extension request must be submitted before the published submission time. A module convenor may grant up to five working days upon evidence of an unexpected impediment.
+2.1 An extension request must be submitted before the published submission time. A course instructor may grant up to five working days upon evidence of an unexpected impediment.
 2.2 Late submission incurs a deduction of ten percentage points per working day for up to five working days. Work received thereafter receives zero. Notice 2027/04 may supersede this provision.
-2.3 An approved extension moves the submission time for the individual assessment only. It does not alter deadlines for other modules.
+2.3 An approved extension moves the submission time for the individual assessment only. It does not alter deadlines for other courses.
 2.4 Technical failure must be evidenced by a service incident reference. An unverified personal-device failure does not automatically suspend a deadline.
 2.5 The electronic receipt records the time of submission. Students must retain the receipt until the assessment board has confirmed results.
 2.6 Work submitted to the wrong assessment portal is not treated as received until the correct portal records it. The office may correct an evidenced administrative error.
 
 [Page 3]
-3. Reassessment and capping
-3.1 A failed module normally permits one reassessment opportunity. The assessment board determines the form of reassessment and communicates it in the results notice.
-3.2 A reassessed module mark is capped at the pass threshold of forty unless the assessment board has authorised an uncapped first sit.
-3.3 Reassessment normally occurs during the designated summer period. Absence without accepted mitigation counts as an unsuccessful attempt.
-3.4 Passed assessment components are normally carried forward to reassessment. A professional accreditation requirement may require the whole assessment to be repeated.
-3.5 A student must register for reassessment within ten working days of the results notice. The office confirms registration in writing.
-3.6 A second failure normally terminates registration on the programme. An exit award may be granted for credits already obtained.
+3. Retake assessment and capping
+3.1 A failed course normally permits one retake assessment opportunity. The assessment board determines the form of retake assessment and communicates it in the results notice.
+3.2 A retaken course grade is capped at the pass threshold of forty unless the assessment board has authorized a retake without a grade cap, treated as the original attempt.
+3.3 Retake assessment normally occurs during the designated summer period. Absence without accepted mitigation counts as an unsuccessful attempt.
+3.4 Passed assessment components are normally carried forward to retake assessment. A professional accreditation requirement may require the whole assessment to be repeated.
+3.5 A student must register for retake assessment within ten working days of the results notice. The office confirms registration in writing.
+3.6 A second failure normally terminates registration on the program. An exit award may be granted for credits already obtained.
 
 [Page 4]
-4. Condonement and compensation
-4.1 Condonement permits credit for a module mark from thirty-five to thirty-nine where the programme mean is at least forty and no more than twenty credits are affected.
-4.2 Compensation applies only to non-core modules listed in the programme specification. A mandatory professional competency cannot be compensated.
-4.3 A condoned mark remains on the transcript and is not raised to the pass threshold. Credit is awarded without changing the recorded numerical mark.
-4.4 A student cannot request reassessment solely to improve a condoned module mark after the award has been ratified.
-4.5 Compensation decisions are made by the assessment board after all module results are available. Individual convenors cannot promise compensation.
-4.6 An academic integrity finding may exclude an assessment from condonement. The assessment board must record the applicable restriction.
+4. Credit for near-passing grades and compensation
+4.1 Credit for near-passing grades permits credit for a course grade from thirty-five to thirty-nine where the program mean is at least forty and no more than twenty credits are affected.
+4.2 Compensation applies only to elective courses listed in the program specification. A mandatory professional competency cannot be compensated.
+4.3 A accepted near-passing grade remains on the transcript and is not raised to the pass threshold. Credit is awarded without changing the recorded numerical grade.
+4.4 A student cannot request retake assessment solely to improve a accepted near-passing course grade after the award has been ratified.
+4.5 Compensation decisions are made by the assessment board after all course results are available. Individual instructors cannot promise compensation.
+4.6 An academic integrity finding may exclude an assessment from credit for near-passing grades. The assessment board must record the applicable restriction.
 
 [Page 5]
 5. Progression and classification
-5.1 Progression requires one hundred and twenty credits at the current stage, subject to the limited trailing-credit arrangements in the programme specification.
-5.2 The award classification uses stage two and stage three weighted in the ratio of one to two. Stage one marks do not contribute to the classification.
+5.1 Progression requires one hundred and twenty credits at the current stage, subject to the limited trailing-credit arrangements in the program specification.
+5.2 The award classification uses stage two and stage three weighted in the ratio of one to two. Stage one grades do not contribute to the classification.
 5.3 A borderline classification may be raised where at least half of final-stage credits fall within the higher class. The board records its decision.
-5.4 A trailing module must be completed before entry to the final stage. Timetable conflicts do not remove that requirement.
-5.5 The diploma supplement records the programme title, credit level and classification. It does not disclose confidential mitigation evidence.
+5.4 A trailing course must be completed before entry to the final stage. Class schedule conflicts do not remove that requirement.
+5.5 The academic record supplement records the program title, credit level and classification. It does not disclose confidential mitigation evidence.
 5.6 An exit certificate requires at least one hundred and twenty credits. An exit diploma requires at least two hundred and forty credits.
 
 [Page 6]
 6. Academic integrity and artificial intelligence
-6.1 Unauthorised generative artificial intelligence use in assessed work constitutes academic misconduct. Permitted assistance must be specified in the assessment instructions.
+6.1 Unauthorized generative artificial intelligence use in assessed work constitutes academic misconduct. Permitted assistance must be specified in the assessment instructions.
 6.2 A declaration must identify any permitted automated assistance and describe its role. The student remains responsible for the submitted argument and references.
 6.3 Plagiarism includes unattributed paraphrase and submission of another person's work. Similarity reports alone do not establish misconduct.
 6.4 An allegation is sent to the student with the evidence and an opportunity to respond. A supporter may attend the investigatory meeting.
@@ -58,54 +58,54 @@ Published 1 January 2027. Read together with the notices at the end.
 
 [Page 7]
 7. Attendance and engagement
-7.1 Students must engage with scheduled teaching and required online activities. Unexplained absence triggers an engagement review by the programme team.
-7.2 Visa-sponsored students are subject to attendance monitoring and sponsor reporting obligations. An authorised absence must be recorded before extended travel.
+7.1 Students must engage with scheduled teaching and required online activities. Unexplained absence triggers an engagement review by the program team.
+7.2 Visa-sponsored students are subject to attendance monitoring and sponsor reporting obligations. An authorized absence must be recorded before extended travel.
 7.3 An engagement warning specifies the activity required and a review date. The student may submit evidence of barriers to participation.
-7.4 Attendance at a compulsory laboratory is required for credit where the programme specification states that it assesses a practical competency.
+7.4 Attendance at a compulsory laboratory is required for credit where the program specification states that it assesses a practical competency.
 7.5 Repeated non-engagement may lead to withdrawal after written notice and a review meeting. The student may challenge an administrative error.
-7.6 A timetable clash must be reported to the programme office. Students must not assume that registration on a module excuses absence from another.
+7.6 A class schedule clash must be reported to the program office. Students must not assume that registration on a course excuses absence from another.
 
 [Page 8]
 8. Leave of absence and withdrawal
 8.1 An approved leave of absence suspends registration for a stated period. Approval must be obtained before the intended start except in an emergency.
 8.2 The normal maximum leave of absence is one academic year. A further period requires approval by the faculty education committee.
-8.3 Return from leave requires confirmation of readiness and a revised study plan. Programme changes may require replacement modules.
-8.4 Withdrawal takes effect on the date the registry receives the signed declaration. Informing a tutor alone does not complete withdrawal.
+8.3 Return from leave requires confirmation of readiness and a revised study plan. Program changes may require replacement courses.
+8.4 Withdrawal takes effect on the date the registrar’s office receives the signed declaration. Informing a tutor alone does not complete withdrawal.
 8.5 Access to teaching systems is suspended during leave, except where explicitly approved for preparation for return.
-8.6 A student considering withdrawal should obtain advice about funding and immigration implications. The registry does not give individual immigration advice.
+8.6 A student considering withdrawal should obtain advice about funding and immigration implications. The registrar’s office does not give individual immigration advice.
 
 [Page 9]
 9. Fees and refunds
-9.1 Tuition fee liability is assessed by the effective registration or withdrawal date. The published fee schedule forms part of the enrolment record.
-9.2 A withdrawal within fourteen calendar days of first enrolment qualifies for a tuition refund, less any separately agreed services already delivered.
-9.3 An instalment arrangement must be agreed with the finance office before the payment deadline. Informal assurances do not alter the debt record.
-9.4 An overdue account may restrict re-enrolment after written notice. An active fee dispute is reviewed before any restriction is imposed.
+9.1 Tuition fee liability is assessed by the effective registration or withdrawal date. The published fee schedule forms part of the enrollment record.
+9.2 A withdrawal within fourteen calendar days of first enrollment qualifies for a tuition refund, less any separately agreed services already delivered.
+9.3 An installment arrangement must be agreed with the finance office before the payment deadline. Informal assurances do not alter the debt record.
+9.4 An overdue account may restrict re-enrollment after written notice. An active fee dispute is reviewed before any restriction is imposed.
 9.5 A sponsor undertaking does not release the student from liability if the sponsor fails to pay. Finance will notify the student before recovery action.
 9.6 Refunds are returned to the original payer through the original payment method where practicable. Bank details must be verified independently.
 
 [Page 10]
-10. Accommodation
-10.1 A university accommodation licence is separate from academic registration. Withdrawal does not automatically terminate accommodation liability.
+10. Housing
+10.1 A college housing license is separate from academic registration. Withdrawal does not automatically terminate housing liability.
 10.2 A room transfer requires approval from residential services. An informal exchange between residents does not transfer contractual responsibility.
 10.3 Urgent safety repairs should be reported to the residential duty service. Access for repairs is subject to notice except in an emergency.
-10.4 A resident may request release from a licence on evidenced medical or safeguarding grounds. The housing panel determines the effective release date.
+10.4 A resident may request release from a license on evidenced medical or student safety grounds. The housing panel determines the effective release date.
 10.5 Visitors must comply with residence conduct rules. The resident remains responsible for registering an overnight guest.
-10.6 An accommodation complaint should first be raised with residential services. Unresolved service concerns may enter the formal complaints procedure.
+10.6 An housing complaint should first be raised with residential services. Unresolved service concerns may enter the formal complaints procedure.
 
 [Page 11]
 11. Complaints and academic appeals
-11.1 An academic appeal must identify a procedural irregularity, previously unavailable material evidence or evidence of bias. Disagreement with academic judgement alone is not a ground.
+11.1 An academic appeal must identify a procedural irregularity, previously unavailable material evidence or evidence of bias. Disagreement with academic judgment alone is not a ground.
 11.2 The appeal deadline is ten working days from the confirmed result. Late evidence must explain why it could not reasonably have been supplied earlier.
-11.3 A service complaint should be raised informally before formal investigation unless urgency or safeguarding makes that inappropriate.
-11.4 A completion-of-procedures letter is issued after the final internal stage. It explains any available external review route.
+11.3 A service complaint should be raised informally before formal investigation unless urgency or student safety makes that inappropriate.
+11.4 A final decision letter is issued after the final internal stage. It explains any available external review route.
 11.5 A complaint must not disadvantage a student in subsequent assessment. Staff with a conflict of interest must withdraw from the investigation.
-11.6 The appeal reviewer may refer a case back to an assessment board but cannot substitute a preferred academic mark.
+11.6 The appeal reviewer may refer a case back to an assessment board but cannot substitute a preferred academic grade.
 
 [Page 12]
 12. Disability support
 12.1 Reasonable adjustments are agreed through a learning support plan. Approved examination arrangements require advance coordination with the assessment office.
 12.2 A learning support plan may permit rest breaks or an alternative assessment format. It does not lower the required learning outcomes.
-12.3 Support information is shared only with staff who need it to implement an adjustment. Students may discuss disclosure preferences with the adviser.
+12.3 Support information is shared only with staff who need it to implement an adjustment. Students may discuss disclosure preferences with the advisor.
 12.4 A newly identified impairment may be considered during the academic year. Temporary arrangements can be agreed pending full assessment.
 12.5 An inaccessible learning resource should be reported to the accessibility service. An alternative format will be arranged without an additional charge.
 12.6 A student may request review of an adjustment decision. The review considers whether the proposed provision removes the identified barrier.
@@ -124,4 +124,4 @@ Published 1 January 2027. Read together with the notices at the end.
 14.1 Notice 2027/04, 3 March 2027: from 1 April 2027, section 2.2 is replaced. Late submission incurs five percentage points per working day for up to five working days; later work receives zero.
 14.2 Notice 2027/05, 12 March 2027: from 1 May 2027, section 13.1 is replaced. Standard library loans last twenty-eight calendar days; reserved items remain ineligible for automatic renewal.
 14.3 Notice 2027/06, 20 March 2027: the assessment office accepts secure electronic copies of medical evidence. The deadline in section 1.1 is unchanged.
-14.4 Notice 2027/07, 25 March 2027: the accessibility service has moved to the east study centre. Existing learning support plans remain valid.
+14.4 Notice 2027/07, 25 March 2027: the accessibility service has moved to the east study center. Existing learning support plans remain valid.
