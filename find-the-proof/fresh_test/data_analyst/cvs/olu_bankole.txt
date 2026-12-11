@@ -1,0 +1,9 @@
+Olu Bankole
+olu.bankole@example.com | 07700 900301
+EXPERIENCE
+Insight Analyst, Hearthside Homeware (2021 - present)
+- Pulled weekly basket figures from the warehouse with window functions and CTEs to explain why repeat orders fell.
+- Built the trading team's self-serve views of margin and stock cover, refreshed every morning.
+- Reconciled three supplier feeds with pandas, fixing duplicate SKUs and mismatched date formats.
+- Ran split tests on checkout copy and reported uplift with confidence intervals.
+- Explained results to the buying directors in plain language every Monday.

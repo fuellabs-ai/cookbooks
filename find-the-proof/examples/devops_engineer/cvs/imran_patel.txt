@@ -1,0 +1,8 @@
+Imran Patel
+imran.patel@example.com | 07700 900109
+EXPERIENCE
+Cloud Engineer, Meridian Insurance (2019 - present)
+- Provisioned VPCs, EC2 fleets and RDS databases with Terraform.
+- Built Azure DevOps release pipelines for twelve .NET applications.
+- Wrote Python Lambda functions to automate backups.
+- Ran virtual machines and load balancers; no container platform in place yet.

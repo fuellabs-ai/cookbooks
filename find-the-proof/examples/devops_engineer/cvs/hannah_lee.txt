@@ -1,0 +1,7 @@
+Hannah Lee
+hannah.lee@example.com | 07700 900108
+EXPERIENCE
+Data Analyst, Greenleaf Retail (2020 - present)
+- Built weekly sales dashboards in Power BI for regional managers.
+- Wrote SQL queries to track stock levels across 40 stores.
+- Presented findings to the commercial director every month.

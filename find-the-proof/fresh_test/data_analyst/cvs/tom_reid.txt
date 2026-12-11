@@ -1,0 +1,9 @@
+Tom Reid
+tom.reid@example.com | 07700 900303
+EXPERIENCE
+Data Analyst, Brookline Energy (2020 - present)
+- Wrote SQL queries to answer business questions about customer churn.
+- Built dashboards in Power BI for the operations team.
+- Cleaned and joined messy meter data in Python.
+- Designed and analysed A/B tests on tariff emails.
+- Presented findings to non-technical stakeholders at monthly reviews.

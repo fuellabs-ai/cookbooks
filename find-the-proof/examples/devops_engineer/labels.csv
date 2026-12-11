@@ -1,0 +1,31 @@
+requirement,sentence,label
+Hands-on experience running Kubernetes in production,Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.,shown
+Hands-on experience running Kubernetes in production,Ran production Kubernetes clusters on AWS for 60 services.,shown
+Hands-on experience running Kubernetes in production,Operated AKS clusters serving 2 million requests a day.,shown
+Hands-on experience running Kubernetes in production,Completed an introductory online course on Kubernetes concepts.,not_shown
+Hands-on experience running Kubernetes in production,Helped deploy containers to a staging cluster under supervision.,not_shown
+Hands-on experience running Kubernetes in production,Ran virtual machines and load balancers; no container platform in place yet.,not_shown
+Infrastructure as code with Terraform,"Declared every environment as HCL modules, reviewed through pull requests before apply.",shown
+Infrastructure as code with Terraform,"Wrote Terraform modules for networking, databases and IAM.",shown
+Infrastructure as code with Terraform,"Provisioned VPCs, EC2 fleets and RDS databases with Terraform.",shown
+Infrastructure as code with Terraform,Keen to learn Terraform and AWS in my next role.,not_shown
+Building CI/CD pipelines,"Wrote GitHub Actions workflows that build, test and ship each service on merge.",shown
+Building CI/CD pipelines,Built Azure DevOps release pipelines for twelve .NET applications.,shown
+Building CI/CD pipelines,Added unit tests to an existing Jenkins pipeline.,not_shown
+Building CI/CD pipelines,Spearheaded initiatives that streamlined deployment processes and enhanced reliability.,not_shown
+Strong Python or Go scripting,Built internal Golang tooling that cut environment set-up from two days to 20 minutes.,shown
+Strong Python or Go scripting,Wrote Python Lambda functions to automate backups.,shown
+Strong Python or Go scripting,Wrote SQL queries to track stock levels across 40 stores.,not_shown
+Monitoring and observability with Prometheus and Grafana,"Defined SLOs and built dashboards and alert rules that page the right team.",shown
+Monitoring and observability with Prometheus and Grafana,Built Grafana dashboards backed by Azure Monitor metrics.,shown
+Monitoring and observability with Prometheus and Grafana,Watched Grafana dashboards that the infrastructure team built.,not_shown
+Monitoring and observability with Prometheus and Grafana,Built weekly sales dashboards in Power BI for regional managers.,not_shown
+Cloud infrastructure on AWS,"Ran our estate on EC2, RDS and S3 across two regions.",shown
+Cloud infrastructure on AWS,Leveraged cutting-edge cloud technologies to drive operational efficiency and deliver value to stakeholders.,not_shown
+On-call incident response,Carried the pager one week in four and led blameless post-mortems.,shown
+On-call incident response,Owned incident response for the payments platform and ran the weekly rota.,shown
+On-call incident response,Logged support tickets and escalated outages to the on-call engineer.,not_shown
+Mentoring junior engineers,Coached two graduates until they could own deployments on their own.,shown
+Mentoring junior engineers,Paired with new joiners and ran a fortnightly SRE learning session.,shown
+Mentoring junior engineers,Collaborated with cross-functional teams to foster a culture of continuous improvement.,not_shown
+Mentoring junior engineers,Reset passwords and set up laptops for new starters.,not_shown

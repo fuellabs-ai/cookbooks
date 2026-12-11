@@ -1,0 +1,10 @@
+Daniel Osei
+daniel.osei@example.com | 07700 900104
+Key skills: Kubernetes, production, Terraform, infrastructure as code, CI/CD pipelines, Python, Go, scripting, monitoring, observability, Prometheus, Grafana, AWS, cloud infrastructure, on-call, incident response, mentoring, junior engineers
+EXPERIENCE
+Junior Cloud Engineer, Brightlane (2023 - present)
+- Helped deploy containers to a staging cluster under supervision.
+- Wrote Bash and Python scripts to tidy up old cloud resources.
+- Added unit tests to an existing Jenkins pipeline.
+EDUCATION
+BSc Computer Science, University of Leicester

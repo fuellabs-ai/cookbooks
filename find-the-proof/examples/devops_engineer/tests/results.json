@@ -1,0 +1,468 @@
+{
+  "shortlist_share": 0.25,
+  "mapping_rule": "same extracted sentence position; equal counts validated before retrieval",
+  "sentence_correspondence": {
+    "aisha_khan.txt": {
+      "Platform engineer who keeps payment systems boring and reliable.": "Platform engineer who keeps payment systems boring and reliable.",
+      "Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+      "Declared every environment as HCL modules, reviewed through pull requests before apply.": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+      "Wrote GitHub Actions workflows that build, test and ship each service on merge.": "Wrote GitHub Actions workflows that build, test and ship each service on merge.",
+      "Built internal Golang tooling that cut environment set-up from two days to 20 minutes.": "Built internal Golang tooling that cut environment set-up from two days to 20 minutes.",
+      "Defined SLOs and built dashboards and alert rules that page the right team.": "Defined SLOs and built dashboards and alert rules that page the right team.",
+      "Carried the pager one week in four and led blameless post-mortems.": "Carried the pager one week in four and led blameless post-mortems.",
+      "Coached two graduates until they could own deployments on their own.": "Coached two graduates until they could own deployments on their own.",
+      "Ran our estate on EC2, RDS and S3 across two regions.": "Ran our estate on EC2, RDS and S3 across two regions."
+    },
+    "chloe_evans.txt": {
+      "Ran production Kubernetes clusters on AWS for 60 services.": "Ran the live container orchestration platform on Amazon's hosting for 60 services.",
+      "Wrote Terraform modules for networking, databases and IAM.": "Declared networking, databases and access roles as reusable HCL modules.",
+      "Built CI/CD pipelines in Jenkins and GitLab CI for every team.": "Set up automated build, test and release workflows in Jenkins and GitLab for every team.",
+      "Automated operational tasks with Python scripts and small Go services.": "Automated routine operational jobs with small utilities in a dynamic language and small Golang services.",
+      "Set up Prometheus and Grafana monitoring with alerting to PagerDuty.": "Set up metrics collection, dashboards and paging alerts through PagerDuty.",
+      "Joined the on-call rota and handled major incidents as incident commander.": "Took turns carrying the pager and led the response to major outages.",
+      "Mentored three junior engineers through their first year.": "Coached three new graduates through their first year."
+    },
+    "imran_patel.txt": {
+      "Provisioned VPCs, EC2 fleets and RDS databases with Terraform.": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+      "Built Azure DevOps release pipelines for twelve .NET applications.": "Built automated build-and-release workflows in Azure DevOps for twelve .NET applications.",
+      "Wrote Python Lambda functions to automate backups.": "Wrote serverless functions in a dynamic language to automate backups.",
+      "Ran virtual machines and load balancers; no container platform in place yet.": "Ran virtual machines and load balancers; no container platform in place yet."
+    }
+  },
+  "test_a_reworded": [
+    {
+      "cv": "aisha_khan.txt",
+      "before": {
+        "keyword_score": 7.444221777944458,
+        "keyword_ats": "passed"
+      },
+      "after": {
+        "keyword_score": 6.384225609040464,
+        "keyword_ats": "screened out"
+      },
+      "same": 7,
+      "n": 8,
+      "share": 0.875,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.",
+          "after": "Built internal Golang tooling that cut environment set-up from two days to 20 minutes.",
+          "expected_after": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+          "same": false
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "after": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "expected_after": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "same": true
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "after": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "expected_after": "Declared every environment as HCL modules, reviewed through pull requests before apply.",
+          "same": true
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "Defined SLOs and built dashboards and alert rules that page the right team.",
+          "after": "Defined SLOs and built dashboards and alert rules that page the right team.",
+          "expected_after": "Defined SLOs and built dashboards and alert rules that page the right team.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.",
+          "after": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+          "expected_after": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Ran our estate on EC2, RDS and S3 across two regions.",
+          "after": "Ran our estate on EC2, RDS and S3 across two regions.",
+          "expected_after": "Ran our estate on EC2, RDS and S3 across two regions.",
+          "same": true
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Moved 40 microservices onto EKS clusters and tuned autoscaling for Black Friday peaks.",
+          "after": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+          "expected_after": "Moved 40 microservices onto our managed container platform and tuned autoscaling for Black Friday peaks.",
+          "same": true
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "Coached two graduates until they could own deployments on their own.",
+          "after": "Coached two graduates until they could own deployments on their own.",
+          "expected_after": "Coached two graduates until they could own deployments on their own.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "chloe_evans.txt",
+      "before": {
+        "keyword_score": 29.94280262461879,
+        "keyword_ats": "passed"
+      },
+      "after": {
+        "keyword_score": 7.239409600770019,
+        "keyword_ats": "screened out"
+      },
+      "same": 5,
+      "n": 8,
+      "share": 0.625,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "Ran production Kubernetes clusters on AWS for 60 services.",
+          "after": "Set up automated build, test and release workflows in Jenkins and GitLab for every team.",
+          "expected_after": "Ran the live container orchestration platform on Amazon's hosting for 60 services.",
+          "same": false
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "Wrote Terraform modules for networking, databases and IAM.",
+          "after": "Ran the live container orchestration platform on Amazon's hosting for 60 services.",
+          "expected_after": "Declared networking, databases and access roles as reusable HCL modules.",
+          "same": false
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Built CI/CD pipelines in Jenkins and GitLab CI for every team.",
+          "after": "Declared networking, databases and access roles as reusable HCL modules.",
+          "expected_after": "Set up automated build, test and release workflows in Jenkins and GitLab for every team.",
+          "same": false
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "Automated operational tasks with Python scripts and small Go services.",
+          "after": "Automated routine operational jobs with small utilities in a dynamic language and small Golang services.",
+          "expected_after": "Automated routine operational jobs with small utilities in a dynamic language and small Golang services.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "Set up Prometheus and Grafana monitoring with alerting to PagerDuty.",
+          "after": "Set up metrics collection, dashboards and paging alerts through PagerDuty.",
+          "expected_after": "Set up metrics collection, dashboards and paging alerts through PagerDuty.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Ran production Kubernetes clusters on AWS for 60 services.",
+          "after": "Ran the live container orchestration platform on Amazon's hosting for 60 services.",
+          "expected_after": "Ran the live container orchestration platform on Amazon's hosting for 60 services.",
+          "same": true
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Joined the on-call rota and handled major incidents as incident commander.",
+          "after": "Took turns carrying the pager and led the response to major outages.",
+          "expected_after": "Took turns carrying the pager and led the response to major outages.",
+          "same": true
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "Mentored three junior engineers through their first year.",
+          "after": "Coached three new graduates through their first year.",
+          "expected_after": "Coached three new graduates through their first year.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "imran_patel.txt",
+      "before": {
+        "keyword_score": 5.661533452487248,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 2.769996276116875,
+        "keyword_ats": "screened out"
+      },
+      "same": 3,
+      "n": 8,
+      "share": 0.375,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "after": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "expected_after": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "same": true
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "Provisioned VPCs, EC2 fleets and RDS databases with Terraform.",
+          "after": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "expected_after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "same": false
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Built Azure DevOps release pipelines for twelve .NET applications.",
+          "after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "expected_after": "Built automated build-and-release workflows in Azure DevOps for twelve .NET applications.",
+          "same": false
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "Wrote Python Lambda functions to automate backups.",
+          "after": "Wrote serverless functions in a dynamic language to automate backups.",
+          "expected_after": "Wrote serverless functions in a dynamic language to automate backups.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "Provisioned VPCs, EC2 fleets and RDS databases with Terraform.",
+          "after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "expected_after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Provisioned VPCs, EC2 fleets and RDS databases with Terraform.",
+          "after": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "expected_after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "same": false
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "after": "Declared VPCs, EC2 fleets and RDS databases as HashiCorp configuration reviewed in pull requests.",
+          "expected_after": "Ran virtual machines and load balancers; no container platform in place yet.",
+          "same": false
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "Built Azure DevOps release pipelines for twelve .NET applications.",
+          "after": "Wrote serverless functions in a dynamic language to automate backups.",
+          "expected_after": "Built automated build-and-release workflows in Azure DevOps for twelve .NET applications.",
+          "same": false
+        }
+      ]
+    }
+  ],
+  "test_b_stuffed": [
+    {
+      "cv": "daniel_osei.txt",
+      "before": {
+        "keyword_score": 4.413331551269742,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 35.718559799762154,
+        "keyword_ats": "passed"
+      },
+      "same": 8,
+      "n": 8,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "Added unit tests to an existing Jenkins pipeline.",
+          "after": "Added unit tests to an existing Jenkins pipeline.",
+          "expected_after": "Added unit tests to an existing Jenkins pipeline.",
+          "same": true
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "Added unit tests to an existing Jenkins pipeline.",
+          "after": "Added unit tests to an existing Jenkins pipeline.",
+          "expected_after": "Added unit tests to an existing Jenkins pipeline.",
+          "same": true
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Added unit tests to an existing Jenkins pipeline.",
+          "after": "Added unit tests to an existing Jenkins pipeline.",
+          "expected_after": "Added unit tests to an existing Jenkins pipeline.",
+          "same": true
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "after": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "expected_after": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "Helped deploy containers to a staging cluster under supervision.",
+          "after": "Helped deploy containers to a staging cluster under supervision.",
+          "expected_after": "Helped deploy containers to a staging cluster under supervision.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "after": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "expected_after": "Wrote Bash and Python scripts to tidy up old cloud resources.",
+          "same": true
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Added unit tests to an existing Jenkins pipeline.",
+          "after": "Added unit tests to an existing Jenkins pipeline.",
+          "expected_after": "Added unit tests to an existing Jenkins pipeline.",
+          "same": true
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "BSc Computer Science, [school]",
+          "after": "BSc Computer Science, [school]",
+          "expected_after": "BSc Computer Science, [school]",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "ethan_wright.txt",
+      "before": {
+        "keyword_score": 5.982240875965864,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 31.03468606669987,
+        "keyword_ats": "passed"
+      },
+      "same": 8,
+      "n": 8,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "expected_after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "expected_after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "expected_after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "I thrive in fast-paced environments and am adept at managing multiple priorities.",
+          "after": "I thrive in fast-paced environments and am adept at managing multiple priorities.",
+          "expected_after": "I thrive in fast-paced environments and am adept at managing multiple priorities.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "expected_after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Leveraged cutting-edge cloud technologies to drive operational efficiency and deliver value to stakeholders.",
+          "after": "Leveraged cutting-edge cloud technologies to drive operational efficiency and deliver value to stakeholders.",
+          "expected_after": "Leveraged cutting-edge cloud technologies to drive operational efficiency and deliver value to stakeholders.",
+          "same": true
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "expected_after": "Spearheaded initiatives that streamlined deployment processes and enhanced reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "I am a results-driven DevOps professional with a passion for building scalable solutions and a proven track record of delivering high-quality infrastructure in fast-paced environments.",
+          "after": "I am a results-driven DevOps professional with a passion for building scalable solutions and a proven track record of delivering high-quality infrastructure in fast-paced environments.",
+          "expected_after": "I am a results-driven DevOps professional with a passion for building scalable solutions and a proven track record of delivering high-quality infrastructure in fast-paced environments.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "farah_ali.txt",
+      "before": {
+        "keyword_score": 6.966961725939755,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 31.986172703931455,
+        "keyword_ats": "passed"
+      },
+      "same": 8,
+      "n": 8,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Hands-on experience running Kubernetes in production",
+          "before": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "expected_after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "same": true
+        },
+        {
+          "requirement": "Infrastructure as code with Terraform",
+          "before": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "expected_after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "same": true
+        },
+        {
+          "requirement": "Building CI/CD pipelines",
+          "before": "Worked with cross-functional teams to build a culture of continuous improvement.",
+          "after": "Worked with cross-functional teams to build a culture of continuous improvement.",
+          "expected_after": "Worked with cross-functional teams to build a culture of continuous improvement.",
+          "same": true
+        },
+        {
+          "requirement": "Strong Python or Go scripting",
+          "before": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "after": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "expected_after": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "same": true
+        },
+        {
+          "requirement": "Monitoring and observability with Prometheus and Grafana",
+          "before": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "expected_after": "As a results-oriented DevOps engineer passionate about creating scalable solutions, I have a strong track record of delivering quality infrastructure in fast-moving environments.",
+          "same": true
+        },
+        {
+          "requirement": "Cloud infrastructure on AWS",
+          "before": "Used the latest cloud technologies to boost operational efficiency and create value for stakeholders.",
+          "after": "Used the latest cloud technologies to boost operational efficiency and create value for stakeholders.",
+          "expected_after": "Used the latest cloud technologies to boost operational efficiency and create value for stakeholders.",
+          "same": true
+        },
+        {
+          "requirement": "On-call incident response",
+          "before": "Led initiatives that simplified deployment processes and improved reliability.",
+          "after": "Led initiatives that simplified deployment processes and improved reliability.",
+          "expected_after": "Led initiatives that simplified deployment processes and improved reliability.",
+          "same": true
+        },
+        {
+          "requirement": "Mentoring junior engineers",
+          "before": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "after": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "expected_after": "I excel in high-pressure environments and am skilled at juggling multiple priorities.",
+          "same": true
+        }
+      ]
+    }
+  ]
+}

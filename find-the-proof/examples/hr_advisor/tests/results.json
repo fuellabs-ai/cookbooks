@@ -1,0 +1,423 @@
+{
+  "shortlist_share": 0.25,
+  "mapping_rule": "same extracted sentence position; equal counts validated before retrieval",
+  "sentence_correspondence": {
+    "amira_hassan.txt": {
+      "Investigated 40 formal complaints a year and chaired hearings across six care homes.": "Investigated 40 formal complaints a year and chaired hearings across six care homes.",
+      "Advised managers on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+      "Associate Member of the Chartered Institute of Personnel and Development, Intermediate Diploma completed 2022.": "Associate Member of the Chartered Institute of Personnel and Development, Intermediate Diploma completed 2022.",
+      "Ran return-to-work meetings with managers and set Bradford Factor triggers with occupational health.": "Ran return-to-work meetings with line leaders and set Bradford Factor triggers with occupational health.",
+      "Rewrote the flexible working and family leave procedures after the 2024 legislation changes.": "Rewrote the flexible working and family leave procedures after the 2024 legislation changes.",
+      "Built monthly turnover and sickness dashboards from Workday for the operations director.": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+      "Ran assessment centres and first-week induction for 120 new support workers a year.": "Ran assessment centres and first-week induction for 120 new support workers a year."
+    },
+    "claire_whitmore.txt": {
+      "Managed employee relations casework, including grievances and disciplinaries, for 900 staff.": "Handled formal complaints and conduct hearings for 900 staff.",
+      "Gave advice on UK employment law, including unfair dismissal and redundancy consultation.": "Advised on statutory rights at work, including unfair dismissal and redundancy consultation.",
+      "CIPD Level 5 Associate Diploma in People Management.": "Associate Diploma in People Management from the Chartered Institute of Personnel and Development.",
+      "Supported managers with absence management and long-term sickness cases.": "Helped line leaders handle sickness, return-to-work meetings and long-term ill-health cases.",
+      "Wrote and reviewed HR policies on hybrid working and whistleblowing.": "Drafted and updated the hybrid working and whistleblowing procedures.",
+      "Produced people data reports from our HR system for the board.": "Produced workforce figures from our personnel database for the board.",
+      "Coordinated recruitment and onboarding for warehouse and office roles.": "Organised hiring and first-week induction for warehouse and office roles."
+    },
+    "dev_sharma.txt": {
+      "Scheduled interviews and sent offer letters for 30 hires a month.": "Scheduled interviews and sent offer letters for 30 hires a month.",
+      "Set up new starters on the payroll system and booked their inductions.": "Set up new starters on the payroll system and booked their inductions.",
+      "Took notes in two disciplinary meetings.": "Took notes in two conduct hearings."
+    }
+  },
+  "test_a_reworded": [
+    {
+      "cv": "amira_hassan.txt",
+      "before": {
+        "keyword_score": 5.557126226619849,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 3.9837372429944597,
+        "keyword_ats": "screened out"
+      },
+      "same": 6,
+      "n": 7,
+      "share": 0.8571428571428571,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "Advised managers on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "after": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "expected_after": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "same": true
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "Advised managers on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "after": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "expected_after": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "Associate Member of the Chartered Institute of Personnel and Development, Intermediate Diploma completed 2022.",
+          "after": "Associate Member of the Chartered Institute of Personnel and Development, Intermediate Diploma completed 2022.",
+          "expected_after": "Associate Member of the Chartered Institute of Personnel and Development, Intermediate Diploma completed 2022.",
+          "same": true
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "Advised managers on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "after": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "expected_after": "Advised line leaders on fair dismissal, the ACAS Code and reasonable adjustments under the Equality Act.",
+          "same": false
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Rewrote the flexible working and family leave procedures after the 2024 legislation changes.",
+          "after": "Rewrote the flexible working and family leave procedures after the 2024 legislation changes.",
+          "expected_after": "Rewrote the flexible working and family leave procedures after the 2024 legislation changes.",
+          "same": true
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "after": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "expected_after": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "after": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "expected_after": "Built monthly turnover and sickness dashboards from Workday for the operations director.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "claire_whitmore.txt",
+      "before": {
+        "keyword_score": 30.611311205364796,
+        "keyword_ats": "passed"
+      },
+      "after": {
+        "keyword_score": 7.004110475165339,
+        "keyword_ats": "passed"
+      },
+      "same": 5,
+      "n": 7,
+      "share": 0.7142857142857143,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "Managed employee relations casework, including grievances and disciplinaries, for 900 staff.",
+          "after": "Advised on statutory rights at work, including unfair dismissal and redundancy consultation.",
+          "expected_after": "Handled formal complaints and conduct hearings for 900 staff.",
+          "same": false
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "Gave advice on UK employment law, including unfair dismissal and redundancy consultation.",
+          "after": "Advised on statutory rights at work, including unfair dismissal and redundancy consultation.",
+          "expected_after": "Advised on statutory rights at work, including unfair dismissal and redundancy consultation.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "CIPD Level 5 Associate Diploma in People Management.",
+          "after": "Associate Diploma in People Management from the Chartered Institute of Personnel and Development.",
+          "expected_after": "Associate Diploma in People Management from the Chartered Institute of Personnel and Development.",
+          "same": true
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "Supported managers with absence management and long-term sickness cases.",
+          "after": "Helped line leaders handle sickness, return-to-work meetings and long-term ill-health cases.",
+          "expected_after": "Helped line leaders handle sickness, return-to-work meetings and long-term ill-health cases.",
+          "same": true
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Wrote and reviewed HR policies on hybrid working and whistleblowing.",
+          "after": "Advised on statutory rights at work, including unfair dismissal and redundancy consultation.",
+          "expected_after": "Drafted and updated the hybrid working and whistleblowing procedures.",
+          "same": false
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "Produced people data reports from our HR system for the board.",
+          "after": "Produced workforce figures from our personnel database for the board.",
+          "expected_after": "Produced workforce figures from our personnel database for the board.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "Coordinated recruitment and onboarding for warehouse and office roles.",
+          "after": "Organised hiring and first-week induction for warehouse and office roles.",
+          "expected_after": "Organised hiring and first-week induction for warehouse and office roles.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "dev_sharma.txt",
+      "before": {
+        "keyword_score": 2.382892345423556,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 2.382892345423556,
+        "keyword_ats": "screened out"
+      },
+      "same": 6,
+      "n": 7,
+      "share": 0.8571428571428571,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "Took notes in two disciplinary meetings.",
+          "after": "Took notes in two conduct hearings.",
+          "expected_after": "Took notes in two conduct hearings.",
+          "same": true
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "expected_after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "Took notes in two disciplinary meetings.",
+          "after": "Set up new starters on the payroll system and booked their inductions.",
+          "expected_after": "Took notes in two conduct hearings.",
+          "same": false
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "expected_after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "same": true
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Took notes in two disciplinary meetings.",
+          "after": "Took notes in two conduct hearings.",
+          "expected_after": "Took notes in two conduct hearings.",
+          "same": true
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "Set up new starters on the payroll system and booked their inductions.",
+          "after": "Set up new starters on the payroll system and booked their inductions.",
+          "expected_after": "Set up new starters on the payroll system and booked their inductions.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "expected_after": "Scheduled interviews and sent offer letters for 30 hires a month.",
+          "same": true
+        }
+      ]
+    }
+  ],
+  "test_b_stuffed": [
+    {
+      "cv": "emily_turner.txt",
+      "before": {
+        "keyword_score": 5.600570690147148,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 24.235427784579954,
+        "keyword_ats": "passed"
+      },
+      "same": 7,
+      "n": 7,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "Championed a culture of continuous improvement across the HR function.",
+          "after": "Championed a culture of continuous improvement across the HR function.",
+          "expected_after": "Championed a culture of continuous improvement across the HR function.",
+          "same": true
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "after": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "expected_after": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "after": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "expected_after": "I am a passionate and dedicated HR professional with a proven track record of delivering exceptional people solutions and fostering positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "Championed a culture of continuous improvement across the HR function.",
+          "after": "Championed a culture of continuous improvement across the HR function.",
+          "expected_after": "Championed a culture of continuous improvement across the HR function.",
+          "same": true
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Championed a culture of continuous improvement across the HR function.",
+          "after": "Championed a culture of continuous improvement across the HR function.",
+          "expected_after": "Championed a culture of continuous improvement across the HR function.",
+          "same": true
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "Championed a culture of continuous improvement across the HR function.",
+          "after": "Championed a culture of continuous improvement across the HR function.",
+          "expected_after": "Championed a culture of continuous improvement across the HR function.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "I thrive in fast-paced environments and am adept at managing competing priorities.",
+          "after": "I thrive in fast-paced environments and am adept at managing competing priorities.",
+          "expected_after": "I thrive in fast-paced environments and am adept at managing competing priorities.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "faisal_ahmed.txt",
+      "before": {
+        "keyword_score": 5.31049774303897,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 24.127081384226067,
+        "keyword_ats": "passed"
+      },
+      "same": 7,
+      "n": 7,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "expected_after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "expected_after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "after": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "expected_after": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "same": true
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "expected_after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Promoted a culture of continuous improvement throughout the HR team.",
+          "after": "Promoted a culture of continuous improvement throughout the HR team.",
+          "expected_after": "Promoted a culture of continuous improvement throughout the HR team.",
+          "same": true
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "expected_after": "As a dedicated and passionate HR specialist, I have a strong track record of delivering outstanding people solutions and nurturing positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "after": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "expected_after": "I excel in high-pressure environments and am skilled at balancing competing priorities.",
+          "same": true
+        }
+      ]
+    },
+    {
+      "cv": "grace_okafor.txt",
+      "before": {
+        "keyword_score": 5.743319939919562,
+        "keyword_ats": "screened out"
+      },
+      "after": {
+        "keyword_score": 24.869711345124156,
+        "keyword_ats": "passed"
+      },
+      "same": 7,
+      "n": 7,
+      "share": 1.0,
+      "quotes": [
+        {
+          "requirement": "Employee relations casework, including grievances and disciplinaries",
+          "before": "Encouraged a culture of continuous improvement within the HR department.",
+          "after": "Encouraged a culture of continuous improvement within the HR department.",
+          "expected_after": "Encouraged a culture of continuous improvement within the HR department.",
+          "same": true
+        },
+        {
+          "requirement": "Working knowledge of UK employment law",
+          "before": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "after": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "expected_after": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "CIPD Level 5 qualification or above",
+          "before": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "after": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "expected_after": "A committed and enthusiastic HR practitioner with a demonstrated record of providing excellent people solutions and building positive workplace cultures.",
+          "same": true
+        },
+        {
+          "requirement": "Supporting managers with absence management",
+          "before": "Encouraged a culture of continuous improvement within the HR department.",
+          "after": "Encouraged a culture of continuous improvement within the HR department.",
+          "expected_after": "Encouraged a culture of continuous improvement within the HR department.",
+          "same": true
+        },
+        {
+          "requirement": "Writing and reviewing HR policies",
+          "before": "Encouraged a culture of continuous improvement within the HR department.",
+          "after": "Encouraged a culture of continuous improvement within the HR department.",
+          "expected_after": "Encouraged a culture of continuous improvement within the HR department.",
+          "same": true
+        },
+        {
+          "requirement": "HR systems and people data reporting",
+          "before": "Encouraged a culture of continuous improvement within the HR department.",
+          "after": "Encouraged a culture of continuous improvement within the HR department.",
+          "expected_after": "Encouraged a culture of continuous improvement within the HR department.",
+          "same": true
+        },
+        {
+          "requirement": "Coordinating recruitment and onboarding",
+          "before": "I flourish in fast-paced settings and handle competing priorities with ease.",
+          "after": "I flourish in fast-paced settings and handle competing priorities with ease.",
+          "expected_after": "I flourish in fast-paced settings and handle competing priorities with ease.",
+          "same": true
+        }
+      ]
+    }
+  ]
+}

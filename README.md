@@ -1,6 +1,6 @@
 # HobbyLM-Embed cookbooks
 
-Five small cookbooks and a fine-tuning guide for the [HobbyLM-Embed](https://huggingface.co/harims95/hobbylm-embed-140m) embedding model. Each folder holds a script, sample data and a walkthrough notebook. Everything runs locally on CPU. Embeddings only, no LLM.
+Six small cookbooks and a fine-tuning guide for the [HobbyLM-Embed](https://huggingface.co/harims95/hobbylm-embed-140m) embedding model. Each folder holds a script, sample data and a walkthrough notebook. Everything runs locally on CPU. Embeddings only, no LLM.
 
 ## The cookbooks
 
@@ -11,6 +11,7 @@ Five small cookbooks and a fine-tuning guide for the [HobbyLM-Embed](https://hug
 | [Show a few, it sorts the rest](sort-from-a-handful/) | Sorts new items into labels from about five examples per label and sends the ones it is unsure about to a person. | Recruiters, admissions offices, open source maintainers | Few-shot classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/sort-from-a-handful/walkthrough.ipynb) |
 | [What are users really asking for?](what-people-ask-for/) | Groups a feedback export into named piles and similar groups, and counts how often each ask repeats. | Product managers, product owners, support leads | Clustering and near-duplicate grouping | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/what-people-ask-for/walkthrough.ipynb) |
 | [Type it once, the filters fill in](type-it-once/) | Fills a site's search filters from one typed sentence: rules handle numbers, prices, sizes, guest counts and dates, negation is checked before matching, and the model matches the remaining phrases to the catalog's own values. | Online stores, hotel booking, travel search | Matching phrases to a fixed list of values | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/type-it-once/walkthrough.ipynb) |
+| [Say no to ATS](find-the-proof/) | Retrieves the closest CV sentence for each job requirement, showing keyword-screened-out CVs before keyword passes. A person judges the quotes. | Recruiters, job seekers, hiring managers | Requirement-to-sentence retrieval | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/find-the-proof/walkthrough.ipynb) |
 
 ## Fine-tuning guide
 

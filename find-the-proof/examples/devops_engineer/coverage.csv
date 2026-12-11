@@ -1,0 +1,81 @@
+cv,requirement,label
+aisha_khan.txt,Hands-on experience running Kubernetes in production,shown
+aisha_khan.txt,Infrastructure as code with Terraform,shown
+aisha_khan.txt,Building CI/CD pipelines,shown
+aisha_khan.txt,Strong Python or Go scripting,shown
+aisha_khan.txt,Monitoring and observability with Prometheus and Grafana,shown
+aisha_khan.txt,Cloud infrastructure on AWS,shown
+aisha_khan.txt,On-call incident response,shown
+aisha_khan.txt,Mentoring junior engineers,shown
+ben_carter.txt,Hands-on experience running Kubernetes in production,not_shown
+ben_carter.txt,Infrastructure as code with Terraform,not_shown
+ben_carter.txt,Building CI/CD pipelines,not_shown
+ben_carter.txt,Strong Python or Go scripting,not_shown
+ben_carter.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+ben_carter.txt,Cloud infrastructure on AWS,not_shown
+ben_carter.txt,On-call incident response,not_shown
+ben_carter.txt,Mentoring junior engineers,not_shown
+chloe_evans.txt,Hands-on experience running Kubernetes in production,shown
+chloe_evans.txt,Infrastructure as code with Terraform,shown
+chloe_evans.txt,Building CI/CD pipelines,shown
+chloe_evans.txt,Strong Python or Go scripting,shown
+chloe_evans.txt,Monitoring and observability with Prometheus and Grafana,shown
+chloe_evans.txt,Cloud infrastructure on AWS,shown
+chloe_evans.txt,On-call incident response,shown
+chloe_evans.txt,Mentoring junior engineers,shown
+daniel_osei.txt,Hands-on experience running Kubernetes in production,not_shown
+daniel_osei.txt,Infrastructure as code with Terraform,not_shown
+daniel_osei.txt,Building CI/CD pipelines,not_shown
+daniel_osei.txt,Strong Python or Go scripting,not_shown
+daniel_osei.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+daniel_osei.txt,Cloud infrastructure on AWS,not_shown
+daniel_osei.txt,On-call incident response,not_shown
+daniel_osei.txt,Mentoring junior engineers,not_shown
+ethan_wright.txt,Hands-on experience running Kubernetes in production,not_shown
+ethan_wright.txt,Infrastructure as code with Terraform,not_shown
+ethan_wright.txt,Building CI/CD pipelines,not_shown
+ethan_wright.txt,Strong Python or Go scripting,not_shown
+ethan_wright.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+ethan_wright.txt,Cloud infrastructure on AWS,not_shown
+ethan_wright.txt,On-call incident response,not_shown
+ethan_wright.txt,Mentoring junior engineers,not_shown
+farah_ali.txt,Hands-on experience running Kubernetes in production,not_shown
+farah_ali.txt,Infrastructure as code with Terraform,not_shown
+farah_ali.txt,Building CI/CD pipelines,not_shown
+farah_ali.txt,Strong Python or Go scripting,not_shown
+farah_ali.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+farah_ali.txt,Cloud infrastructure on AWS,not_shown
+farah_ali.txt,On-call incident response,not_shown
+farah_ali.txt,Mentoring junior engineers,not_shown
+george_hughes.txt,Hands-on experience running Kubernetes in production,not_shown
+george_hughes.txt,Infrastructure as code with Terraform,not_shown
+george_hughes.txt,Building CI/CD pipelines,not_shown
+george_hughes.txt,Strong Python or Go scripting,not_shown
+george_hughes.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+george_hughes.txt,Cloud infrastructure on AWS,not_shown
+george_hughes.txt,On-call incident response,not_shown
+george_hughes.txt,Mentoring junior engineers,not_shown
+hannah_lee.txt,Hands-on experience running Kubernetes in production,not_shown
+hannah_lee.txt,Infrastructure as code with Terraform,not_shown
+hannah_lee.txt,Building CI/CD pipelines,not_shown
+hannah_lee.txt,Strong Python or Go scripting,not_shown
+hannah_lee.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+hannah_lee.txt,Cloud infrastructure on AWS,not_shown
+hannah_lee.txt,On-call incident response,not_shown
+hannah_lee.txt,Mentoring junior engineers,not_shown
+imran_patel.txt,Hands-on experience running Kubernetes in production,not_shown
+imran_patel.txt,Infrastructure as code with Terraform,shown
+imran_patel.txt,Building CI/CD pipelines,shown
+imran_patel.txt,Strong Python or Go scripting,shown
+imran_patel.txt,Monitoring and observability with Prometheus and Grafana,not_shown
+imran_patel.txt,Cloud infrastructure on AWS,shown
+imran_patel.txt,On-call incident response,not_shown
+imran_patel.txt,Mentoring junior engineers,not_shown
+jess_morgan.txt,Hands-on experience running Kubernetes in production,shown
+jess_morgan.txt,Infrastructure as code with Terraform,not_shown
+jess_morgan.txt,Building CI/CD pipelines,not_shown
+jess_morgan.txt,Strong Python or Go scripting,not_shown
+jess_morgan.txt,Monitoring and observability with Prometheus and Grafana,shown
+jess_morgan.txt,Cloud infrastructure on AWS,not_shown
+jess_morgan.txt,On-call incident response,shown
+jess_morgan.txt,Mentoring junior engineers,shown

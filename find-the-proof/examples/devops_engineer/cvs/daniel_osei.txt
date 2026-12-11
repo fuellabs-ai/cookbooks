@@ -1,0 +1,9 @@
+Daniel Osei
+daniel.osei@example.com | 07700 900104
+EXPERIENCE
+Junior Cloud Engineer, Brightlane (2023 - present)
+- Helped deploy containers to a staging cluster under supervision.
+- Wrote Bash and Python scripts to tidy up old cloud resources.
+- Added unit tests to an existing Jenkins pipeline.
+EDUCATION
+BSc Computer Science, University of Leicester

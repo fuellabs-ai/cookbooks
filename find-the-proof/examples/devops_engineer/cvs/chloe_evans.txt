@@ -1,0 +1,11 @@
+Chloe Evans
+chloe.evans@example.com | 07700 900103
+EXPERIENCE
+Senior DevOps Engineer, Freightwise (2019 - present)
+- Ran production Kubernetes clusters on AWS for 60 services.
+- Wrote Terraform modules for networking, databases and IAM.
+- Built CI/CD pipelines in Jenkins and GitLab CI for every team.
+- Automated operational tasks with Python scripts and small Go services.
+- Set up Prometheus and Grafana monitoring with alerting to PagerDuty.
+- Joined the on-call rota and handled major incidents as incident commander.
+- Mentored three junior engineers through their first year.
