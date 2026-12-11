@@ -7,11 +7,7 @@
 | Model | Role | Get it |
 |---|---|---|
 | HobbyLM-Embed 140M | finds and ranks eligible CV sentences for every job requirement | [Hugging Face](https://huggingface.co/harims95/hobbylm-embed-140m), `pip install langchain-hobbylm`, `ollama pull hariharanms95/hobbylm-embed-140m` |
-| HobbyLM-1B | On test for optional descriptions of the work in each CV; not used for answers | [Public weights](https://huggingface.co/harims95/hobbylm-1B-instruct) |
 | Qwen2.5-3B-Instruct | Optional web helper (not part of this embedding-only CLI): optional descriptions of the work in each CV | [Public weights](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) |
-
-HobbyLM-1B has not passed this demo's live check. This recipe does not offer a `--llm hobbylm-1b` switch.
-
 
 Same CVs, job words rewritten: keyword ATS passes fell from 2 of 3 to 0 of 3 (DevOps); HobbyLM-Embed still quoted the same sentence for 32 of 45 requirements.
 
@@ -258,5 +254,3 @@ All people, companies and schools in the examples are fictional. Product names r
 ## Run it locally. No GPU, no API key.
 
 [Hugging Face (Sentence Transformers)](https://huggingface.co/harims95/hobbylm-embed-140m) · [GGUF](https://huggingface.co/harims95/hobbylm-embed-140m-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-embed-140m-mlx) · [Ollama](https://ollama.com/hariharanms95/hobbylm-embed-140m) · [LangChain](https://pypi.org/project/langchain-hobbylm/) · [Code](https://github.com/fuellabs-ai/hobbylm-embed-140m) · [Docs](https://fuellabs.in/docs/embed)
-
-HobbyLM-1B: [weights](https://huggingface.co/harims95/hobbylm-1B-instruct) · [GGUF](https://huggingface.co/harims95/hobbylm-1B-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-1B-mlx) · [Code](https://github.com/fuellabs-ai/hobbylm-1b).

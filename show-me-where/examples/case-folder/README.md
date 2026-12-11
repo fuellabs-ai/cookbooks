@@ -5,10 +5,7 @@
 | Model | Role | Get it |
 |---|---|---|
 | HobbyLM-Embed 140M | Finds and ranks source passages on CPU | [Hugging Face](https://huggingface.co/harims95/hobbylm-embed-140m) · `pip install langchain-hobbylm` · `ollama pull hariharanms95/hobbylm-embed-140m` |
-| HobbyLM-1B | On test; this script does not support `--llm hobbylm-1b` | [Public weights](https://huggingface.co/harims95/hobbylm-1B-instruct) |
 | Liquid LFM2.5-1.2B | Optional drafts; failed the frozen drafting bar | [Public weights](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct) |
-
-HobbyLM-1B is on test, not used for answers here.
 
 Find the source across a fictional case folder on your own laptop.
 Read both files before drawing a conclusion.
@@ -81,5 +78,3 @@ The fictional `samples/` files are included for this exact run. Outputs are sour
 ## Run it locally. No GPU, no API key.
 
 HobbyLM-Embed: [Hugging Face (Sentence Transformers)](https://huggingface.co/harims95/hobbylm-embed-140m) · [GGUF](https://huggingface.co/harims95/hobbylm-embed-140m-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-embed-140m-mlx) · [Ollama](https://ollama.com/hariharanms95/hobbylm-embed-140m) · [LangChain](https://pypi.org/project/langchain-hobbylm/) · [Code](https://github.com/fuellabs-ai/hobbylm-embed-140m) · [Docs](https://fuellabs.in/docs/embed).
-
-HobbyLM-1B: [Hugging Face](https://huggingface.co/harims95/hobbylm-1B-instruct) · [GGUF](https://huggingface.co/harims95/hobbylm-1B-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-1B-mlx) · [Code](https://github.com/fuellabs-ai/hobbylm-1b).
