@@ -1,0 +1,40 @@
+{
+  "job": "D",
+  "model": "qwen",
+  "default_llm": "qwen2.5-3b",
+  "badge": false,
+  "naming_enabled": true,
+  "hobbylm_jobs": {
+    "J1": {
+      "accuracy": 0.2,
+      "invalid": 0.0,
+      "max_single_answer": 0.7,
+      "passed": false,
+      "mean_ms": 579
+    },
+    "J2": {
+      "accuracy": 0.625,
+      "invalid": 0.0,
+      "max_single_answer": 0.875,
+      "passed": false,
+      "mean_ms": 461
+    },
+    "J3": {
+      "accuracy": 0.425,
+      "invalid": 0.0,
+      "max_single_answer": 0.825,
+      "passed": false,
+      "mean_ms": 1092
+    },
+    "J4": {
+      "accuracy": 0.0,
+      "invalid": 1.0,
+      "max_single_answer": 0.025,
+      "passed": false,
+      "mean_ms": 1082
+    }
+  },
+  "passed_jobs": [],
+  "status": "HobbyLM-1B passed no constrained job. Qwen provides optional suggested names; no new naming pass is claimed.",
+  "proof": "jobs-results.json"
+}
