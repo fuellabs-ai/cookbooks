@@ -1,0 +1,18 @@
+{
+  "demo_pass": false,
+  "answers_enabled": false,
+  "numbers_enabled": false,
+  "counts": {
+    "missed": 25,
+    "correct": 12,
+    "correct_not_found": 14,
+    "wrong": 9,
+    "invented": 4
+  },
+  "number_catches": 13,
+  "number_false_flags": 0,
+  "measurement": "On 16 famous papers, for claims reworded away from the paper's own words, HobbyLM-Embed found the right passage in its top 3 for 0 of 16; keyword search did for 0.",
+  "close_passage_cutoff": 0.68,
+  "answer_display": "collapsed",
+  "answer_disclosure": "In our test of 64 claims this model gave 26 right answers (12 correct, 14 correctly 'not in this paper'), said 'not in this paper' 25 times when the passage was there, and was wrong or invented 13 times. Always read the passages above."
+}

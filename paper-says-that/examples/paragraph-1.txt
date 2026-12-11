@@ -1,0 +1,1 @@
+Token mixing dispenses with loops and sliding filters. Surrounding words on either side together inform the learned encoding. Skip-connected stacks learn deviations rather than direct mappings. This updater adjusts its step using running statistics of derivatives. Bigger predictors need fewer examples for economical fitting and quit early.
