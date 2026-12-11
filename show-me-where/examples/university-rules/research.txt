@@ -1,5 +1,5 @@
 SAMPLE DATA, fictional. All names, rules and dates are invented for this demo.
-Alderwick Mere University — Research Staff Policies
+Alder Creek College — Research Staff Policies
 Published 1 January 2027. Read together with the notices at the end.
 
 [Page 1]
@@ -7,9 +7,9 @@ Published 1 January 2027. Read together with the notices at the end.
 1.1 Research involving human participants requires prospective approval from the ethics committee before recruitment or data collection begins.
 1.2 A material amendment to an approved protocol requires ethics review before implementation. Administrative contact changes may be notified without full review.
 1.3 Participant information must explain the purpose, expected burden and withdrawal arrangements in accessible language.
-1.4 Consent records must be stored separately from identifiable research responses. Access is limited to authorised project staff.
+1.4 Consent records must be stored separately from identifiable research responses. Access is limited to authorized project staff.
 1.5 A serious adverse event must be reported to the ethics committee promptly and in accordance with the approval conditions.
-1.6 Research involving animals requires separate authorisation and confirmation of appropriate facilities and training.
+1.6 Research involving animals requires separate authorization and confirmation of appropriate facilities and training.
 1.7 A student project remains under the responsibility of the named staff investigator. Delegation of tasks does not transfer that responsibility.
 1.8 An ethics approval expires on the stated date. Continuing recruitment after expiry requires renewal before further activity.
 
@@ -29,7 +29,7 @@ Published 1 January 2027. Read together with the notices at the end.
 3.1 The author-accepted manuscript must be lodged in the institutional repository within three months of acceptance, with bibliographic metadata and the acceptance date. This fictional institutional rule applies independently of external assessment requirements.
 3.2 A publisher embargo must be recorded at deposit. The repository team controls public release in accordance with the applicable rights.
 3.3 An article processing charge requires prior approval from the library. Reimbursement is not guaranteed for charges agreed without approval.
-3.4 The corresponding author must check the licence terms and funder conditions before signing a publishing agreement.
+3.4 The corresponding author must check the license terms and funder conditions before signing a publishing agreement.
 3.5 A repository exception request must identify the barrier to compliance and include supporting correspondence. The library records the decision.
 3.6 A preprint may be linked to the final publication record but does not automatically replace the required accepted version.
 3.7 Publications must acknowledge the relevant funding award using the wording required by the sponsor.
@@ -66,7 +66,7 @@ Published 1 January 2027. Read together with the notices at the end.
 6.5 An invention revenue-sharing arrangement is documented before distribution. The enterprise office explains allowable cost deductions.
 6.6 Use of institutional facilities for private consultancy requires prior written agreement and appropriate cost recovery.
 6.7 A staff member with an interest in a supplier must declare it before participating in procurement or contract decisions.
-6.8 A confidentiality agreement must be reviewed by an authorised contracts officer. A researcher must not sign on behalf of the institution without authority.
+6.8 A confidentiality agreement must be reviewed by an authorized contracts officer. A researcher must not sign on behalf of the institution without authority.
 
 [Page 7]
 7. Conference and travel support
@@ -77,29 +77,29 @@ Published 1 January 2027. Read together with the notices at the end.
 7.5 Original receipts and evidence of attendance must accompany an expense claim. Claims must be filed within thirty calendar days of return.
 7.6 An advance must be reconciled against eligible expenditure. Unused funds must be returned to finance.
 7.7 Personal holiday costs attached to a conference journey are not reimbursable. The claimant must identify the research-only cost.
-7.8 A cancelled trip must be reported promptly so refundable costs can be recovered. Avoidable cancellation charges may be declined.
+7.8 A canceled trip must be reported promptly so refundable costs can be recovered. Avoidable cancellation charges may be declined.
 
 [Page 8]
 8. Leave and caring responsibilities
-8.1 Annual leave must be authorised by the line manager before travel is booked. The project delivery plan must account for approved absences.
+8.1 Vacation leave must be authorized by the line manager before travel is booked. The project delivery plan must account for approved absences.
 8.2 Emergency dependants leave permits up to three paid working days for an unforeseen breakdown in care arrangements.
 8.3 Parental leave and pay are determined by the applicable employment policy and individual eligibility. The research office cannot vary entitlement.
 8.4 A phased return after medical absence may be agreed following occupational health advice and a review of essential duties.
-8.5 A request for flexible working must be considered through the formal staff procedure. A fixed-term appointment does not prevent an application.
+8.5 A request for flexible working must be considered through the formal staff procedure. A fixed-semester appointment does not prevent an application.
 8.6 Sabbatical leave requires a research plan and arrangements for covering essential responsibilities. Approval does not imply additional travel funding.
 8.7 Absence during a funded project must be reported where sponsor terms require it. A project extension is a separate application.
 8.8 A staff member must not conduct restricted laboratory activity while medically certified unfit for that activity.
 
 [Page 9]
-9. Fixed-term appointments
-9.1 A fixed-term appointment must state its end date and funding source. Any proposed renewal requires a written contract variation.
+9. Fixed-semester appointments
+9.1 A fixed-semester appointment must state its end date and funding source. Any proposed renewal requires a written contract variation.
 9.2 A review meeting must occur three months before contract expiry to discuss funding prospects, redeployment and handover arrangements.
 9.3 Expiry of external funding does not remove the requirement to follow the institution's employment procedures.
 9.4 A staff member may register for redeployment opportunities during the notice period. Selection remains subject to the advertised criteria.
-9.5 Accrued annual leave should be planned before the contract ends. Any outstanding balance is handled under the employment terms.
+9.5 Accrued vacation leave should be planned before the contract ends. Any outstanding balance is handled under the employment terms.
 9.6 A handover must identify records, equipment and outstanding obligations. Confidential project data remains subject to access controls.
 9.7 A reference may describe the role and confirmed employment dates. Unsubstantiated allegations must not be included.
-9.8 Access to systems after employment ends requires a separate visiting appointment or written authorisation.
+9.8 Access to systems after employment ends requires a separate visiting appointment or written authorization.
 
 [Page 10]
 10. Policy administration and review
@@ -110,7 +110,7 @@ Published 1 January 2027. Read together with the notices at the end.
 10.5 The version in force at the relevant activity date applies unless a notice specifies transitional arrangements.
 10.6 Completed approval records must be retained in the institutional records system. Personal email is not the authoritative record.
 10.7 A delegated signatory may act only within the recorded financial and subject-matter limits of the delegation.
-10.8 Policy training is required for staff with approval responsibilities. A line manager must arrange cover where authorisation is unavailable.
+10.8 Policy training is required for staff with approval responsibilities. A line manager must arrange cover where authorization is unavailable.
 
 [Page 11]
 11. Notices issued since publication
