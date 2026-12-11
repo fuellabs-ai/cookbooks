@@ -14,6 +14,7 @@ Six small cookbooks and a fine-tuning guide for the [HobbyLM-Embed](https://hugg
 | [Say no to ATS](find-the-proof/) | Retrieves the closest CV sentence for each job requirement, showing keyword-screened-out CVs before keyword passes. A person judges the quotes. | Recruiters, job seekers, hiring managers | Requirement-to-sentence retrieval | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/find-the-proof/walkthrough.ipynb) |
 
 | [Does the paper actually say that?](paper-says-that/) | Finds source passages for claims in arXiv papers or fictional local drafts; includes a CPU quickstart and smoke test. | Researchers, reviewers, writers | Passage retrieval | [Open in Colab](https://colab.research.google.com/github/fuellabs-ai/cookbooks/blob/main/paper-says-that/walkthrough.ipynb) |
+| [Case folder](show-me-where/examples/case-folder/) | Search fictional case files and retain file-qualified evidence. | Researchers and case reviewers | Multi-file retrieval | [Read the example](show-me-where/examples/case-folder/) |
 
 ## Fine-tuning guide
 

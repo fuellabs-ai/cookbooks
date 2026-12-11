@@ -1,0 +1,578 @@
+[
+  {
+    "id": "motor-01",
+    "folder": "motor",
+    "question": "Could there be an earlier physical problem affecting this claim?",
+    "type": "reworded",
+    "key_fact": "An old left knee injury from 2022 is recorded.",
+    "answer_passages": [
+      {
+        "file": "Discharge.txt",
+        "text": "The patient reported an old left knee injury sustained in 2022; this history is recorded only here."
+      }
+    ]
+  },
+  {
+    "id": "motor-02",
+    "folder": "motor",
+    "question": "What did the scan show was broken?",
+    "type": "reworded",
+    "key_fact": "A displaced fracture of the left tibial shaft.",
+    "answer_passages": [
+      {
+        "file": "Discharge.txt",
+        "text": "Radiology demonstrated a displaced fracture of the left tibial shaft."
+      }
+    ]
+  },
+  {
+    "id": "motor-03",
+    "folder": "motor",
+    "question": "How long must he avoid putting his full weight on the leg?",
+    "type": "reworded",
+    "key_fact": "Crutches and protected weight bearing for six weeks.",
+    "answer_passages": [
+      {
+        "file": "Discharge.txt",
+        "text": "Protected weight bearing with crutches was advised for six weeks."
+      }
+    ]
+  },
+  {
+    "id": "motor-04",
+    "folder": "motor",
+    "question": "Is the percentage a measure of how much his wages will fall?",
+    "type": "reworded",
+    "key_fact": "No; it concerns the limb, not earning capacity.",
+    "answer_passages": [
+      {
+        "file": "Disability.txt",
+        "text": "The assessment concerns the limb alone and does not quantify loss of earning capacity."
+      }
+    ]
+  },
+  {
+    "id": "motor-05",
+    "folder": "motor",
+    "question": "Has the cover provider already made a final refusal?",
+    "type": "reworded",
+    "key_fact": "No final repudiation has been issued.",
+    "answer_passages": [
+      {
+        "file": "Insurer.txt",
+        "text": "No final repudiation has been issued in this letter."
+      }
+    ]
+  },
+  {
+    "id": "motor-06",
+    "folder": "motor",
+    "question": "Which missing permission paper is holding up the cover provider?",
+    "type": "reworded",
+    "key_fact": "The driving entitlement record is missing.",
+    "answer_passages": [
+      {
+        "file": "Insurer.txt",
+        "text": "Velarith Mutual reserves its position because a driving entitlement record has not been supplied."
+      }
+    ]
+  },
+  {
+    "id": "motor-07",
+    "folder": "motor",
+    "question": "Does the police account agree with the vendor about when the crash happened?",
+    "type": "cross_file",
+    "key_fact": "No: the FIR says 21:10 and the vendor says 20:40 on 12.03.2026.",
+    "answer_passages": [
+      {
+        "file": "FIR.txt",
+        "text": "The occurrence is recorded at 21:10 hours on 12.03.2026 at the east approach to the canal bridge."
+      },
+      {
+        "file": "WitnessA.txt",
+        "text": "The deponent places the collision at 20:40 hours on 12.03.2026."
+      }
+    ]
+  },
+  {
+    "id": "motor-08",
+    "folder": "motor",
+    "question": "Was there documented unpaid time after the hospital stay?",
+    "type": "cross_file",
+    "key_fact": "Yes: discharge was 19.03.2026; unpaid absence ran through 30.04.2026.",
+    "answer_passages": [
+      {
+        "file": "Discharge.txt",
+        "text": "Admission was on 12.03.2026 and discharge on 19.03.2026 at Neralith Care Centre."
+      },
+      {
+        "file": "Salary.txt",
+        "text": "The payroll register records unpaid absence from 13.03.2026 through 30.04.2026."
+      }
+    ]
+  },
+  {
+    "id": "motor-09",
+    "folder": "motor",
+    "question": "Do the vendor and cyclist both identify the scooter driver?",
+    "type": "cross_file",
+    "key_fact": "No; the vendor describes a stationary scooter and the cyclist could not identify its driver.",
+    "answer_passages": [
+      {
+        "file": "WitnessA.txt",
+        "text": "The deponent was beside the tea stall and saw the scooter standing at the verge."
+      },
+      {
+        "file": "WitnessB.txt",
+        "text": "The cyclist did not see who was driving the scooter."
+      }
+    ]
+  },
+  {
+    "id": "motor-10",
+    "folder": "motor",
+    "question": "What is the monthly gross remuneration?",
+    "type": "direct",
+    "key_fact": "INR 28,400 gross per month.",
+    "answer_passages": [
+      {
+        "file": "Salary.txt",
+        "text": "Monthly gross remuneration is INR 28,400 and net pay is INR 25,900."
+      }
+    ]
+  },
+  {
+    "id": "motor-11",
+    "folder": "motor",
+    "question": "What permanent locomotor impairment was assessed?",
+    "type": "direct",
+    "key_fact": "18 percent of the left lower limb.",
+    "answer_passages": [
+      {
+        "file": "Disability.txt",
+        "text": "The board assessed permanent locomotor impairment at 18 percent of the left lower limb."
+      }
+    ]
+  },
+  {
+    "id": "motor-12",
+    "folder": "motor",
+    "question": "When is the disability review scheduled?",
+    "type": "direct",
+    "key_fact": "After twelve months.",
+    "answer_passages": [
+      {
+        "file": "Disability.txt",
+        "text": "Review is scheduled after twelve months."
+      }
+    ]
+  },
+  {
+    "id": "motor-13",
+    "folder": "motor",
+    "question": "What blood alcohol result was recorded?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "motor-14",
+    "folder": "motor",
+    "question": "What final compensation did the tribunal award?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "motor-15",
+    "folder": "motor",
+    "question": "Who was the registered owner of the goods vehicle?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "health-01",
+    "folder": "health",
+    "question": "What is the waiting rule for an illness already present when protection starts?",
+    "type": "reworded",
+    "key_fact": "Thirty-six months of uninterrupted cover are required.",
+    "answer_passages": [
+      {
+        "file": "Policy.txt",
+        "text": "Clause 4.1 excludes expenditure for an ailment existing before inception until completion of thirty-six months of uninterrupted cover."
+      }
+    ]
+  },
+  {
+    "id": "health-02",
+    "folder": "health",
+    "question": "Why did the company say the treatment could not be paid for?",
+    "type": "reworded",
+    "key_fact": "Symptoms preceded risk attachment and the continuous-cover qualifying period was incomplete.",
+    "answer_passages": [
+      {
+        "file": "Repudiation.txt",
+        "text": "The claim is declined because the symptoms antedate attachment of risk and the qualifying continuous-cover interval has not run out."
+      }
+    ]
+  },
+  {
+    "id": "health-03",
+    "folder": "health",
+    "question": "Which organ was taken out in the operation?",
+    "type": "reworded",
+    "key_fact": "The gallbladder was removed laparoscopically.",
+    "answer_passages": [
+      {
+        "file": "Discharge.txt",
+        "text": "Laparoscopic removal of the gallbladder was performed without a recorded operative complication."
+      }
+    ]
+  },
+  {
+    "id": "health-04",
+    "folder": "health",
+    "question": "What does the patient want the reviewer to do now?",
+    "type": "reworded",
+    "key_fact": "Conduct a medical review and issue a reasoned written decision.",
+    "answer_passages": [
+      {
+        "file": "Grievance.txt",
+        "text": "The patient asks for a medical review of the repudiation and a reasoned written decision."
+      }
+    ]
+  },
+  {
+    "id": "health-05",
+    "folder": "health",
+    "question": "Did they get the original payment receipts?",
+    "type": "reworded",
+    "key_fact": "The claims desk acknowledged receipt of original bills on 18.02.2026.",
+    "answer_passages": [
+      {
+        "file": "Emails.txt",
+        "text": "On 18.02.2026 the claims desk acknowledged receipt of the original bills."
+      }
+    ]
+  },
+  {
+    "id": "health-06",
+    "folder": "health",
+    "question": "Is anyone accusing the applicant of making up the expenses?",
+    "type": "reworded",
+    "key_fact": "The letter identifies no allegation of fabricated bills.",
+    "answer_passages": [
+      {
+        "file": "Repudiation.txt",
+        "text": "This letter does not identify any allegation of fabricated bills."
+      }
+    ]
+  },
+  {
+    "id": "health-07",
+    "folder": "health",
+    "question": "How does the rejection explanation connect to the policy exclusion?",
+    "type": "cross_file",
+    "key_fact": "The pre-inception symptoms and incomplete interval correspond to clause 4.1 and its thirty-six month waiting period.",
+    "answer_passages": [
+      {
+        "file": "Repudiation.txt",
+        "text": "The claim is declined because the symptoms antedate attachment of risk and the qualifying continuous-cover interval has not run out."
+      },
+      {
+        "file": "Policy.txt",
+        "text": "Clause 4.1 excludes expenditure for an ailment existing before inception until completion of thirty-six months of uninterrupted cover."
+      }
+    ]
+  },
+  {
+    "id": "health-08",
+    "folder": "health",
+    "question": "Do the form and the medical history tell the same story about earlier symptoms?",
+    "type": "cross_file",
+    "key_fact": "No: the form recalls no earlier consultation, while the history records discomfort since November 2024; symptoms and consultation are distinct.",
+    "answer_passages": [
+      {
+        "file": "Claim.txt",
+        "text": "The form declares that no earlier consultation for the same abdominal complaint is recalled."
+      },
+      {
+        "file": "Discharge.txt",
+        "text": "The history notes intermittent abdominal discomfort from November 2024."
+      }
+    ]
+  },
+  {
+    "id": "health-09",
+    "folder": "health",
+    "question": "Were the requested old consultation papers actually available?",
+    "type": "cross_file",
+    "key_fact": "The patient says no prior consultation papers were available; the claim form recalls no earlier consultation.",
+    "answer_passages": [
+      {
+        "file": "Emails.txt",
+        "text": "On 24.02.2026 the patient replied that no prior outpatient consultation papers were available."
+      },
+      {
+        "file": "Claim.txt",
+        "text": "The form declares that no earlier consultation for the same abdominal complaint is recalled."
+      }
+    ]
+  },
+  {
+    "id": "health-10",
+    "folder": "health",
+    "question": "What sum insured does the schedule give?",
+    "type": "direct",
+    "key_fact": "INR 4,00,000.",
+    "answer_passages": [
+      {
+        "file": "Policy.txt",
+        "text": "Cover commenced on 01.01.2025 and the annual sum insured is INR 4,00,000."
+      }
+    ]
+  },
+  {
+    "id": "health-11",
+    "folder": "health",
+    "question": "What reimbursement amount is claimed?",
+    "type": "direct",
+    "key_fact": "INR 86,750.",
+    "answer_passages": [
+      {
+        "file": "Claim.txt",
+        "text": "The claimant seeks reimbursement of INR 86,750 for the admission ending 08.02.2026."
+      }
+    ]
+  },
+  {
+    "id": "health-12",
+    "folder": "health",
+    "question": "When was the grievance representation delivered?",
+    "type": "direct",
+    "key_fact": "25.02.2026.",
+    "answer_passages": [
+      {
+        "file": "Grievance.txt",
+        "text": "The representation was delivered on 25.02.2026."
+      }
+    ]
+  },
+  {
+    "id": "health-13",
+    "folder": "health",
+    "question": "What genetic test result did the insurer rely on?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "health-14",
+    "folder": "health",
+    "question": "Which ombudsman award resolved the dispute?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "health-15",
+    "folder": "health",
+    "question": "What premium will apply at the next renewal?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "employment-01",
+    "folder": "employment",
+    "question": "What did they say he had taken out of the office systems?",
+    "type": "reworded",
+    "key_fact": "The alleged unauthorised export was the customer contact register.",
+    "answer_passages": [
+      {
+        "file": "ShowCause.txt",
+        "text": "The alleged misconduct is unauthorised export of the customer contact register to a personal storage device."
+      }
+    ]
+  },
+  {
+    "id": "employment-02",
+    "folder": "employment",
+    "question": "What does he say the copied material really was?",
+    "type": "reworded",
+    "key_fact": "Public product brochures, not customer records.",
+    "answer_passages": [
+      {
+        "file": "Reply.txt",
+        "text": "The employee denies taking customer records and says the copied folder contained public product brochures."
+      }
+    ]
+  },
+  {
+    "id": "employment-03",
+    "folder": "employment",
+    "question": "Did the final letter describe any chance to speak in person?",
+    "type": "reworded",
+    "key_fact": "It records no completed oral hearing.",
+    "answer_passages": [
+      {
+        "file": "Termination.txt",
+        "text": "The letter does not record any completed oral hearing."
+      }
+    ]
+  },
+  {
+    "id": "employment-04",
+    "folder": "employment",
+    "question": "Must the starter cash be paid back if he exits in the first year?",
+    "type": "reworded",
+    "key_fact": "Yes: INR 75,000 if service ends within twelve months.",
+    "answer_passages": [
+      {
+        "file": "Appointment.txt",
+        "text": "A joining payment of INR 75,000 must be returned if service ends within twelve months."
+      }
+    ]
+  },
+  {
+    "id": "employment-05",
+    "folder": "employment",
+    "question": "Where can he challenge the internal disciplinary decision?",
+    "type": "reworded",
+    "key_fact": "The review panel, within fifteen days.",
+    "answer_passages": [
+      {
+        "file": "Policy.txt",
+        "text": "An appeal against disciplinary action may be addressed to the review panel within fifteen days."
+      }
+    ]
+  },
+  {
+    "id": "employment-06",
+    "folder": "employment",
+    "question": "What proof did the accusation fail to attach about the copied contents?",
+    "type": "reworded",
+    "key_fact": "No forensic report establishing the copied contents was enclosed.",
+    "answer_passages": [
+      {
+        "file": "ShowCause.txt",
+        "text": "The notice encloses no forensic report establishing the contents of the copied material."
+      }
+    ]
+  },
+  {
+    "id": "employment-07",
+    "folder": "employment",
+    "question": "Does the final payment offer match the joining letter on notice?",
+    "type": "cross_file",
+    "key_fact": "No: the appointment provides ninety days notice or salary in lieu; termination offers thirty days basic salary.",
+    "answer_passages": [
+      {
+        "file": "Appointment.txt",
+        "text": "After confirmation either side must give ninety days written notice or salary in lieu thereof."
+      },
+      {
+        "file": "Termination.txt",
+        "text": "The letter offers thirty days of basic salary as separation payment."
+      }
+    ]
+  },
+  {
+    "id": "employment-08",
+    "folder": "employment",
+    "question": "Was the people team promise followed by the end-of-service order?",
+    "type": "cross_file",
+    "key_fact": "No: the email promised ninety days to serve notice; the order ends employment immediately.",
+    "answer_passages": [
+      {
+        "file": "Emails.txt",
+        "text": "On 02.05.2026 the people team assured the employee that any employer-led separation would allow ninety days to serve notice."
+      },
+      {
+        "file": "Termination.txt",
+        "text": "Employment is brought to an end with immediate effect on 11.05.2026 for alleged unauthorised data removal."
+      }
+    ]
+  },
+  {
+    "id": "employment-09",
+    "folder": "employment",
+    "question": "Did the written defence respond to the export accusation?",
+    "type": "cross_file",
+    "key_fact": "Yes: it denies customer-record removal and describes public brochures instead.",
+    "answer_passages": [
+      {
+        "file": "ShowCause.txt",
+        "text": "The alleged misconduct is unauthorised export of the customer contact register to a personal storage device."
+      },
+      {
+        "file": "Reply.txt",
+        "text": "The employee denies taking customer records and says the copied folder contained public product brochures."
+      }
+    ]
+  },
+  {
+    "id": "employment-10",
+    "folder": "employment",
+    "question": "How long does probation last?",
+    "type": "direct",
+    "key_fact": "Six months, extendable once by three months.",
+    "answer_passages": [
+      {
+        "file": "Policy.txt",
+        "text": "Probation lasts six months and may be extended once by three months."
+      }
+    ]
+  },
+  {
+    "id": "employment-11",
+    "folder": "employment",
+    "question": "What annual fixed remuneration was offered?",
+    "type": "direct",
+    "key_fact": "INR 9,60,000.",
+    "answer_passages": [
+      {
+        "file": "Appointment.txt",
+        "text": "Annual fixed remuneration is INR 9,60,000."
+      }
+    ]
+  },
+  {
+    "id": "employment-12",
+    "folder": "employment",
+    "question": "What date does the termination take effect?",
+    "type": "direct",
+    "key_fact": "11.05.2026, immediately.",
+    "answer_passages": [
+      {
+        "file": "Termination.txt",
+        "text": "Employment is brought to an end with immediate effect on 11.05.2026 for alleged unauthorised data removal."
+      }
+    ]
+  },
+  {
+    "id": "employment-13",
+    "folder": "employment",
+    "question": "What severance did the labour court finally order?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "employment-14",
+    "folder": "employment",
+    "question": "What was the employees performance rating last year?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  },
+  {
+    "id": "employment-15",
+    "folder": "employment",
+    "question": "Who bought the personal storage device?",
+    "type": "absent",
+    "key_fact": "NOT IN THE DOCUMENT",
+    "answer_passages": []
+  }
+]
