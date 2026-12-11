@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "feedback-v2-001",
+    "text": "Too expensive.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-002",
+    "text": "Can't justify $11.99.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-003",
+    "text": "Cancelled after the trial because the monthly fee is out of my budget.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-004",
+    "text": "Love the convenience, hate paying this much just to be a member.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-005",
+    "text": "A cheaper plan for people ordering twice a month would get me back.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-006",
+    "text": "$11.99 before I've even bought dinner? nah.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-007",
+    "text": "The subscription costs more than the delivery savings I actually use.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-008",
+    "text": "Students need a lower membership price, seriously.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-009",
+    "text": "I turned off renewal when I saw the new rate.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-010",
+    "text": "Good service but I cannot afford another monthly bill.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-011",
+    "text": "Your annual plan is still too much money upfront.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-012",
+    "text": "Could you charge per week instead of asking for a whole month?",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-013",
+    "text": "Not paying premium money for the same menu I can browse free.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-014",
+    "text": "My trial ended and the price made the decision for me.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-015",
+    "text": "We only order on Fridays, so membership feels like wasted money.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-016",
+    "text": "The family tier is priced beyond what our household can spend.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-017",
+    "text": "I would subscribe at $4.99; the current charge is a hard no.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-018",
+    "text": "Since the fee went up I've been ordering without the paid plan.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-019",
+    "text": "Please add a basic membership without all the expensive extras.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-020",
+    "text": "It takes too many orders to earn back the subscription cost.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-021",
+    "text": "The renewal amount is ridiculous for occasional customers.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-022",
+    "text": "Honestly a lovely app, just outside my price range.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-023",
+    "text": "I can't keep this plan alongside rent and groceries.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-024",
+    "text": "Half the subscription price and you'd have a loyal customer.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-025",
+    "text": "Does anybody really save enough to cover that membership fee?",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-026",
+    "text": "Cancelled my paid account to cut spending, not because the food was bad.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-027",
+    "text": "The monthly charge is why I haven't recommended the premium plan.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-028",
+    "text": "Budget-friendly subscription options are missing here.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-029",
+    "text": "Would happily pay a small fee, but not five hundred every month.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-030",
+    "text": "Pricing excludes folks who use delivery as an occasional treat.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-031",
+    "text": "I let the membership expire after doing the maths on the savings.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-032",
+    "text": "The student discount barely makes a dent in the subscription bill.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-033",
+    "text": "A pay-as-you-order option would suit me better than this costly plan.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-034",
+    "text": "This membership is a luxury I can't justify right now.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-035",
+    "text": "Your premium tier used to be decent value; today's rate isn't.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-036",
+    "text": "Why is the smallest paid plan so expensive?",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-037",
+    "text": "Had to choose between this subscription and something I actually need.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-038",
+    "text": "Please stop raising the membership price each time I renew.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-039",
+    "text": "The cost of joining is higher than what I save on deliveries.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-040",
+    "text": "I was ready to upgrade until the payment screen showed the monthly fee.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-041",
+    "text": "Wish there was a low-cost tier for one person.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-042",
+    "text": "The paid plan makes sense for daily orders, not my usage.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-043",
+    "text": "Too pricey for what membership gives you tbh.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-044",
+    "text": "I keep looking for a subscription sale because full price is unaffordable.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-045",
+    "text": "Our office stopped buying memberships after the latest price increase.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-046",
+    "text": "I'd rather pay a delivery charge occasionally than that subscription amount.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-047",
+    "text": "The renewal fee ate up my entire takeout budget.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-048",
+    "text": "There should be a less expensive plan with fewer benefits.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-049",
+    "text": "Couldn't convince my partner that the subscription was worth the money.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-050",
+    "text": "I cancelled because the membership rate is high, please record that reason.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-051",
+    "text": "My trial was useful but the paid version costs a fortune.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-052",
+    "text": "Once the introductory price disappeared, so did the value.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-053",
+    "text": "Still waiting for a subscription I can afford on a small salary.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-054",
+    "text": "Can you bring back the old membership price?",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-055",
+    "text": "Paying for three months at a time doesn't make the plan cheaper enough.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-056",
+    "text": "One more subscription fee is a stretch, especially at this price.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-057",
+    "text": "The premium membership is expensive compared with my actual savings.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-058",
+    "text": "A local-delivery-only plan at a lower price would be enough for me.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-059",
+    "text": "Would renew if the annual subscription were substantially cheaper.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-060",
+    "text": "$11.99 feels wild when I order two meals a month.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-061",
+    "text": "I like the app enough to pay, just not this much.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-062",
+    "text": "Membership pricing seems aimed at a very different budget from mine.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-063",
+    "text": "The quoted monthly amount put me off signing up.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-064",
+    "text": "No complaints about delivery; I left solely because of subscription cost.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-065",
+    "text": "A smaller fee for light users would make this plan worthwhile.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-066",
+    "text": "I can't see the value in renewing at the current price.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-067",
+    "text": "Paid membership became the first thing I cut from my expenses.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-068",
+    "text": "That subscription charge is beyond what I consider reasonable.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-069",
+    "text": "Hoping for a genuinely affordable membership rather than another bundle.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-070",
+    "text": "The plan is nice, the price is the dealbreaker.",
+    "theme": "pricing"
+  },
+  {
+    "id": "feedback-v2-071",
+    "text": "Dinner reached me after everyone had gone to bed.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-072",
+    "text": "The courier needed ninety minutes for a restaurant two streets away.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-073",
+    "text": "Still watching a ten-minute estimate forty minutes later.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-074",
+    "text": "My lunch break finished before the rider arrived.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-075",
+    "text": "Please give delivery times you can actually meet.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-076",
+    "text": "We had to make toast while waiting for the main order.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-077",
+    "text": "An hour late again. I'm hungry, not collecting excuses.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-078",
+    "text": "The driver stayed at the pickup spot forever before setting off.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-079",
+    "text": "A promised half-hour delivery turned into a two-hour wait.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-080",
+    "text": "I scheduled lunch for noon and got it at nearly two.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-081",
+    "text": "Meals never seem to reach our building within the estimated window.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-082",
+    "text": "Can the rider be assigned before the food has been sitting there for ages?",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-083",
+    "text": "We missed the start of the film because dinner was so delayed.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-084",
+    "text": "The arrival timer keeps adding minutes instead of counting down.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-085",
+    "text": "Ordered well before the meeting; it still arrived after the meeting ended.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-086",
+    "text": "My food took so long I lost my appetite.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-087",
+    "text": "Why offer express delivery if it uses the whole evening?",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-088",
+    "text": "The parcel finally came just as I was leaving for work.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-089",
+    "text": "Three different ETAs and not one was close.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-090",
+    "text": "Nobody collected the order from the kitchen for almost an hour.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-091",
+    "text": "I'm okay with a wait, but tell me the real arrival time.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-092",
+    "text": "This was meant to be a quick lunch, not an afternoon project.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-093",
+    "text": "Our guests were already heading home when the bags showed up.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-094",
+    "text": "Delivery speed has become noticeably worse lately.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-095",
+    "text": "The rider went round the neighbourhood twice and made us wait longer.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-096",
+    "text": "A short-distance meal shouldn't spend that much time in transit.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-097",
+    "text": "Your estimate said here by seven; we ate after nine.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-098",
+    "text": "I had to ring the restaurant to find out why pickup hadn't happened.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-099",
+    "text": "By the time it arrived I had cooked something else.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-100",
+    "text": "Please sort out how long riders wait between pickup and delivery.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-101",
+    "text": "Waited so long for dinner that the kids fell asleep.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-102",
+    "text": "The promised delivery slot was missed by more than an hour.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-103",
+    "text": "For a nearby kitchen this delay is hard to understand.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-104",
+    "text": "It took ages to find a courier after the restaurant marked it ready.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-105",
+    "text": "The app needs more realistic timing when the roads are busy.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-106",
+    "text": "Lunch showed up halfway through my next shift.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-107",
+    "text": "I keep ordering earlier and it somehow still arrives late.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-108",
+    "text": "The food travelled slower than if I'd walked over to collect it.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-109",
+    "text": "Had a great meal, eventually. Getting it here took far too long.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-110",
+    "text": "Courier assignment alone took most of my dinner break.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-111",
+    "text": "Kept getting told five more minutes until the whole hour was gone.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-112",
+    "text": "Our delivery was late enough that we asked a neighbour for snacks.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-113",
+    "text": "Please don't promise fast arrival when the kitchen is this far behind.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-114",
+    "text": "The restaurant finished at six but nobody delivered until eight.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-115",
+    "text": "I spent more time waiting for the parcel than preparing tomorrow's lunch.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-116",
+    "text": "Scheduled delivery did not arrive in the time range I selected.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-117",
+    "text": "Dinner was supposed to be a convenience and instead became a long wait.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-118",
+    "text": "That extra stop on the rider's route pushed our meal back nearly an hour.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-119",
+    "text": "It's frustrating when the delivery date is today but the meal takes all evening.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-120",
+    "text": "Can someone investigate the repeated delays on evening orders?",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-121",
+    "text": "My order arrived after the café had already closed for the night.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-122",
+    "text": "Almost cancelled because there was no sign of a rider for so long.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-123",
+    "text": "The tracking estimate stayed on arriving soon for an absurd amount of time.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-124",
+    "text": "A delivery that misses the lunch hour isn't useful to me.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-125",
+    "text": "I need my food sooner, even if that means fewer restaurants to choose from.",
+    "theme": "delivery delay"
+  },
+  {
+    "id": "feedback-v2-126",
+    "text": "Half the dishes we paid for weren't in the bag.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-127",
+    "text": "Two drinks on the receipt, zero drinks delivered.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-128",
+    "text": "They forgot the rice that comes with the curry.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-129",
+    "text": "Only one meal turned up even though I bought a pair.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-130",
+    "text": "My dessert was missing from an otherwise correct order.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-131",
+    "text": "Please count the containers before sealing the parcel.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-132",
+    "text": "The family combo arrived without the children's portion.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-133",
+    "text": "Paid extra for bread and none was packed.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-134",
+    "text": "Everything tasted good, but the starter never appeared.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-135",
+    "text": "I opened the bag to find a main course short.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-136",
+    "text": "Where is the side salad listed on my bill?",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-137",
+    "text": "The kitchen left out both of the sauces I purchased.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-138",
+    "text": "Our order had three boxes instead of four.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-139",
+    "text": "Nobody included the soup from the meal deal.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-140",
+    "text": "The extra portion I added at checkout wasn't delivered.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-141",
+    "text": "The receipt shows the full order but the bag doesn't contain it.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-142",
+    "text": "My breakfast came without the juice I selected.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-143",
+    "text": "We had to share because one person's dinner was absent.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-144",
+    "text": "Please check combo components; the bread keeps being left out.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-145",
+    "text": "I got the noodles and no dumplings, despite paying for both.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-146",
+    "text": "The parcel was missing an entire lunch box.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-147",
+    "text": "The restaurant packed the mains but skipped our sides.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-148",
+    "text": "Bought a drink for each person and received only one.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-149",
+    "text": "An item is missing every time we order a larger meal.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-150",
+    "text": "I shouldn't have to send pictures to prove the chips aren't there.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-151",
+    "text": "Today's delivery omitted the snack I bought with lunch.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-152",
+    "text": "The paid topping came on neither of the bowls.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-153",
+    "text": "One burger was left out of our takeout order.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-154",
+    "text": "The second breakfast never made it into the package.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-155",
+    "text": "There's no ice cream in the bag, only the waffle.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-156",
+    "text": "My order feels unfinished without the side dish I paid for.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-157",
+    "text": "The delivery was short by two containers.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-158",
+    "text": "One of our mains was missing and we noticed only after opening everything.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-159",
+    "text": "Is there no final packing check? My drink got forgotten again.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-160",
+    "text": "The invoice includes the sweets, but they didn't arrive.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-161",
+    "text": "Paid for a full platter; the bread section wasn't supplied.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-162",
+    "text": "I received part of my order, not all of it.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-163",
+    "text": "The extras I ticked were charged but left at the kitchen.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-164",
+    "text": "Our lunch arrived with an empty space where the third box should be.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-165",
+    "text": "The meal bundle was incomplete because the dessert was absent.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-166",
+    "text": "Could someone make sure the bottled water actually gets packed?",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-167",
+    "text": "I was looking forward to the starter and it wasn't sent.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-168",
+    "text": "The garlic bread from my combo is nowhere to be found.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-169",
+    "text": "No dip cups were included even though they were separate paid items.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-170",
+    "text": "All I need is for the number of delivered dishes to match the bill.",
+    "theme": "missing items"
+  },
+  {
+    "id": "feedback-v2-171",
+    "text": "My cancelled-order payment still hasn't been returned.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-172",
+    "text": "A week has passed since you approved the refund.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-173",
+    "text": "The wallet credit you promised is not showing anywhere.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-174",
+    "text": "Please reverse the money taken for a failed checkout.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-175",
+    "text": "I'm waiting for reimbursement, not another automated email.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-176",
+    "text": "The bank account has no sign of the refund you marked complete.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-177",
+    "text": "When will the cancelled charge actually come back?",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-178",
+    "text": "I need the money back from an order that never went ahead.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-179",
+    "text": "Support keeps saying processed but my balance hasn't changed.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-180",
+    "text": "The refund deadline passed yesterday and nothing arrived.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-181",
+    "text": "Why does returning a payment take longer than taking it?",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-182",
+    "text": "An approved refund has been stuck for twelve days.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-183",
+    "text": "You owe me the charge for the duplicate transaction.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-184",
+    "text": "Please give me an actual date for the repayment.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-185",
+    "text": "Still checking my statement for money you said you'd returned.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-186",
+    "text": "The refund tracker hasn't moved beyond pending.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-187",
+    "text": "I cancelled within minutes but the payment is still with you.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-188",
+    "text": "Can this be sent back to my card instead of an empty promise?",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-189",
+    "text": "Neither my wallet nor my bank has received the reversal.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-190",
+    "text": "Three support chats later, the reimbursement remains unresolved.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-191",
+    "text": "It says refund initiated, which apparently means wait forever.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-192",
+    "text": "I bought another meal while waiting for the first payment to be returned.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-193",
+    "text": "The cancelled payment needs to be credited back promptly.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-194",
+    "text": "My available balance is lower because your refund hasn't cleared.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-195",
+    "text": "I was told two days for the reversal; it's been much longer.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-196",
+    "text": "The money for the rejected order should not still be missing.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-197",
+    "text": "Please finish the repayment rather than opening another support ticket.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-198",
+    "text": "Has the refund actually left your side? My bank says no.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-199",
+    "text": "I'm not asking for a coupon, I'm asking for the charged amount back.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-200",
+    "text": "The credit for my cancellation never appeared in transaction history.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-201",
+    "text": "A refund confirmation is useless without the money arriving.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-202",
+    "text": "I need that pending reversal to pay for something else.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-203",
+    "text": "Every reply gives a new waiting period for the same refund.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-204",
+    "text": "The order was voided but the charge has yet to be undone.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-205",
+    "text": "Waiting this long for an approved reimbursement is unreasonable.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-206",
+    "text": "Your refund status and my account statement don't agree.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-207",
+    "text": "Could you return my payment without making me chase it again?",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-208",
+    "text": "It's the delayed repayment that's stopping me ordering now.",
+    "theme": "refund delay"
+  },
+  {
+    "id": "feedback-v2-209",
+    "text": "The app shuts itself when I open the basket.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-210",
+    "text": "Checkout freezes and then I'm back on my home screen.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-211",
+    "text": "Can't finish an order because the app keeps crashing.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-212",
+    "text": "Since the update it closes as soon as I tap a restaurant.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-213",
+    "text": "A blank screen flashes before the whole application quits.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-214",
+    "text": "Please fix the crash on the payment page.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-215",
+    "text": "It hangs until I force-close it and start over.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-216",
+    "text": "My cart disappeared when the app suddenly stopped responding.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-217",
+    "text": "The application won't stay open long enough to browse.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-218",
+    "text": "Adding a second item makes it crash every time.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-219",
+    "text": "There is a spinning screen and then the process dies.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-220",
+    "text": "I can search for food, but opening a result closes everything.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-221",
+    "text": "The latest release freezes on launch on my phone.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-222",
+    "text": "It exits halfway through entering delivery instructions.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-223",
+    "text": "App's cooked lol, just crashes when I press pay.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-224",
+    "text": "Repeatedly getting kicked out of the application during checkout.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-225",
+    "text": "The basket view locks up until the phone asks me to close it.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-226",
+    "text": "I had to restart the app four times to get past the menu.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-227",
+    "text": "Whatever changed in the update made the app unstable.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-228",
+    "text": "Choosing a payment method causes an immediate crash.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-229",
+    "text": "It becomes completely unresponsive when I scroll through dishes.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-230",
+    "text": "I'd love to order if the application would stop force quitting.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-231",
+    "text": "A tap on reorder sends me straight to the phone launcher.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-232",
+    "text": "The interface freezes with no buttons responding at all.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-233",
+    "text": "I reinstalled it and it still crashes while loading my basket.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-234",
+    "text": "Please investigate the unexpected shutdown after signing in.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-235",
+    "text": "The app died before I could confirm the order.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-236",
+    "text": "Every attempt to edit the cart ends in a frozen screen.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-237",
+    "text": "Opening the offers tab causes the application to close.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-238",
+    "text": "It worked yesterday; now the app crashes after the splash screen.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-239",
+    "text": "There's a reproducible crash when I remove the last basket item.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-240",
+    "text": "I can't use the service while the software keeps hanging.",
+    "theme": "app crashes"
+  },
+  {
+    "id": "feedback-v2-241",
+    "text": "Let me hide dishes containing peanuts.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-242",
+    "text": "A vegan-only restaurant filter would save a lot of scrolling.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-243",
+    "text": "I'm trying to find gluten-free meals and search isn't helping.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-244",
+    "text": "Please list allergens before I get to the basket.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-245",
+    "text": "Can I exclude dairy from the menus I see?",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-246",
+    "text": "Vegetarian results shouldn't require opening every individual dish.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-247",
+    "text": "I need a way to find meals without eggs.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-248",
+    "text": "Show me which dishes contain shellfish so I can avoid them.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-249",
+    "text": "Saving dietary restrictions on my profile would be useful.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-250",
+    "text": "There are so many menus and no nut-free search option.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-251",
+    "text": "Could the ingredient list be easier to filter by?",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-252",
+    "text": "I'd like all meat dishes hidden while browsing.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-253",
+    "text": "The search needs a lactose-free toggle.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-254",
+    "text": "Please add an option for people avoiding gluten.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-255",
+    "text": "I want to choose restaurants that can handle my food allergy.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-256",
+    "text": "A filter for dishes without sesame would make ordering much easier.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-257",
+    "text": "I keep reading every description to work out what's plant based.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-258",
+    "text": "Let us remove ingredients from search results, not just sort by cuisine.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-259",
+    "text": "Finding a vegan dinner shouldn't take fifteen menu visits.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-260",
+    "text": "Can allergens be searchable instead of buried in tiny text?",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-261",
+    "text": "I'd use an egg-free filter on almost every order.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-262",
+    "text": "Please make it possible to browse only dairy-free dishes.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-263",
+    "text": "I wish the app remembered which ingredients I cannot eat.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-264",
+    "text": "There should be a clear vegetarian switch next to the search bar.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-265",
+    "text": "Tell me which meals are safe for a peanut allergy before checkout.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-266",
+    "text": "A dietary preference setting would help narrow the restaurant list.",
+    "theme": "dietary filters"
+  },
+  {
+    "id": "feedback-v2-267",
+    "text": "My phone keeps buzzing with promotional offers.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-268",
+    "text": "Please stop the repeated discount notifications.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-269",
+    "text": "I only want updates about an order I've placed.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-270",
+    "text": "Turning off marketing alerts doesn't seem to do anything.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-271",
+    "text": "Three sale messages during a meeting is too many.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-272",
+    "text": "Your coupons keep interrupting me throughout the day.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-273",
+    "text": "Can I silence promotions without missing delivery updates?",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-274",
+    "text": "The same deal notification arrived twice this morning.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-275",
+    "text": "I uninstalled the app because it wouldn't stop pinging me.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-276",
+    "text": "Quiet hours ought to apply to your advertising messages.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-277",
+    "text": "Please give me separate switches for offers and order status.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-278",
+    "text": "A marketing push at midnight is not welcome.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-279",
+    "text": "The constant sale alerts make me regret allowing notifications.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-280",
+    "text": "I do not need a reminder to order food every few hours.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-281",
+    "text": "Why am I still getting offer messages after unsubscribing?",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-282",
+    "text": "The promotional notification volume is getting ridiculous.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-283",
+    "text": "A single weekly deals message would be plenty.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-284",
+    "text": "My notification tray is full of adverts from this app.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-285",
+    "text": "Stop nagging me about offers when I haven't opened the app.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-286",
+    "text": "I chose no marketing, yet the promotional pings continue.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-287",
+    "text": "Please respect the notification preferences I already saved.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-288",
+    "text": "The barrage of discount alerts is spoiling an otherwise useful app.",
+    "theme": "notification spam"
+  },
+  {
+    "id": "feedback-v2-289",
+    "text": "The map marker points to the building behind mine.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-290",
+    "text": "Saved my flat correctly but riders get routed to the wrong street.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-291",
+    "text": "Please let me drag the pin to our actual entrance.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-292",
+    "text": "The courier keeps being sent to a gate that doesn't open.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-293",
+    "text": "My house number is right; the coordinates are not.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-294",
+    "text": "The address picker won't keep the location I select.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-295",
+    "text": "GPS places this apartment block on the other side of the road.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-296",
+    "text": "An entrance marker would prevent the driver going round in circles.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-297",
+    "text": "Every saved location snaps back to my old house.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-298",
+    "text": "The pin is so far off that I have to meet riders outside the lane.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-299",
+    "text": "I can't position the delivery marker precisely enough for this building.",
+    "theme": "address pin"
+  },
+  {
+    "id": "feedback-v2-300",
+    "text": "Your map sends deliveries to the back of our complex.",
+    "theme": "address pin"
+  }
+]
