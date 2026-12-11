@@ -1,0 +1,120 @@
+SAMPLE DATA, fictional. All names, rules and dates are invented for this demo.
+Alderwick Mere University — Research Staff Policies
+Published 1 January 2027. Read together with the notices at the end.
+
+[Page 1]
+1. Research ethics approval
+1.1 Research involving human participants requires prospective approval from the ethics committee before recruitment or data collection begins.
+1.2 A material amendment to an approved protocol requires ethics review before implementation. Administrative contact changes may be notified without full review.
+1.3 Participant information must explain the purpose, expected burden and withdrawal arrangements in accessible language.
+1.4 Consent records must be stored separately from identifiable research responses. Access is limited to authorised project staff.
+1.5 A serious adverse event must be reported to the ethics committee promptly and in accordance with the approval conditions.
+1.6 Research involving animals requires separate authorisation and confirmation of appropriate facilities and training.
+1.7 A student project remains under the responsibility of the named staff investigator. Delegation of tasks does not transfer that responsibility.
+1.8 An ethics approval expires on the stated date. Continuing recruitment after expiry requires renewal before further activity.
+
+[Page 2]
+2. Data management and international collaboration
+2.1 A data management plan is required before a funded project begins. It identifies storage, access, retention and proposed sharing arrangements.
+2.2 Transfer of identifiable participant records to an overseas collaborator requires an approved data-sharing agreement and a privacy review before transmission.
+2.3 Raw research records must be retained for ten years after project closure unless a funder or legal requirement specifies a longer period.
+2.4 Encrypted institutional storage must be used for restricted research material. Personal consumer-storage accounts are not approved repositories.
+2.5 A public dataset must be checked for direct and indirect identifiers before release. Removing names alone does not establish anonymity.
+2.6 A suspected data breach must be reported immediately to the information governance office. Project staff must preserve relevant evidence.
+2.7 External collaborators receive access only to the material necessary for the agreed purpose. Access must be removed when the collaboration ends.
+2.8 A departure plan must identify custodianship of research records. Staff must not remove the sole institutional copy when employment ends.
+
+[Page 3]
+3. Open access and repository deposit
+3.1 The author-accepted manuscript must be lodged in the institutional repository within three months of acceptance, with bibliographic metadata and the acceptance date. This fictional institutional rule applies independently of external assessment requirements.
+3.2 A publisher embargo must be recorded at deposit. The repository team controls public release in accordance with the applicable rights.
+3.3 An article processing charge requires prior approval from the library. Reimbursement is not guaranteed for charges agreed without approval.
+3.4 The corresponding author must check the licence terms and funder conditions before signing a publishing agreement.
+3.5 A repository exception request must identify the barrier to compliance and include supporting correspondence. The library records the decision.
+3.6 A preprint may be linked to the final publication record but does not automatically replace the required accepted version.
+3.7 Publications must acknowledge the relevant funding award using the wording required by the sponsor.
+3.8 A correction or retraction must be linked to the repository record promptly. The original record must not be silently deleted.
+
+[Page 4]
+4. Authorship and contribution
+4.1 Authorship requires a substantial scholarly contribution and accountability for the published work. Administrative seniority alone is insufficient.
+4.2 The order of authors must be discussed early and reviewed when contributions change. The agreement should be recorded by the project lead.
+4.3 All listed authors must approve the submitted version and the contribution statement. An author cannot be added without consent.
+4.4 A contribution that does not meet authorship criteria should be acknowledged with the contributor's agreement.
+4.5 An authorship dispute should first be referred to the research director for mediation. Submission may be paused pending resolution.
+4.6 Artificial intelligence systems cannot be named as authors. Any permitted assistance must be disclosed according to publisher requirements.
+4.7 A corresponding author coordinates communication but does not acquire sole ownership of the underlying research.
+4.8 Guest authorship and omission of a qualifying contributor may constitute research misconduct and are subject to investigation.
+
+[Page 5]
+5. Research integrity and misconduct
+5.1 Fabrication, falsification and plagiarism constitute research misconduct. Honest error and reasonable scientific disagreement are distinguished from misconduct.
+5.2 An allegation must be submitted to the research integrity officer with sufficient particulars to permit preliminary assessment.
+5.3 Relevant records must be preserved during an investigation. Staff must not alter or destroy source data after receiving notice.
+5.4 The respondent receives the substance of the allegation and a fair opportunity to respond, subject to necessary protection of witnesses.
+5.5 An investigator must declare conflicts of interest. An independent panel determines whether the allegation is substantiated.
+5.6 A person reporting concerns in good faith must not suffer retaliation. Deliberately false allegations may be investigated separately.
+5.7 Where a finding affects a publication, the institution coordinates appropriate correction or retraction with the publisher.
+5.8 An investigation outcome is communicated to the parties to the extent permitted by confidentiality and employment obligations.
+
+[Page 6]
+6. Intellectual property and spin-outs
+6.1 A potentially patentable invention must be disclosed to the enterprise office before public presentation or other non-confidential disclosure.
+6.2 Ownership of employee-created intellectual property is determined by the employment agreement and any applicable sponsor agreement.
+6.3 A proposed spin-out requires approval of the business plan, ownership arrangements and management of conflicts of interest.
+6.4 A material transfer agreement is required before a proprietary research material is supplied outside the institution.
+6.5 An invention revenue-sharing arrangement is documented before distribution. The enterprise office explains allowable cost deductions.
+6.6 Use of institutional facilities for private consultancy requires prior written agreement and appropriate cost recovery.
+6.7 A staff member with an interest in a supplier must declare it before participating in procurement or contract decisions.
+6.8 A confidentiality agreement must be reviewed by an authorised contracts officer. A researcher must not sign on behalf of the institution without authority.
+
+[Page 7]
+7. Conference and travel support
+7.1 Conference travel support requires approval before bookings are made. The application must identify the research purpose and an estimated budget.
+7.2 The standard conference support ceiling is six hundred pounds per person per financial year. Notice 2027/21 may supersede this ceiling.
+7.3 Economy travel is the default reimbursable fare. An accessibility or medical adjustment requires documented approval.
+7.4 A travel risk assessment is required for overseas fieldwork. Insurance must be confirmed before departure.
+7.5 Original receipts and evidence of attendance must accompany an expense claim. Claims must be filed within thirty calendar days of return.
+7.6 An advance must be reconciled against eligible expenditure. Unused funds must be returned to finance.
+7.7 Personal holiday costs attached to a conference journey are not reimbursable. The claimant must identify the research-only cost.
+7.8 A cancelled trip must be reported promptly so refundable costs can be recovered. Avoidable cancellation charges may be declined.
+
+[Page 8]
+8. Leave and caring responsibilities
+8.1 Annual leave must be authorised by the line manager before travel is booked. The project delivery plan must account for approved absences.
+8.2 Emergency dependants leave permits up to three paid working days for an unforeseen breakdown in care arrangements.
+8.3 Parental leave and pay are determined by the applicable employment policy and individual eligibility. The research office cannot vary entitlement.
+8.4 A phased return after medical absence may be agreed following occupational health advice and a review of essential duties.
+8.5 A request for flexible working must be considered through the formal staff procedure. A fixed-term appointment does not prevent an application.
+8.6 Sabbatical leave requires a research plan and arrangements for covering essential responsibilities. Approval does not imply additional travel funding.
+8.7 Absence during a funded project must be reported where sponsor terms require it. A project extension is a separate application.
+8.8 A staff member must not conduct restricted laboratory activity while medically certified unfit for that activity.
+
+[Page 9]
+9. Fixed-term appointments
+9.1 A fixed-term appointment must state its end date and funding source. Any proposed renewal requires a written contract variation.
+9.2 A review meeting must occur three months before contract expiry to discuss funding prospects, redeployment and handover arrangements.
+9.3 Expiry of external funding does not remove the requirement to follow the institution's employment procedures.
+9.4 A staff member may register for redeployment opportunities during the notice period. Selection remains subject to the advertised criteria.
+9.5 Accrued annual leave should be planned before the contract ends. Any outstanding balance is handled under the employment terms.
+9.6 A handover must identify records, equipment and outstanding obligations. Confidential project data remains subject to access controls.
+9.7 A reference may describe the role and confirmed employment dates. Unsubstantiated allegations must not be included.
+9.8 Access to systems after employment ends requires a separate visiting appointment or written authorisation.
+
+[Page 10]
+10. Policy administration and review
+10.1 The research committee reviews these policies annually and records approved amendments in the published policy register.
+10.2 A policy interpretation request should be sent to the responsible service identified in the relevant section.
+10.3 A project-specific sponsor condition must be recorded in the award file. Staff must seek advice where institutional and sponsor requirements conflict.
+10.4 An exception requires written approval by the designated authority. Informal discussion does not constitute an approved exception.
+10.5 The version in force at the relevant activity date applies unless a notice specifies transitional arrangements.
+10.6 Completed approval records must be retained in the institutional records system. Personal email is not the authoritative record.
+10.7 A delegated signatory may act only within the recorded financial and subject-matter limits of the delegation.
+10.8 Policy training is required for staff with approval responsibilities. A line manager must arrange cover where authorisation is unavailable.
+
+[Page 11]
+11. Notices issued since publication
+11.1 Notice 2027/21, 2 March 2027: from 1 April 2027, section 7.2 is replaced. The standard conference support ceiling is nine hundred pounds per person per financial year; prior approval remains required.
+11.2 Notice 2027/22, 9 March 2027: from 1 May 2027, section 8.2 is replaced. Emergency dependants leave permits up to five paid working days for an unforeseen breakdown in care arrangements.
+11.3 Notice 2027/23, 16 March 2027: the repository team accepts deposit records through the new staff portal. The institutional acceptance-based deadline in section 3.1 is unchanged.
+11.4 Notice 2027/24, 23 March 2027: travel claims may include digitally issued receipts. Evidence of attendance remains required.

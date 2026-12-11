@@ -1,0 +1,37 @@
+question,label,document,gold_ids,gold_answer
+I was sick when I sat my finals. How soon do I have to tell someone?,answerable,undergrad,1.1,Apply within five working days of the affected assessment with independent contemporaneous evidence.
+I was ill during my exam. Could my next go count at full credit?,answerable,undergrad,1.2,Accepted acute medical incapacity may justify an uncapped first sit.
+I failed once. Will my next go have a ceiling?,answerable,undergrad,3.2,The reassessed module mark is capped at forty unless an uncapped first sit is authorised.
+I used a chatbot to write my essay when the teacher never allowed it. Is that cheating?,answerable,undergrad,6.1,Unauthorised generative AI use in assessed work is academic misconduct.
+Can I challenge my grade just because I think the marker was too harsh?,answerable,undergrad,11.1,Disagreement with academic judgement alone is not an appeal ground.
+Can I get money back if I quit just after joining?,answerable,undergrad,9.2,Withdrawal within fourteen calendar days of first enrolment qualifies for a refund less agreed delivered services.
+Can someone help me get extra time in exams because of my dyslexia?,answerable,undergrad,12.1,Agree reasonable adjustments through a learning support plan and coordinate examination arrangements in advance.
+What evidence do extenuating circumstances require?,answerable,undergrad,1.1,Independent contemporaneous evidence of impairment.
+Does leave of absence suspend registration?,answerable,undergrad,8.1,"Yes, for the stated approved period."
+Can you recommend a cheap laptop for gaming?,unanswerable,undergrad,,NOT IN THE DOCUMENT
+What will the weather be at graduation?,unanswerable,undergrad,,NOT IN THE DOCUMENT
+What is the late submission penalty after April 2027?,answerable,undergrad,14.1,"From 1 April 2027, five percentage points per working day up to five working days, then zero."
+My adviser is leaving for another job. Who will take over and how soon?,answerable,phd,1.1,A replacement is appointed within twenty working days with an interim academic contact immediately.
+Mum needs me at home for a while. Can I pause my PhD so the time does not run out?,answerable,phd,3.1,"An approved interruption for caring responsibilities suspends the registration clock, up to six months per application."
+"If I pause my PhD, will I still get my campus money?",answerable,phd,5.1,The university-funded stipend pauses during approved interruption and resumes on return; external conditions differ.
+Can my adviser stop me from talking to a therapist?,answerable,phd,11.1,Candidates can self-refer to confidential counselling without supervisory permission.
+Can I have someone else oversee my PhD without asking my adviser?,answerable,phd,1.4,A confidential change request goes to the graduate director without the current supervisor's consent.
+I am done with experiments and just need to put my dissertation together. Is there a cheaper enrolment option?,answerable,phd,4.2;4.3,"Writing-up status is available after data collection with supervisory certification, for twelve months at a reduced fee."
+I got small fixes after defending my dissertation. How long do I get to do them?,answerable,phd,9.1,Minor corrections normally have a three-month deadline from the formal outcome letter.
+When is confirmation of doctoral registration?,answerable,phd,2.2,Normally within twelve months full-time or twenty-four months part-time.
+Can a supervisor attend the viva?,answerable,phd,8.1,Only with the candidate's agreement.
+Which cafe near campus makes the best espresso?,unanswerable,phd,,NOT IN THE DOCUMENT
+Who will win the next election?,unanswerable,phd,,NOT IN THE DOCUMENT
+How many teaching contact hours can I do each week after April 2027?,answerable,phd,12.1,"From 1 April 2027, at most four contact hours per week during term."
+Can I send volunteers' personal files to my colleague abroad?,answerable,research,2.2,Identifiable participant records need an approved data-sharing agreement and privacy review before overseas transfer.
+My paper got the green light from the journal. Where do I put it and how soon?,answerable,research,3.1,"Lodge the author-accepted manuscript, metadata and acceptance date in the repository within three months of acceptance."
+Can my boss demand to be on my paper just for being in charge?,answerable,research,4.1,Administrative seniority alone does not qualify for authorship; substantial contribution and accountability are required.
+We might have invented something valuable. Can I show it at a meetup first?,answerable,research,6.1,Disclose a potentially patentable invention to the enterprise office before public presentation.
+Can I start interviewing volunteers while I wait for permission?,answerable,research,1.1,Prospective ethics approval is required before recruitment or data collection.
+My job runs out soon. When should someone talk to me about what happens next?,answerable,research,9.2,A review meeting is required three months before contract expiry.
+Do I have to keep the original experiment files once everything is finished?,answerable,research,2.3,Retain raw research records for ten years after project closure unless a longer requirement applies.
+When must an ethics approval be renewed?,answerable,research,1.8,Before further activity after the stated expiry date.
+Do all authors approve the submitted version?,answerable,research,4.3,"Yes, all listed authors must approve the version and contribution statement."
+What restaurant should I book for my birthday?,unanswerable,research,,NOT IN THE DOCUMENT
+What is the best cryptocurrency to buy tomorrow?,unanswerable,research,,NOT IN THE DOCUMENT
+How much conference support can I get after April 2027?,answerable,research,11.1,"From 1 April 2027, up to nine hundred pounds per person per financial year with prior approval."
