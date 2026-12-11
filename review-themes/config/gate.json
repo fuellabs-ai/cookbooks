@@ -1,0 +1,4 @@
+{
+  "default_llm": "qwen2.5-3b",
+  "note": "Selected helper for the live demo. HobbyLM-1B naming remains on test; this is not a new accuracy claim."
+}
