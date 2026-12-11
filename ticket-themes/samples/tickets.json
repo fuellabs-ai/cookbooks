@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "T001",
+    "text": "Checkout rejects my Northwind card today.",
+    "week": "this"
+  },
+  {
+    "id": "T002",
+    "text": "Groceries are waiting while payment keeps failing.",
+    "week": "this"
+  },
+  {
+    "id": "T003",
+    "text": "Every store says my card was declined.",
+    "week": "this"
+  },
+  {
+    "id": "T004",
+    "text": "Yesterday this card worked; now checkout refuses it.",
+    "week": "this"
+  },
+  {
+    "id": "T005",
+    "text": "A payment error stopped my lunch purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T006",
+    "text": "My available balance is fine but checkout fails.",
+    "week": "this"
+  },
+  {
+    "id": "T007",
+    "text": "Trying another register didn't fix the decline.",
+    "week": "this"
+  },
+  {
+    "id": "T008",
+    "text": "Northwind Pay won't authorize my coffee purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T009",
+    "text": "Declined again at the pharmacy counter.",
+    "week": "this"
+  },
+  {
+    "id": "T010",
+    "text": "The cashier sees a payment failure immediately.",
+    "week": "this"
+  },
+  {
+    "id": "T011",
+    "text": "Online checkout refuses the card as well.",
+    "week": "this"
+  },
+  {
+    "id": "T012",
+    "text": "Buying gas failed on three attempts.",
+    "week": "this"
+  },
+  {
+    "id": "T013",
+    "text": "Nothing happens after I press Pay at checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T014",
+    "text": "My card purchase won't go through this morning.",
+    "week": "this"
+  },
+  {
+    "id": "T015",
+    "text": "Restaurant payment was rejected despite sufficient funds.",
+    "week": "this"
+  },
+  {
+    "id": "T016",
+    "text": "Both grocery stores declined my purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T017",
+    "text": "An authorization error appears whenever I pay.",
+    "week": "this"
+  },
+  {
+    "id": "T018",
+    "text": "Can't complete a single card transaction today.",
+    "week": "this"
+  },
+  {
+    "id": "T019",
+    "text": "Northwind checkout stopped working during my commute.",
+    "week": "this"
+  },
+  {
+    "id": "T020",
+    "text": "The terminal says declined before asking for a PIN.",
+    "week": "this"
+  },
+  {
+    "id": "T021",
+    "text": "Lunch payment fails even with a small amount.",
+    "week": "this"
+  },
+  {
+    "id": "T022",
+    "text": "Please investigate why all purchases are being rejected.",
+    "week": "this"
+  },
+  {
+    "id": "T023",
+    "text": "My debit purchase gets an unexplained error.",
+    "week": "this"
+  },
+  {
+    "id": "T024",
+    "text": "Payment fails at the last checkout step.",
+    "week": "this"
+  },
+  {
+    "id": "T025",
+    "text": "Two different merchants couldn't charge my card.",
+    "week": "this"
+  },
+  {
+    "id": "T026",
+    "text": "A full balance isn't helping this checkout error.",
+    "week": "this"
+  },
+  {
+    "id": "T027",
+    "text": "Shopping online ends with an authorization failure.",
+    "week": "this"
+  },
+  {
+    "id": "T028",
+    "text": "Paying for parking gets declined every time.",
+    "week": "this"
+  },
+  {
+    "id": "T029",
+    "text": "Today's card payments all come back unsuccessful.",
+    "week": "this"
+  },
+  {
+    "id": "T030",
+    "text": "The payment button leaves my purchase incomplete.",
+    "week": "this"
+  },
+  {
+    "id": "T031",
+    "text": "Checkout stopped accepting Northwind this afternoon.",
+    "week": "this"
+  },
+  {
+    "id": "T032",
+    "text": "A bookstore couldn't process my card purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T033",
+    "text": "At the bakery my payment was refused.",
+    "week": "this"
+  },
+  {
+    "id": "T034",
+    "text": "There is no way to finish paying today.",
+    "week": "this"
+  },
+  {
+    "id": "T035",
+    "text": "Enough money is available, yet the purchase declines.",
+    "week": "this"
+  },
+  {
+    "id": "T036",
+    "text": "Repeated authorization failures are blocking checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T037",
+    "text": "Northwind card transactions fail across several stores.",
+    "week": "this"
+  },
+  {
+    "id": "T038",
+    "text": "Why can't I pay for my train ticket?",
+    "week": "this"
+  },
+  {
+    "id": "T039",
+    "text": "This morning's shopping payment never completed.",
+    "week": "this"
+  },
+  {
+    "id": "T040",
+    "text": "A checkout failure prevents my clothing order.",
+    "week": "this"
+  },
+  {
+    "id": "T041",
+    "text": "My purchase authorization gets rejected instantly.",
+    "week": "this"
+  },
+  {
+    "id": "T042",
+    "text": "Tapping the card produces a decline at checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T043",
+    "text": "Inserted the card instead; the purchase still failed.",
+    "week": "this"
+  },
+  {
+    "id": "T044",
+    "text": "The hardware store says Northwind won't approve payment.",
+    "week": "this"
+  },
+  {
+    "id": "T045",
+    "text": "Neither small nor large purchases are going through.",
+    "week": "this"
+  },
+  {
+    "id": "T046",
+    "text": "Today's first payment failed and so did the next.",
+    "week": "this"
+  },
+  {
+    "id": "T047",
+    "text": "Getting a generic error when completing a purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T048",
+    "text": "Checkout won't take payment from this funded account.",
+    "week": "this"
+  },
+  {
+    "id": "T049",
+    "text": "Unable to buy dinner because authorization fails.",
+    "week": "this"
+  },
+  {
+    "id": "T050",
+    "text": "Another merchant just declined my card today.",
+    "week": "this"
+  },
+  {
+    "id": "T051",
+    "text": "The Pay action returns an error for every order.",
+    "week": "this"
+  },
+  {
+    "id": "T052",
+    "text": "Card checkout has become unusable since breakfast.",
+    "week": "this"
+  },
+  {
+    "id": "T053",
+    "text": "Payment approval is failing at my local supermarket.",
+    "week": "this"
+  },
+  {
+    "id": "T054",
+    "text": "A florist tried twice but couldn't process payment.",
+    "week": "this"
+  },
+  {
+    "id": "T055",
+    "text": "Even a dollar purchase is being declined.",
+    "week": "this"
+  },
+  {
+    "id": "T056",
+    "text": "Northwind refuses authorization for an ordinary store purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T057",
+    "text": "Cashier asked for another card after repeated failures.",
+    "week": "this"
+  },
+  {
+    "id": "T058",
+    "text": "Can't get past the payment screen on checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T059",
+    "text": "Several purchases were rejected within the last hour.",
+    "week": "this"
+  },
+  {
+    "id": "T060",
+    "text": "The same card paid yesterday but fails everywhere today.",
+    "week": "this"
+  },
+  {
+    "id": "T061",
+    "text": "Paying at a vending machine is also failing.",
+    "week": "this"
+  },
+  {
+    "id": "T062",
+    "text": "Error message appears instead of a purchase receipt.",
+    "week": "this"
+  },
+  {
+    "id": "T063",
+    "text": "All attempts to authorize checkout are unsuccessful.",
+    "week": "this"
+  },
+  {
+    "id": "T064",
+    "text": "My funded card is suddenly rejected at stores.",
+    "week": "this"
+  },
+  {
+    "id": "T065",
+    "text": "A routine grocery payment won't authorize.",
+    "week": "this"
+  },
+  {
+    "id": "T066",
+    "text": "Checkout declines after I confirm the purchase amount.",
+    "week": "this"
+  },
+  {
+    "id": "T067",
+    "text": "Dinner delivery cannot charge my Northwind card.",
+    "week": "this"
+  },
+  {
+    "id": "T068",
+    "text": "Train station checkout says payment unsuccessful.",
+    "week": "this"
+  },
+  {
+    "id": "T069",
+    "text": "I had to abandon shopping after the card failed.",
+    "week": "this"
+  },
+  {
+    "id": "T070",
+    "text": "Bought nothing because the terminal rejected payment.",
+    "week": "this"
+  },
+  {
+    "id": "T071",
+    "text": "Northwind is declining payments at unrelated merchants.",
+    "week": "this"
+  },
+  {
+    "id": "T072",
+    "text": "A purchase error keeps interrupting my checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T073",
+    "text": "Approval never arrives when the merchant submits payment.",
+    "week": "this"
+  },
+  {
+    "id": "T074",
+    "text": "Card payment is broken for me today.",
+    "week": "this"
+  },
+  {
+    "id": "T075",
+    "text": "Trying to pay for shoes gives another decline.",
+    "week": "this"
+  },
+  {
+    "id": "T076",
+    "text": "Every checkout attempt fails with this account.",
+    "week": "this"
+  },
+  {
+    "id": "T077",
+    "text": "The store terminal cannot obtain card authorization.",
+    "week": "this"
+  },
+  {
+    "id": "T078",
+    "text": "Balance covers the purchase but approval is denied.",
+    "week": "this"
+  },
+  {
+    "id": "T079",
+    "text": "Payment rejection happens before the order is placed.",
+    "week": "this"
+  },
+  {
+    "id": "T080",
+    "text": "My usual grocery checkout now returns an error.",
+    "week": "this"
+  },
+  {
+    "id": "T081",
+    "text": "School supplies are stuck behind a failed payment.",
+    "week": "this"
+  },
+  {
+    "id": "T082",
+    "text": "There seems to be a checkout authorization outage.",
+    "week": "this"
+  },
+  {
+    "id": "T083",
+    "text": "No merchant can complete a card sale for me.",
+    "week": "this"
+  },
+  {
+    "id": "T084",
+    "text": "Lunch counter payment was declined three times.",
+    "week": "this"
+  },
+  {
+    "id": "T085",
+    "text": "A fully funded purchase gets rejected without explanation.",
+    "week": "this"
+  },
+  {
+    "id": "T086",
+    "text": "Why does checkout fail for every amount?",
+    "week": "this"
+  },
+  {
+    "id": "T087",
+    "text": "Northwind authorization isn't reaching the merchant today.",
+    "week": "this"
+  },
+  {
+    "id": "T088",
+    "text": "Paying for a haircut ends in a decline.",
+    "week": "this"
+  },
+  {
+    "id": "T089",
+    "text": "A fresh checkout attempt produces the same failure.",
+    "week": "this"
+  },
+  {
+    "id": "T090",
+    "text": "Contactless and chip purchases both fail today.",
+    "week": "this"
+  },
+  {
+    "id": "T091",
+    "text": "The shopping cart cannot advance past payment.",
+    "week": "this"
+  },
+  {
+    "id": "T092",
+    "text": "My card won't pay for a bus pass.",
+    "week": "this"
+  },
+  {
+    "id": "T093",
+    "text": "Store staff say the issuer is rejecting checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T094",
+    "text": "Unable to authorize today's first retail purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T095",
+    "text": "Tried paying at home online; still declined.",
+    "week": "this"
+  },
+  {
+    "id": "T096",
+    "text": "The purchase fails as soon as payment is submitted.",
+    "week": "this"
+  },
+  {
+    "id": "T097",
+    "text": "Nothing I buy can be charged today.",
+    "week": "this"
+  },
+  {
+    "id": "T098",
+    "text": "Authorization unavailable is the checkout message I get.",
+    "week": "this"
+  },
+  {
+    "id": "T099",
+    "text": "My card was refused at the pet store.",
+    "week": "this"
+  },
+  {
+    "id": "T100",
+    "text": "A normal coffee payment suddenly won't process.",
+    "week": "this"
+  },
+  {
+    "id": "T101",
+    "text": "Checkout errors are preventing essential purchases.",
+    "week": "this"
+  },
+  {
+    "id": "T102",
+    "text": "The merchant gets a rejection on each charge attempt.",
+    "week": "this"
+  },
+  {
+    "id": "T103",
+    "text": "Today Northwind payments fail regardless of the store.",
+    "week": "this"
+  },
+  {
+    "id": "T104",
+    "text": "Purchase declined although there are no account restrictions.",
+    "week": "this"
+  },
+  {
+    "id": "T105",
+    "text": "A gas station checkout could not authorize payment.",
+    "week": "this"
+  },
+  {
+    "id": "T106",
+    "text": "I cannot finish buying my prescription today.",
+    "week": "this"
+  },
+  {
+    "id": "T107",
+    "text": "Pay confirmation ends with a failed transaction message.",
+    "week": "this"
+  },
+  {
+    "id": "T108",
+    "text": "My shopping payment is refused before completion.",
+    "week": "this"
+  },
+  {
+    "id": "T109",
+    "text": "This card no longer works at any checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T110",
+    "text": "A payment processing error blocks my grocery order.",
+    "week": "this"
+  },
+  {
+    "id": "T111",
+    "text": "Checkout won't approve a purchase from my balance.",
+    "week": "this"
+  },
+  {
+    "id": "T112",
+    "text": "At the deli, card authorization failed immediately.",
+    "week": "this"
+  },
+  {
+    "id": "T113",
+    "text": "The terminal rejects Northwind before printing anything.",
+    "week": "this"
+  },
+  {
+    "id": "T114",
+    "text": "Purchased nothing after multiple declined checkout attempts.",
+    "week": "this"
+  },
+  {
+    "id": "T115",
+    "text": "Northwind approval fails for every retail payment.",
+    "week": "this"
+  },
+  {
+    "id": "T116",
+    "text": "A hotel gift shop couldn't accept my card today.",
+    "week": "this"
+  },
+  {
+    "id": "T117",
+    "text": "Buying a sandwich produces a card payment error.",
+    "week": "this"
+  },
+  {
+    "id": "T118",
+    "text": "There are funds, but no checkout payment succeeds.",
+    "week": "this"
+  },
+  {
+    "id": "T119",
+    "text": "Merchant authorization failed again on a fresh order.",
+    "week": "this"
+  },
+  {
+    "id": "T120",
+    "text": "My morning purchase was rejected and afternoon purchases too.",
+    "week": "this"
+  },
+  {
+    "id": "T121",
+    "text": "The app's Pay button cannot complete this checkout.",
+    "week": "this"
+  },
+  {
+    "id": "T122",
+    "text": "An ordinary in-store card purchase keeps failing.",
+    "week": "this"
+  },
+  {
+    "id": "T123",
+    "text": "Nothing changed on my account before these declines.",
+    "week": "this"
+  },
+  {
+    "id": "T124",
+    "text": "Checkout returns payment unsuccessful after confirmation.",
+    "week": "this"
+  },
+  {
+    "id": "T125",
+    "text": "A movie ticket purchase was rejected just now.",
+    "week": "this"
+  },
+  {
+    "id": "T126",
+    "text": "Paying for household items triggers an authorization error.",
+    "week": "this"
+  },
+  {
+    "id": "T127",
+    "text": "Multiple retailers are unable to process this card.",
+    "week": "this"
+  },
+  {
+    "id": "T128",
+    "text": "No successful checkout since the start of today.",
+    "week": "this"
+  },
+  {
+    "id": "T129",
+    "text": "The merchant says payment authorization was denied.",
+    "week": "this"
+  },
+  {
+    "id": "T130",
+    "text": "A convenience store payment failed despite available cash.",
+    "week": "this"
+  },
+  {
+    "id": "T131",
+    "text": "Northwind isn't approving my checkout transactions anymore.",
+    "week": "this"
+  },
+  {
+    "id": "T132",
+    "text": "My retail order remains unpaid after every attempt.",
+    "week": "this"
+  },
+  {
+    "id": "T133",
+    "text": "Getting declined at stores where I usually shop.",
+    "week": "this"
+  },
+  {
+    "id": "T134",
+    "text": "The payment step fails on both checkout attempts.",
+    "week": "this"
+  },
+  {
+    "id": "T135",
+    "text": "Cannot authorize a purchase at the airport kiosk.",
+    "week": "this"
+  },
+  {
+    "id": "T136",
+    "text": "A sports store tried my card and got rejected.",
+    "week": "this"
+  },
+  {
+    "id": "T137",
+    "text": "Today's payments are failing before a receipt is issued.",
+    "week": "this"
+  },
+  {
+    "id": "T138",
+    "text": "An office supply purchase cannot be completed.",
+    "week": "this"
+  },
+  {
+    "id": "T139",
+    "text": "The checkout terminal refuses my funded debit card.",
+    "week": "this"
+  },
+  {
+    "id": "T140",
+    "text": "Paying online and in person both produce errors.",
+    "week": "this"
+  },
+  {
+    "id": "T141",
+    "text": "I need help with today's widespread card declines.",
+    "week": "this"
+  },
+  {
+    "id": "T142",
+    "text": "A supermarket purchase ends with authorization denied.",
+    "week": "this"
+  },
+  {
+    "id": "T143",
+    "text": "Checkout is broken even for my usual merchant.",
+    "week": "this"
+  },
+  {
+    "id": "T144",
+    "text": "Every card sale is rejected on this account today.",
+    "week": "this"
+  },
+  {
+    "id": "T145",
+    "text": "My craft supply order can't get payment approval.",
+    "week": "this"
+  },
+  {
+    "id": "T146",
+    "text": "The final Pay button responds with a decline.",
+    "week": "this"
+  },
+  {
+    "id": "T147",
+    "text": "A card purchase for breakfast failed without a reason.",
+    "week": "this"
+  },
+  {
+    "id": "T148",
+    "text": "Northwind payment processing stopped at the checkout screen.",
+    "week": "this"
+  },
+  {
+    "id": "T149",
+    "text": "Store checkout keeps rejecting an otherwise active card.",
+    "week": "this"
+  },
+  {
+    "id": "T150",
+    "text": "One more payment failed at a different retailer.",
+    "week": "this"
+  },
+  {
+    "id": "T151",
+    "text": "Where do I download a bank transfer receipt?",
+    "week": "last"
+  },
+  {
+    "id": "T152",
+    "text": "Can scheduled transfers run on Saturdays?",
+    "week": "last"
+  },
+  {
+    "id": "T153",
+    "text": "Please explain the daily transfer limit.",
+    "week": "last"
+  },
+  {
+    "id": "T154",
+    "text": "How long does an outgoing bank transfer take?",
+    "week": "last"
+  },
+  {
+    "id": "T155",
+    "text": "Renaming a saved transfer recipient would help me.",
+    "week": "last"
+  },
+  {
+    "id": "T156",
+    "text": "Is there a fee for sending money abroad?",
+    "week": "last"
+  },
+  {
+    "id": "T157",
+    "text": "Can I schedule rent for the first of each month?",
+    "week": "last"
+  },
+  {
+    "id": "T158",
+    "text": "What details does a new recipient need?",
+    "week": "last"
+  },
+  {
+    "id": "T159",
+    "text": "Show me how to cancel a future transfer.",
+    "week": "last"
+  },
+  {
+    "id": "T160",
+    "text": "Does the transfer reference appear on the recipient's statement?",
+    "week": "last"
+  },
+  {
+    "id": "T161",
+    "text": "Which currencies can I send from this account?",
+    "week": "last"
+  },
+  {
+    "id": "T162",
+    "text": "I'd prefer email receipts for bank transfers.",
+    "week": "last"
+  },
+  {
+    "id": "T163",
+    "text": "How can I export my transfer history?",
+    "week": "last"
+  },
+  {
+    "id": "T164",
+    "text": "Please clarify the cutoff time for same-day transfers.",
+    "week": "last"
+  },
+  {
+    "id": "T165",
+    "text": "Are recurring transfers available for joint accounts?",
+    "week": "last"
+  },
+  {
+    "id": "T166",
+    "text": "I need instructions for adding a bank beneficiary.",
+    "week": "last"
+  },
+  {
+    "id": "T167",
+    "text": "What is the minimum amount for a wire transfer?",
+    "week": "last"
+  },
+  {
+    "id": "T168",
+    "text": "Can a transfer have a memo attached?",
+    "week": "last"
+  },
+  {
+    "id": "T169",
+    "text": "Help me change next month's scheduled payment date.",
+    "week": "last"
+  },
+  {
+    "id": "T170",
+    "text": "Do you support domestic bank routing numbers?",
+    "week": "last"
+  },
+  {
+    "id": "T171",
+    "text": "Where is the status page for outgoing transfers?",
+    "week": "last"
+  },
+  {
+    "id": "T172",
+    "text": "How do I save a recipient as a favorite?",
+    "week": "last"
+  },
+  {
+    "id": "T173",
+    "text": "Will a holiday delay a scheduled transfer?",
+    "week": "last"
+  },
+  {
+    "id": "T174",
+    "text": "I'd like a PDF showing my completed transfers.",
+    "week": "last"
+  },
+  {
+    "id": "T175",
+    "text": "Please explain why transfers have different speed options.",
+    "week": "last"
+  },
+  {
+    "id": "T176",
+    "text": "Can I edit the reference before a scheduled transfer runs?",
+    "week": "this"
+  },
+  {
+    "id": "T177",
+    "text": "Which bank details should my employer use?",
+    "week": "this"
+  },
+  {
+    "id": "T178",
+    "text": "Does Northwind accept incoming international transfers?",
+    "week": "this"
+  },
+  {
+    "id": "T179",
+    "text": "Show the steps for setting up monthly rent.",
+    "week": "this"
+  },
+  {
+    "id": "T180",
+    "text": "How many recipients can an account save?",
+    "week": "this"
+  },
+  {
+    "id": "T181",
+    "text": "Is there a way to hide an old beneficiary?",
+    "week": "this"
+  },
+  {
+    "id": "T182",
+    "text": "I'd like notifications when scheduled transfers complete.",
+    "week": "this"
+  },
+  {
+    "id": "T183",
+    "text": "What happens to recurring transfers on a weekend?",
+    "week": "this"
+  },
+  {
+    "id": "T184",
+    "text": "Can I send money to a business checking account?",
+    "week": "this"
+  },
+  {
+    "id": "T185",
+    "text": "Help me understand the transfer confirmation screen.",
+    "week": "this"
+  },
+  {
+    "id": "T186",
+    "text": "Where can I see next week's scheduled transfers?",
+    "week": "this"
+  },
+  {
+    "id": "T187",
+    "text": "Please provide the bank address for incoming wires.",
+    "week": "this"
+  },
+  {
+    "id": "T188",
+    "text": "Are transfer receipts available in plain text?",
+    "week": "this"
+  },
+  {
+    "id": "T189",
+    "text": "Can I sort recipients by their last name?",
+    "week": "this"
+  },
+  {
+    "id": "T190",
+    "text": "I want to stop a recurring transfer next month.",
+    "week": "this"
+  },
+  {
+    "id": "T191",
+    "text": "How do I identify an incoming transfer's sender?",
+    "week": "this"
+  },
+  {
+    "id": "T192",
+    "text": "Does the app show estimated transfer arrival dates?",
+    "week": "this"
+  },
+  {
+    "id": "T193",
+    "text": "Is a nickname visible to the receiving bank?",
+    "week": "this"
+  },
+  {
+    "id": "T194",
+    "text": "Printing wire receipt instructions would be useful.",
+    "week": "this"
+  },
+  {
+    "id": "T195",
+    "text": "Please explain the difference between wire and ACH.",
+    "week": "this"
+  },
+  {
+    "id": "T196",
+    "text": "Can I copy a previous transfer's details?",
+    "week": "this"
+  },
+  {
+    "id": "T197",
+    "text": "What does the recipient verification check mean?",
+    "week": "this"
+  },
+  {
+    "id": "T198",
+    "text": "How should I enter an apartment number for a beneficiary?",
+    "week": "this"
+  },
+  {
+    "id": "T199",
+    "text": "Are incoming transfer notifications optional?",
+    "week": "this"
+  },
+  {
+    "id": "T200",
+    "text": "Before sending, I want to learn about transfer limits.",
+    "week": "this"
+  },
+  {
+    "id": "T201",
+    "text": "Locked out after changing my phone.",
+    "week": "last"
+  },
+  {
+    "id": "T202",
+    "text": "My login code never arrives and I can't sign in.",
+    "week": "last"
+  },
+  {
+    "id": "T203",
+    "text": "Password reset leaves me unable to open my account.",
+    "week": "last"
+  },
+  {
+    "id": "T204",
+    "text": "Lost my authenticator and cannot access Northwind.",
+    "week": "last"
+  },
+  {
+    "id": "T205",
+    "text": "Sign-in keeps returning me to the login screen.",
+    "week": "last"
+  },
+  {
+    "id": "T206",
+    "text": "A forgotten password has blocked my account access.",
+    "week": "last"
+  },
+  {
+    "id": "T207",
+    "text": "Unable to log in after replacing my SIM.",
+    "week": "last"
+  },
+  {
+    "id": "T208",
+    "text": "The reset link expired while I was signing in.",
+    "week": "last"
+  },
+  {
+    "id": "T209",
+    "text": "Account access is blocked by a verification loop.",
+    "week": "last"
+  },
+  {
+    "id": "T210",
+    "text": "My phone was stolen and I need to regain access.",
+    "week": "last"
+  },
+  {
+    "id": "T211",
+    "text": "Northwind rejects my correct login password.",
+    "week": "last"
+  },
+  {
+    "id": "T212",
+    "text": "Locked out because verification emails aren't arriving.",
+    "week": "last"
+  },
+  {
+    "id": "T213",
+    "text": "Authentication fails whenever I attempt to sign in.",
+    "week": "last"
+  },
+  {
+    "id": "T214",
+    "text": "I cannot open my account on the replacement device.",
+    "week": "last"
+  },
+  {
+    "id": "T215",
+    "text": "The sign-in code expires before delivery.",
+    "week": "last"
+  },
+  {
+    "id": "T216",
+    "text": "Access denied after the password update.",
+    "week": "last"
+  },
+  {
+    "id": "T217",
+    "text": "My account is locked following too many login attempts.",
+    "week": "last"
+  },
+  {
+    "id": "T218",
+    "text": "Recovery keeps asking for an old phone number.",
+    "week": "last"
+  },
+  {
+    "id": "T219",
+    "text": "Can't sign in with the recovery code I saved.",
+    "week": "last"
+  },
+  {
+    "id": "T220",
+    "text": "Login verification sends messages to a disconnected number.",
+    "week": "last"
+  },
+  {
+    "id": "T221",
+    "text": "The password reset page won't restore my access.",
+    "week": "last"
+  },
+  {
+    "id": "T222",
+    "text": "A broken authentication step leaves me locked out.",
+    "week": "last"
+  },
+  {
+    "id": "T223",
+    "text": "Sign-in stopped working when I upgraded my phone.",
+    "week": "last"
+  },
+  {
+    "id": "T224",
+    "text": "My verification code is refused every time.",
+    "week": "last"
+  },
+  {
+    "id": "T225",
+    "text": "No access to my account since yesterday's logout.",
+    "week": "last"
+  },
+  {
+    "id": "T226",
+    "text": "I need account recovery after losing my phone.",
+    "week": "this"
+  },
+  {
+    "id": "T227",
+    "text": "Resetting the password hasn't fixed the login failure.",
+    "week": "this"
+  },
+  {
+    "id": "T228",
+    "text": "The account lock remains after waiting an hour.",
+    "week": "this"
+  },
+  {
+    "id": "T229",
+    "text": "Northwind login says my credentials are invalid.",
+    "week": "this"
+  },
+  {
+    "id": "T230",
+    "text": "An authentication error prevents me from signing in.",
+    "week": "this"
+  },
+  {
+    "id": "T231",
+    "text": "Locked outside my account after reinstalling the app.",
+    "week": "this"
+  },
+  {
+    "id": "T232",
+    "text": "Recovery email points to an unusable sign-in link.",
+    "week": "this"
+  },
+  {
+    "id": "T233",
+    "text": "My backup code doesn't unlock account access.",
+    "week": "this"
+  },
+  {
+    "id": "T234",
+    "text": "Can't reach my account because login verification stalls.",
+    "week": "this"
+  },
+  {
+    "id": "T235",
+    "text": "The login screen won't accept a newly reset password.",
+    "week": "this"
+  },
+  {
+    "id": "T236",
+    "text": "I have no way to receive the sign-in text.",
+    "week": "this"
+  },
+  {
+    "id": "T237",
+    "text": "Signing in requires a device I no longer own.",
+    "week": "this"
+  },
+  {
+    "id": "T238",
+    "text": "Account recovery is stuck on identity confirmation.",
+    "week": "this"
+  },
+  {
+    "id": "T239",
+    "text": "A reset request never sends the recovery email.",
+    "week": "this"
+  },
+  {
+    "id": "T240",
+    "text": "Unable to authenticate on my new handset.",
+    "week": "this"
+  },
+  {
+    "id": "T241",
+    "text": "My login session ended and I can't get back in.",
+    "week": "this"
+  },
+  {
+    "id": "T242",
+    "text": "Password recovery says success but access is still denied.",
+    "week": "this"
+  },
+  {
+    "id": "T243",
+    "text": "Verification repeatedly rejects the code from my email.",
+    "week": "this"
+  },
+  {
+    "id": "T244",
+    "text": "The account cannot be opened with either login option.",
+    "week": "this"
+  },
+  {
+    "id": "T245",
+    "text": "I lost access after updating security settings.",
+    "week": "this"
+  },
+  {
+    "id": "T246",
+    "text": "Sign-in texts arrive too late to use.",
+    "week": "this"
+  },
+  {
+    "id": "T247",
+    "text": "Northwind has locked my account during login.",
+    "week": "this"
+  },
+  {
+    "id": "T248",
+    "text": "The recovery flow returns an error before sign-in.",
+    "week": "this"
+  },
+  {
+    "id": "T249",
+    "text": "Authentication cannot finish without my missing device.",
+    "week": "this"
+  },
+  {
+    "id": "T250",
+    "text": "My account remains inaccessible after a password reset.",
+    "week": "this"
+  },
+  {
+    "id": "T251",
+    "text": "Someone charged my card at a store I've never visited.",
+    "week": "last"
+  },
+  {
+    "id": "T252",
+    "text": "An unknown transfer removed money from my account.",
+    "week": "last"
+  },
+  {
+    "id": "T253",
+    "text": "I see purchases I didn't authorize.",
+    "week": "last"
+  },
+  {
+    "id": "T254",
+    "text": "Please freeze my card after an unfamiliar charge.",
+    "week": "last"
+  },
+  {
+    "id": "T255",
+    "text": "A stranger appears to have accessed my account.",
+    "week": "last"
+  },
+  {
+    "id": "T256",
+    "text": "Money is missing after a transaction I never made.",
+    "week": "last"
+  },
+  {
+    "id": "T257",
+    "text": "My card details were used for an unauthorized order.",
+    "week": "last"
+  },
+  {
+    "id": "T258",
+    "text": "There is a suspicious withdrawal on my statement.",
+    "week": "last"
+  },
+  {
+    "id": "T259",
+    "text": "An unrecognized merchant took $87 from my balance.",
+    "week": "last"
+  },
+  {
+    "id": "T260",
+    "text": "I received a login alert from a device I don't own.",
+    "week": "last"
+  },
+  {
+    "id": "T261",
+    "text": "Fraudulent card activity is draining my account.",
+    "week": "last"
+  },
+  {
+    "id": "T262",
+    "text": "A transfer I didn't approve just completed.",
+    "week": "last"
+  },
+  {
+    "id": "T263",
+    "text": "Someone bought electronics using my card number.",
+    "week": "last"
+  },
+  {
+    "id": "T264",
+    "text": "Please investigate this charge because it isn't mine.",
+    "week": "last"
+  },
+  {
+    "id": "T265",
+    "text": "Unauthorized spending appeared while my card stayed home.",
+    "week": "last"
+  },
+  {
+    "id": "T266",
+    "text": "An unknown person changed my account email.",
+    "week": "last"
+  },
+  {
+    "id": "T267",
+    "text": "My statement lists a hotel purchase I never made.",
+    "week": "last"
+  },
+  {
+    "id": "T268",
+    "text": "I suspect my account was compromised last night.",
+    "week": "last"
+  },
+  {
+    "id": "T269",
+    "text": "A cash withdrawal happened without my permission.",
+    "week": "last"
+  },
+  {
+    "id": "T270",
+    "text": "There are several card charges from another state.",
+    "week": "last"
+  },
+  {
+    "id": "T271",
+    "text": "Someone is using my account to send money.",
+    "week": "last"
+  },
+  {
+    "id": "T272",
+    "text": "An unfamiliar subscription charged me without approval.",
+    "week": "last"
+  },
+  {
+    "id": "T273",
+    "text": "Please block a merchant that fraudulently billed my card.",
+    "week": "last"
+  },
+  {
+    "id": "T274",
+    "text": "My balance fell after an unrecognized transaction.",
+    "week": "last"
+  },
+  {
+    "id": "T275",
+    "text": "I didn't make the payment shown this morning.",
+    "week": "last"
+  },
+  {
+    "id": "T276",
+    "text": "A scammer may have obtained my Northwind card details.",
+    "week": "this"
+  },
+  {
+    "id": "T277",
+    "text": "Unknown purchases continue appearing on my account.",
+    "week": "this"
+  },
+  {
+    "id": "T278",
+    "text": "An unauthorized recipient received money from me.",
+    "week": "this"
+  },
+  {
+    "id": "T279",
+    "text": "My card was charged while it was locked in a drawer.",
+    "week": "this"
+  },
+  {
+    "id": "T280",
+    "text": "Someone signed in and changed my security information.",
+    "week": "this"
+  },
+  {
+    "id": "T281",
+    "text": "I need to report a fraudulent online purchase.",
+    "week": "this"
+  },
+  {
+    "id": "T282",
+    "text": "A transaction from a city I've never visited isn't mine.",
+    "week": "this"
+  },
+  {
+    "id": "T283",
+    "text": "An unexpected withdrawal looks like account theft.",
+    "week": "this"
+  },
+  {
+    "id": "T284",
+    "text": "My account shows spending that I cannot recognize.",
+    "week": "this"
+  },
+  {
+    "id": "T285",
+    "text": "Please stop unauthorized transactions on this card.",
+    "week": "this"
+  },
+  {
+    "id": "T286",
+    "text": "A suspicious transfer sent funds to an unknown name.",
+    "week": "this"
+  },
+  {
+    "id": "T287",
+    "text": "I never approved the charge from this gaming site.",
+    "week": "this"
+  },
+  {
+    "id": "T288",
+    "text": "An intruder seems to have added a new payee.",
+    "week": "this"
+  },
+  {
+    "id": "T289",
+    "text": "Money disappeared through a card purchase I didn't make.",
+    "week": "this"
+  },
+  {
+    "id": "T290",
+    "text": "My debit card has been used without consent.",
+    "week": "this"
+  },
+  {
+    "id": "T291",
+    "text": "A fraudulent restaurant charge appeared overnight.",
+    "week": "this"
+  },
+  {
+    "id": "T292",
+    "text": "Unrecognized withdrawals have reduced my available balance.",
+    "week": "this"
+  },
+  {
+    "id": "T293",
+    "text": "I got an alert for a purchase while asleep.",
+    "week": "this"
+  },
+  {
+    "id": "T294",
+    "text": "Someone paid a bill using my account without permission.",
+    "week": "this"
+  },
+  {
+    "id": "T295",
+    "text": "There is an unauthorized cash transaction to dispute.",
+    "week": "this"
+  },
+  {
+    "id": "T296",
+    "text": "My card number seems to be in someone else's hands.",
+    "week": "this"
+  },
+  {
+    "id": "T297",
+    "text": "A merchant I don't recognize billed me twice.",
+    "week": "this"
+  },
+  {
+    "id": "T298",
+    "text": "Suspicious activity followed a login I didn't initiate.",
+    "week": "this"
+  },
+  {
+    "id": "T299",
+    "text": "Please secure my account against these unknown payments.",
+    "week": "this"
+  },
+  {
+    "id": "T300",
+    "text": "I am reporting stolen funds from an unauthorized transfer.",
+    "week": "this"
+  },
+  {
+    "id": "T301",
+    "text": "The app crashes when I open spending charts.",
+    "week": "last"
+  },
+  {
+    "id": "T302",
+    "text": "Dark mode makes the balance label unreadable.",
+    "week": "last"
+  },
+  {
+    "id": "T303",
+    "text": "My transaction list jumps while scrolling.",
+    "week": "last"
+  },
+  {
+    "id": "T304",
+    "text": "The settings screen freezes after changing notification sounds.",
+    "week": "last"
+  },
+  {
+    "id": "T305",
+    "text": "Landscape mode cuts off the search field.",
+    "week": "last"
+  },
+  {
+    "id": "T306",
+    "text": "Spending categories disappear when I rotate the phone.",
+    "week": "last"
+  },
+  {
+    "id": "T307",
+    "text": "The app closes whenever I view analytics.",
+    "week": "last"
+  },
+  {
+    "id": "T308",
+    "text": "A blank screen replaces the monthly budget chart.",
+    "week": "last"
+  },
+  {
+    "id": "T309",
+    "text": "Search results overlap the navigation bar.",
+    "week": "last"
+  },
+  {
+    "id": "T310",
+    "text": "The notification toggle doesn't stay selected.",
+    "week": "last"
+  },
+  {
+    "id": "T311",
+    "text": "My profile picture is stretched in the app.",
+    "week": "last"
+  },
+  {
+    "id": "T312",
+    "text": "Scrolling through history causes a display glitch.",
+    "week": "last"
+  },
+  {
+    "id": "T313",
+    "text": "The back button stops responding on the help screen.",
+    "week": "last"
+  },
+  {
+    "id": "T314",
+    "text": "Budget charts show labels on top of each other.",
+    "week": "last"
+  },
+  {
+    "id": "T315",
+    "text": "A loading spinner stays on the preferences page.",
+    "week": "last"
+  },
+  {
+    "id": "T316",
+    "text": "Transaction filters disappear after returning to the list.",
+    "week": "last"
+  },
+  {
+    "id": "T317",
+    "text": "The app forgets my chosen text size.",
+    "week": "last"
+  },
+  {
+    "id": "T318",
+    "text": "Navigation icons turn invisible in dark mode.",
+    "week": "last"
+  },
+  {
+    "id": "T319",
+    "text": "A crash occurs when I open the category breakdown.",
+    "week": "last"
+  },
+  {
+    "id": "T320",
+    "text": "My keyboard covers the search results.",
+    "week": "last"
+  },
+  {
+    "id": "T321",
+    "text": "The date picker renders outside the screen.",
+    "week": "last"
+  },
+  {
+    "id": "T322",
+    "text": "App notifications show a broken image.",
+    "week": "last"
+  },
+  {
+    "id": "T323",
+    "text": "The spending graph is blank after the update.",
+    "week": "last"
+  },
+  {
+    "id": "T324",
+    "text": "Tapping Help makes the interface freeze.",
+    "week": "last"
+  },
+  {
+    "id": "T325",
+    "text": "A display bug hides the last transaction row.",
+    "week": "last"
+  },
+  {
+    "id": "T326",
+    "text": "The search field won't clear when I tap its X.",
+    "week": "this"
+  },
+  {
+    "id": "T327",
+    "text": "Budget settings fail to save the color choice.",
+    "week": "this"
+  },
+  {
+    "id": "T328",
+    "text": "An empty panel appears instead of spending insights.",
+    "week": "this"
+  },
+  {
+    "id": "T329",
+    "text": "The app flickers when switching tabs.",
+    "week": "this"
+  },
+  {
+    "id": "T330",
+    "text": "Text is clipped on the notification settings screen.",
+    "week": "this"
+  },
+  {
+    "id": "T331",
+    "text": "My dashboard layout breaks at large font sizes.",
+    "week": "this"
+  },
+  {
+    "id": "T332",
+    "text": "The history screen crashes during a long scroll.",
+    "week": "this"
+  },
+  {
+    "id": "T333",
+    "text": "A chart tooltip remains stuck over the menu.",
+    "week": "this"
+  },
+  {
+    "id": "T334",
+    "text": "Selecting a date range makes the app hang.",
+    "week": "this"
+  },
+  {
+    "id": "T335",
+    "text": "The profile screen displays duplicate buttons.",
+    "week": "this"
+  },
+  {
+    "id": "T336",
+    "text": "App search loses focus after each character.",
+    "week": "this"
+  },
+  {
+    "id": "T337",
+    "text": "A white rectangle covers the spending chart.",
+    "week": "this"
+  },
+  {
+    "id": "T338",
+    "text": "The help article viewer won't scroll to the bottom.",
+    "week": "this"
+  },
+  {
+    "id": "T339",
+    "text": "Transaction icons vanish after opening a filter.",
+    "week": "this"
+  },
+  {
+    "id": "T340",
+    "text": "Changing appearance settings closes the app unexpectedly.",
+    "week": "this"
+  },
+  {
+    "id": "T341",
+    "text": "My dashboard cards overlap after screen rotation.",
+    "week": "this"
+  },
+  {
+    "id": "T342",
+    "text": "The notification settings page never finishes loading.",
+    "week": "this"
+  },
+  {
+    "id": "T343",
+    "text": "A visual glitch scrambles the budget legend.",
+    "week": "this"
+  },
+  {
+    "id": "T344",
+    "text": "The app returns to Home when I open Insights.",
+    "week": "this"
+  },
+  {
+    "id": "T345",
+    "text": "Search highlights stay visible after clearing the query.",
+    "week": "this"
+  },
+  {
+    "id": "T346",
+    "text": "The category editor freezes while choosing a color.",
+    "week": "this"
+  },
+  {
+    "id": "T347",
+    "text": "An app crash interrupts viewing my spending summary.",
+    "week": "this"
+  },
+  {
+    "id": "T348",
+    "text": "Small-screen layout hides the settings save button.",
+    "week": "this"
+  },
+  {
+    "id": "T349",
+    "text": "The history filter menu appears behind the list.",
+    "week": "this"
+  },
+  {
+    "id": "T350",
+    "text": "My app shows a blank analytics tab.",
+    "week": "this"
+  },
+  {
+    "id": "T351",
+    "text": "How long should a merchant refund take?",
+    "week": "last"
+  },
+  {
+    "id": "T352",
+    "text": "Can I track the refund a store approved?",
+    "week": "last"
+  },
+  {
+    "id": "T353",
+    "text": "Where does a refund appear in transaction history?",
+    "week": "last"
+  },
+  {
+    "id": "T354",
+    "text": "I'd like a receipt for a completed refund.",
+    "week": "last"
+  },
+  {
+    "id": "T355",
+    "text": "A retailer promised a refund; when should I check?",
+    "week": "last"
+  },
+  {
+    "id": "T356",
+    "text": "Does a refund return to the original card?",
+    "week": "last"
+  },
+  {
+    "id": "T357",
+    "text": "What does a pending refund status indicate?",
+    "week": "last"
+  },
+  {
+    "id": "T358",
+    "text": "Can a closed card still receive a refund?",
+    "week": "last"
+  },
+  {
+    "id": "T359",
+    "text": "How do I find the reference for a merchant refund?",
+    "week": "last"
+  },
+  {
+    "id": "T360",
+    "text": "What information helps trace an expected refund?",
+    "week": "last"
+  },
+  {
+    "id": "T361",
+    "text": "Is there a notification when a refund arrives?",
+    "week": "last"
+  },
+  {
+    "id": "T362",
+    "text": "My returned order was approved for reimbursement today.",
+    "week": "last"
+  },
+  {
+    "id": "T363",
+    "text": "How are partial refunds shown in the app?",
+    "week": "last"
+  },
+  {
+    "id": "T364",
+    "text": "Weekend refund timelines are confusing to me.",
+    "week": "last"
+  },
+  {
+    "id": "T365",
+    "text": "Can the merchant send a refund to a replacement card?",
+    "week": "last"
+  },
+  {
+    "id": "T366",
+    "text": "Where can I see refunds from last month?",
+    "week": "last"
+  },
+  {
+    "id": "T367",
+    "text": "Please clarify how a refund affects my spending report.",
+    "week": "last"
+  },
+  {
+    "id": "T368",
+    "text": "Does a canceled order automatically trigger a refund?",
+    "week": "last"
+  },
+  {
+    "id": "T369",
+    "text": "I'm looking for the refund confirmation document.",
+    "week": "last"
+  },
+  {
+    "id": "T370",
+    "text": "What's the way to match a refund with its purchase?",
+    "week": "last"
+  },
+  {
+    "id": "T371",
+    "text": "Will an exchange rate affect an international refund?",
+    "week": "last"
+  },
+  {
+    "id": "T372",
+    "text": "A store issued two partial refunds; how are they listed?",
+    "week": "last"
+  },
+  {
+    "id": "T373",
+    "text": "Can I export just the refunded transactions?",
+    "week": "last"
+  },
+  {
+    "id": "T374",
+    "text": "What does processing mean beside a refund?",
+    "week": "last"
+  },
+  {
+    "id": "T375",
+    "text": "I'd like help locating a return credit in history.",
+    "week": "last"
+  },
+  {
+    "id": "T376",
+    "text": "Are refund notifications sent by email too?",
+    "week": "this"
+  },
+  {
+    "id": "T377",
+    "text": "Could you clarify reversal versus refund?",
+    "week": "this"
+  },
+  {
+    "id": "T378",
+    "text": "How soon does an approved return show as pending?",
+    "week": "this"
+  },
+  {
+    "id": "T379",
+    "text": "Can a refund arrive before the merchant sends a receipt?",
+    "week": "this"
+  },
+  {
+    "id": "T380",
+    "text": "Where is the refund status for a canceled hotel booking?",
+    "week": "this"
+  },
+  {
+    "id": "T381",
+    "text": "I'd like to download proof of a returned payment.",
+    "week": "this"
+  },
+  {
+    "id": "T382",
+    "text": "Does the app combine refunds from the same store?",
+    "week": "this"
+  },
+  {
+    "id": "T383",
+    "text": "How are refunds displayed on monthly statements?",
+    "week": "this"
+  },
+  {
+    "id": "T384",
+    "text": "A merchant says the return is approved; what's next?",
+    "week": "this"
+  },
+  {
+    "id": "T385",
+    "text": "Can I add a note to a refund transaction?",
+    "week": "this"
+  },
+  {
+    "id": "T386",
+    "text": "Which date is recorded when a refund completes?",
+    "week": "this"
+  },
+  {
+    "id": "T387",
+    "text": "Please tell me how to identify a partial return credit.",
+    "week": "this"
+  },
+  {
+    "id": "T388",
+    "text": "Will I see a refund under the original merchant name?",
+    "week": "this"
+  },
+  {
+    "id": "T389",
+    "text": "How do refunds affect my monthly budget totals?",
+    "week": "this"
+  },
+  {
+    "id": "T390",
+    "text": "Is an approved refund visible before it settles?",
+    "week": "this"
+  },
+  {
+    "id": "T391",
+    "text": "Filtering history to show returns would help.",
+    "week": "this"
+  },
+  {
+    "id": "T392",
+    "text": "Can a refund be split into several credits?",
+    "week": "this"
+  },
+  {
+    "id": "T393",
+    "text": "What happens if a merchant refunds an expired card?",
+    "week": "this"
+  },
+  {
+    "id": "T394",
+    "text": "Where can I read your refund processing guide?",
+    "week": "this"
+  },
+  {
+    "id": "T395",
+    "text": "Do refunds count toward incoming transfer limits?",
+    "week": "this"
+  },
+  {
+    "id": "T396",
+    "text": "A retailer sent a refund reference; where do I enter it?",
+    "week": "this"
+  },
+  {
+    "id": "T397",
+    "text": "How can I confirm a refund has finished processing?",
+    "week": "this"
+  },
+  {
+    "id": "T398",
+    "text": "Does a return credit include the original purchase memo?",
+    "week": "this"
+  },
+  {
+    "id": "T399",
+    "text": "I'd like to know which statement includes my refund.",
+    "week": "this"
+  },
+  {
+    "id": "T400",
+    "text": "Please explain how to recognize a completed merchant return.",
+    "week": "this"
+  }
+]
