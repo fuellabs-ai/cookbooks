@@ -485,6 +485,14 @@ Measured once with the pinned model: the recipe produced 37 chunks. Calibration 
 
 The separate page test used numbered sections within each document: Embed hard top-3 19/24 versus BM25 3/24; all answerable top-3 25/30 versus 9/30. Liquid had 7 wrong and 1 invented answer in 36, so the page shows its written answer collapsed, behind a click, with that score. Existing recipe measurements above are unchanged.
 
+## Case folder (local Batch 2 example)
+
+Fictional employment, health and motor folders, questions and answer key: [examples/case-folder](examples/case-folder). Saved test: Embed top-5 30/36 versus BM25 27/36; difference not statistically clear. Retrieval finding bar failed; Liquid drafting bar failed (27/45 right, 1 invented). No models rerun for this addition. See its RESULTS.md before use.
+
+## Case-folder example
+
+[Stop pasting client files into ChatGPT](examples/case-folder/) searches across fictional files and keeps the evidence attached.
+
 ## Run it locally. No GPU, no API key.
 
 
