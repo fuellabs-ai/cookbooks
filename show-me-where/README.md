@@ -1,5 +1,15 @@
 # No more "trust me bro"
 
+## Models
+
+| Model | Role | Get it |
+|---|---|---|
+| HobbyLM-Embed 140M | Retrieves source sections on CPU; the core model | [Hugging Face](https://huggingface.co/harims95/hobbylm-embed-140m) · `pip install langchain-hobbylm` · `ollama pull hariharanms95/hobbylm-embed-140m` |
+| HobbyLM-1B | On test for handbook answers; no `--llm hobbylm-1b` support in this recipe | [Public weights](https://huggingface.co/harims95/hobbylm-1B-instruct) |
+| Liquid LFM2.5-1.2B | Web handbook helper; failed its frozen answer bar; not required by show_me.py | [Public weights](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct) |
+
+HobbyLM-1B is on test, not used for answers here. `show_me.py` retrieves passages only.
+
 ![No more trust me bro](card.png)
 
 For support leads, RAG developers and security reviewers: every answer shows where your docs say it, or says it isn't there.
@@ -474,3 +484,10 @@ python show_me.py examples/university-rules --questions examples/university-rule
 Measured once with the pinned model: the recipe produced 37 chunks. Calibration on these same 36 questions chose upper = lower = 0.580. Batch: Found 30, Check this 0, Not in these documents 6; 0 wrong answers and 0 wrong refusals by the answerability labels. These are in-sample calibration results, not held-out accuracy or evidence-section accuracy. The 6 absent questions are off-topic (gaming laptops, elections, crypto), so the refusal result is an easy test. This recipe chunks differently from the numbered-section page and searches all three documents together. Read the returned text: its Found label does not certify the right rule. Logs and cutoff.json are saved with the example.
 
 The separate page test used numbered sections within each document: Embed hard top-3 19/24 versus BM25 3/24; all answerable top-3 25/30 versus 9/30. Liquid had 7 wrong and 1 invented answer in 36, so the page shows its written answer collapsed, behind a click, with that score. Existing recipe measurements above are unchanged.
+
+## Run it locally. No GPU, no API key.
+
+
+HobbyLM-Embed: [Hugging Face (Sentence Transformers)](https://huggingface.co/harims95/hobbylm-embed-140m) · [GGUF](https://huggingface.co/harims95/hobbylm-embed-140m-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-embed-140m-mlx) · [Ollama](https://ollama.com/hariharanms95/hobbylm-embed-140m) · [LangChain](https://pypi.org/project/langchain-hobbylm/) · [Code](https://github.com/fuellabs-ai/hobbylm-embed-140m) · [Docs](https://fuellabs.in/docs/embed).
+
+HobbyLM-1B: [Hugging Face](https://huggingface.co/harims95/hobbylm-1B-instruct) · [GGUF](https://huggingface.co/harims95/hobbylm-1B-gguf) · [MLX](https://huggingface.co/harims95/hobbylm-1B-mlx) · [Code](https://github.com/fuellabs-ai/hobbylm-1b).
