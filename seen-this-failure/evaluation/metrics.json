@@ -1,0 +1,27 @@
+{
+  "DEV": {
+    "n": 20,
+    "embed_hit1": 0.8,
+    "embed_hit3": 1.0,
+    "bm25_hit1": 0.7,
+    "bm25_hit3": 0.75,
+    "grounded": 0.95,
+    "citations": 0.95
+  },
+  "TEST": {
+    "n": 40,
+    "embed_hit1": 0.875,
+    "embed_hit3": 0.9,
+    "bm25_hit1": 0.8,
+    "bm25_hit3": 0.8,
+    "grounded": 0.85,
+    "citations": 0.85,
+    "cited_id_occurrences": 119,
+    "existing_cited_id_occurrences": 115,
+    "citation_id_existence": 0.9663865546218487
+  },
+  "gates": {
+    "retrieval": true,
+    "summary": false
+  }
+}

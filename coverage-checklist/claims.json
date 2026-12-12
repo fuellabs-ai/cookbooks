@@ -1,0 +1,518 @@
+[
+  {
+    "id": "H01",
+    "policy": "H",
+    "split": "DEV",
+    "title": "Kitchen cleanup",
+    "perils": [
+      {
+        "key": "H01.1",
+        "text": "My oven caught fire and the kitchen cabinets are charred."
+      },
+      {
+        "key": "H01.2",
+        "text": "We're staying at a motel after the kitchen blaze. Nobody has checked whether it's safe to go back."
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "policy": "H",
+    "split": "DEV",
+    "title": "Old supply line",
+    "perils": [
+      {
+        "key": "H02.1",
+        "text": "Plumber says that drip behind the washer has been rotting the wall for six months."
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "policy": "H",
+    "split": "DEV",
+    "title": "Front door",
+    "perils": [
+      {
+        "key": "H03.1",
+        "text": "Someone spray-painted the front door of our vacant place. I need to check when the tenants moved."
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "policy": "H",
+    "split": "DEV",
+    "title": "Missing bike",
+    "perils": [
+      {
+        "key": "H04.1",
+        "text": "Someone cut the lock and stole my bike from inside the house last night."
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Basement and carport",
+    "perils": [
+      {
+        "key": "H05.1",
+        "text": "Water came up through the basement drain and ruined the rug."
+      },
+      {
+        "key": "H05.2",
+        "text": "A tree came down on the carport and crushed the posts."
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Creek behind the house",
+    "perils": [
+      {
+        "key": "H06.1",
+        "text": "The creek jumped its banks and flooded our first floor through the patio doors."
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Cracks after a tremor",
+    "perils": [
+      {
+        "key": "H07.1",
+        "text": "After yesterday's quake there was a split across the concrete base of our house."
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Storm at the house",
+    "perils": [
+      {
+        "key": "H08.1",
+        "text": "Golf ball sized hail punched holes in the siding."
+      },
+      {
+        "key": "H08.2",
+        "text": "The upstairs carpet was wet from rain. I can't tell if the storm broke the window or if it was already open."
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Roof estimate",
+    "perils": [
+      {
+        "key": "H09.1",
+        "text": "The wind claim was accepted. Can I get the full cost of new shingles without a deduction for how old mine were?"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Refrigerator line",
+    "perils": [
+      {
+        "key": "H10.1",
+        "text": "The fridge hose popped this morning and soaked our hardwood overnight."
+      },
+      {
+        "key": "H10.2",
+        "text": "I'd also like you to pay for a new hose to replace the one that burst."
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Cold snap",
+    "perils": [
+      {
+        "key": "H11.1",
+        "text": "A pipe froze while we were out of town. Not sure if the furnace was running or the pipes had been emptied."
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Garage ceiling",
+    "perils": [
+      {
+        "key": "H12.1",
+        "text": "We spotted a wet patch over the garage. No idea when the leak started or what's causing it."
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Lightning strike",
+    "perils": [
+      {
+        "key": "H13.1",
+        "text": "Lightning hit our house and fried the TV and router."
+      },
+      {
+        "key": "H13.2",
+        "text": "The roofer also found rust and old shingles curling just from age."
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Equipment at home",
+    "perils": [
+      {
+        "key": "H14.1",
+        "text": "A burglar took the laptop I use for work from my den. I need to find out if it's mine or the company's."
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Guest on porch",
+    "perils": [
+      {
+        "key": "H15.1",
+        "text": "A visitor slipped on our porch and broke a wrist. Nobody knows whose fault it was."
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Open window",
+    "perils": [
+      {
+        "key": "H16.1",
+        "text": "I forgot to shut my bedroom window and rain blew onto the bed. Nothing broke."
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Smoke on furniture",
+    "perils": [
+      {
+        "key": "H17.1",
+        "text": "The wildfire stopped across the street but left soot all over our couch and curtains."
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Yard cleanup",
+    "perils": [
+      {
+        "key": "H18.1",
+        "text": "Our oak landed on the lawn without touching a building. Can I claim the cost to haul it away?"
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Missing watch",
+    "perils": [
+      {
+        "key": "H19.1",
+        "text": "My watch disappeared from the dresser. I can't say yet whether someone took it."
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "policy": "H",
+    "split": "TEST",
+    "title": "Basement pump",
+    "perils": [
+      {
+        "key": "H20.1",
+        "text": "The sump stopped working overnight and the water wrecked our basement drywall."
+      }
+    ]
+  },
+  {
+    "id": "A01",
+    "policy": "A",
+    "split": "DEV",
+    "title": "Parking garage",
+    "perils": [
+      {
+        "key": "A01.1",
+        "text": "I backed into a concrete pillar and dented my bumper."
+      },
+      {
+        "key": "A01.2",
+        "text": "There's a scrape on another driver's door. We disagree about who caused it."
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "policy": "A",
+    "split": "DEV",
+    "title": "Worn tires",
+    "perils": [
+      {
+        "key": "A02.1",
+        "text": "My tires are bald after five years. I'd like a new set."
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "policy": "A",
+    "split": "DEV",
+    "title": "Temporary wheels",
+    "perils": [
+      {
+        "key": "A03.1",
+        "text": "I'm paying for a rental while my sedan is at the shop. They haven't figured out what's wrong yet."
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "policy": "A",
+    "split": "DEV",
+    "title": "Hail dents",
+    "perils": [
+      {
+        "key": "A04.1",
+        "text": "Hail left little dimples all over the hood and trunk last night."
+      }
+    ]
+  },
+  {
+    "id": "A05",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Theft downtown",
+    "perils": [
+      {
+        "key": "A05.1",
+        "text": "My locked car vanished from the parking lot. I filed a police report for the theft."
+      },
+      {
+        "key": "A05.2",
+        "text": "My backpack and laptop were inside the stolen car. Can you replace those too?"
+      }
+    ]
+  },
+  {
+    "id": "A06",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Deer on the highway",
+    "perils": [
+      {
+        "key": "A06.1",
+        "text": "A deer jumped out on the highway and smashed my grille."
+      }
+    ]
+  },
+  {
+    "id": "A07",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Gravel truck",
+    "perils": [
+      {
+        "key": "A07.1",
+        "text": "A pebble flew off a truck and chipped my front windshield this morning."
+      }
+    ]
+  },
+  {
+    "id": "A08",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Standing water",
+    "perils": [
+      {
+        "key": "A08.1",
+        "text": "I drove through a flooded intersection and water soaked the seats."
+      }
+    ]
+  },
+  {
+    "id": "A09",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Water at the curb",
+    "perils": [
+      {
+        "key": "A09.1",
+        "text": "My car was sitting by the curb when the street filled up and water got under the dashboard."
+      }
+    ]
+  },
+  {
+    "id": "A10",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Engine trouble",
+    "perils": [
+      {
+        "key": "A10.1",
+        "text": "The mechanic traced my seized motor to a bad bearing inside the engine."
+      },
+      {
+        "key": "A10.2",
+        "text": "I paid a tow truck to take my broken-down car eight miles to the shop."
+      }
+    ]
+  },
+  {
+    "id": "A11",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Food delivery",
+    "perils": [
+      {
+        "key": "A11.1",
+        "text": "I hit a curb on my way to drop off a paid takeout order."
+      }
+    ]
+  },
+  {
+    "id": "A12",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Driver app",
+    "perils": [
+      {
+        "key": "A12.1",
+        "text": "I crashed while the rideshare app was on. Still checking if a paying rider was on board or I was off duty."
+      }
+    ]
+  },
+  {
+    "id": "A13",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Track day",
+    "perils": [
+      {
+        "key": "A13.1",
+        "text": "I slid into the barrier on a timed lap at the racetrack."
+      }
+    ]
+  },
+  {
+    "id": "A14",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Passenger injury",
+    "perils": [
+      {
+        "key": "A14.1",
+        "text": "My passenger needed stitches at urgent care after our wreck."
+      },
+      {
+        "key": "A14.2",
+        "text": "My car flipped onto its roof as I tried to stop."
+      }
+    ]
+  },
+  {
+    "id": "A15",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Parking lot scratches",
+    "perils": [
+      {
+        "key": "A15.1",
+        "text": "Someone keyed the paint on my car. We don't know whether it was a relative living with me or a stranger."
+      }
+    ]
+  },
+  {
+    "id": "A16",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Stereo missing",
+    "perils": [
+      {
+        "key": "A16.1",
+        "text": "Thieves took the upgraded stereo. I can't find the paperwork showing whether I added it to my policy."
+      }
+    ]
+  },
+  {
+    "id": "A17",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Fire under the hood",
+    "perils": [
+      {
+        "key": "A17.1",
+        "text": "My motor caught fire at a stoplight and the flames burned through the dash."
+      }
+    ]
+  },
+  {
+    "id": "A18",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Broken mirror",
+    "perils": [
+      {
+        "key": "A18.1",
+        "text": "Security video shows a stranger kicking the passenger mirror off my parked truck."
+      }
+    ]
+  },
+  {
+    "id": "A19",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Old glass damage",
+    "perils": [
+      {
+        "key": "A19.1",
+        "text": "The windshield already had that long crack when I bought the policy."
+      }
+    ]
+  },
+  {
+    "id": "A20",
+    "policy": "A",
+    "split": "TEST",
+    "title": "Passenger bill",
+    "perils": [
+      {
+        "key": "A20.1",
+        "text": "My rider went to the ER for chest pain after the crash. The doctor hasn't said if the two are connected."
+      }
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "F-001",
+    "split": "DEV",
+    "fault": "conveyor 3 squeals on startup then trips"
+  },
+  {
+    "id": "F-002",
+    "split": "DEV",
+    "fault": "reefer unit short-cycling on hot days"
+  },
+  {
+    "id": "F-003",
+    "split": "DEV",
+    "fault": "packages drift sideways as the conveyor belt rubs its frame"
+  },
+  {
+    "id": "F-004",
+    "split": "DEV",
+    "fault": "empty conveyor thinks a carton is blocking the sensor"
+  },
+  {
+    "id": "F-005",
+    "split": "DEV",
+    "fault": "shop compressor runs all day but the tank stays low"
+  },
+  {
+    "id": "F-006",
+    "split": "DEV",
+    "fault": "pneumatic tools are blowing water even though the compressor is running"
+  },
+  {
+    "id": "F-007",
+    "split": "DEV",
+    "fault": "compressor overheats after a long run with dust on the cooling pack"
+  },
+  {
+    "id": "F-008",
+    "split": "DEV",
+    "fault": "press slide slowly drops by itself while idle"
+  },
+  {
+    "id": "F-009",
+    "split": "DEV",
+    "fault": "press makes a whining noise and the oil is full of bubbles"
+  },
+  {
+    "id": "F-010",
+    "split": "DEV",
+    "fault": "press sometimes ignores one of the two start buttons"
+  },
+  {
+    "id": "F-011",
+    "split": "DEV",
+    "fault": "pump leaks from where the shaft enters the housing"
+  },
+  {
+    "id": "F-012",
+    "split": "DEV",
+    "fault": "transfer pump rattles like stones and barely moves water"
+  },
+  {
+    "id": "F-013",
+    "split": "DEV",
+    "fault": "pump has no delivery after the piping was emptied"
+  },
+  {
+    "id": "F-014",
+    "split": "DEV",
+    "fault": "bags leave the packer with a weak seam and one jaw stays cold"
+  },
+  {
+    "id": "F-015",
+    "split": "DEV",
+    "fault": "wrapping film keeps moving to one side over a sticky roller"
+  },
+  {
+    "id": "F-016",
+    "split": "DEV",
+    "fault": "finished bags stay attached by a ragged strip"
+  },
+  {
+    "id": "F-017",
+    "split": "DEV",
+    "fault": "process cooling is warm and the filter pressure drop is high"
+  },
+  {
+    "id": "F-018",
+    "split": "DEV",
+    "fault": "chiller coil is a block of ice because the blower stopped"
+  },
+  {
+    "id": "F-019",
+    "split": "DEV",
+    "fault": "forklift forks sink while holding a pallet and the cylinder is oily"
+  },
+  {
+    "id": "F-020",
+    "split": "DEV",
+    "fault": "electric forklift loses its charge halfway through the shift"
+  },
+  {
+    "id": "F-021",
+    "split": "TEST",
+    "fault": "forklift steering is stiff and creaks at the rear axle"
+  },
+  {
+    "id": "F-022",
+    "split": "TEST",
+    "fault": "parked truck loses brake air with a hiss near the rear axle"
+  },
+  {
+    "id": "F-023",
+    "split": "TEST",
+    "fault": "truck steering shudders only when the brakes are applied"
+  },
+  {
+    "id": "F-024",
+    "split": "TEST",
+    "fault": "battery is good but the truck starter turns very slowly"
+  },
+  {
+    "id": "F-025",
+    "split": "TEST",
+    "fault": "cab smells sweet and the windshield fogs while coolant disappears"
+  },
+  {
+    "id": "F-026",
+    "split": "TEST",
+    "fault": "truck is gutless on hills with black exhaust and an air hiss"
+  },
+  {
+    "id": "F-027",
+    "split": "TEST",
+    "fault": "truck temperature climbs at stoplights but cools on the highway"
+  },
+  {
+    "id": "F-028",
+    "split": "TEST",
+    "fault": "truck limits power with an emissions fluid warning and white crust at the nozzle"
+  },
+  {
+    "id": "F-029",
+    "split": "TEST",
+    "fault": "refrigerated trailer warms while parked with a gap around the door"
+  },
+  {
+    "id": "F-030",
+    "split": "TEST",
+    "fault": "reefer interior blower grinds then stops and blows its fuse"
+  },
+  {
+    "id": "F-031",
+    "split": "TEST",
+    "fault": "reefer keeps accumulating frost even when defrost is selected"
+  },
+  {
+    "id": "F-032",
+    "split": "TEST",
+    "fault": "trailer lights cut out over rough pavement at the corroded connector"
+  },
+  {
+    "id": "F-033",
+    "split": "TEST",
+    "fault": "truck wanders right and wears the outside of a front tire"
+  },
+  {
+    "id": "F-034",
+    "split": "TEST",
+    "fault": "diesel puddles beneath the tank where the mounting strap rubbed through"
+  },
+  {
+    "id": "F-035",
+    "split": "TEST",
+    "fault": "dust escapes the hood and pressure across the filters is excessive"
+  },
+  {
+    "id": "F-036",
+    "split": "TEST",
+    "fault": "dust collector stopped pulsing its filters although the air supply is on"
+  },
+  {
+    "id": "F-037",
+    "split": "TEST",
+    "fault": "feedwater pump knocks rhythmically with a damaged rubber drive coupling"
+  },
+  {
+    "id": "F-038",
+    "split": "TEST",
+    "fault": "loading dock platform rises but its lip stays folded and oil leaks"
+  },
+  {
+    "id": "F-039",
+    "split": "TEST",
+    "fault": "robot drops boxes because its vacuum pads have splits"
+  },
+  {
+    "id": "F-040",
+    "split": "TEST",
+    "fault": "pallet stacker cannot find its home position after a bent target misses the sensor"
+  },
+  {
+    "id": "F-041",
+    "split": "TEST",
+    "fault": "belt conveyor screeches briefly from a cold start before the overload opens"
+  },
+  {
+    "id": "F-042",
+    "split": "TEST",
+    "fault": "cold trailer compressor keeps stopping and starting when it is hot outside"
+  },
+  {
+    "id": "F-043",
+    "split": "TEST",
+    "fault": "belt edge scrapes the conveyor guard after drifting left"
+  },
+  {
+    "id": "F-044",
+    "split": "TEST",
+    "fault": "photo sensor reports occupied even after every package is removed"
+  },
+  {
+    "id": "F-045",
+    "split": "TEST",
+    "fault": "air tank never reaches operating pressure with air escaping the unload valve"
+  },
+  {
+    "id": "F-046",
+    "split": "TEST",
+    "fault": "water sprays from the factory air hose at the tools"
+  },
+  {
+    "id": "F-047",
+    "split": "TEST",
+    "fault": "cooler on the air compressor is dusty and it shuts itself down from heat"
+  },
+  {
+    "id": "F-048",
+    "split": "TEST",
+    "fault": "stationary press ram will not hold its height"
+  },
+  {
+    "id": "F-049",
+    "split": "TEST",
+    "fault": "hydraulic fluid foams as the press pump howls"
+  },
+  {
+    "id": "F-050",
+    "split": "TEST",
+    "fault": "left two-hand control on the press is unreliable"
+  },
+  {
+    "id": "F-051",
+    "split": "TEST",
+    "fault": "water pools beneath the pump shaft seal"
+  },
+  {
+    "id": "F-052",
+    "split": "TEST",
+    "fault": "pump inlet is starved and sounds like gravel inside"
+  },
+  {
+    "id": "F-053",
+    "split": "TEST",
+    "fault": "after draining for maintenance the pump spins without pumping"
+  },
+  {
+    "id": "F-054",
+    "split": "TEST",
+    "fault": "upper bag sealing bar does not heat and the seam opens"
+  },
+  {
+    "id": "F-055",
+    "split": "TEST",
+    "fault": "packaging web walks sideways past a dragging guide"
+  },
+  {
+    "id": "F-056",
+    "split": "TEST",
+    "fault": "bag cutting leaves torn edges and connected pouches"
+  },
+  {
+    "id": "F-057",
+    "split": "TEST",
+    "fault": "chilled process water is too warm with restricted filter flow"
+  },
+  {
+    "id": "F-058",
+    "split": "TEST",
+    "fault": "cooling coil freezes solid with no fan movement"
+  },
+  {
+    "id": "F-059",
+    "split": "TEST",
+    "fault": "loaded lift truck mast loses height with oil on the ram"
+  },
+  {
+    "id": "F-060",
+    "split": "TEST",
+    "fault": "lift truck battery runs out early despite charging overnight"
+  }
+]

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "WO-15145",
+    "asset": "Packaging sealer 8",
+    "symptom": "Film pulling crooked across forming shoulder",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15112",
+    "asset": "Centrifugal pump 6",
+    "symptom": "pump sounds like rocks, inlet basket plugged",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15194",
+    "asset": "Forklift 7",
+    "symptom": "Ops called. FL7 short runtime even after full charge. Checked in place.",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15139",
+    "asset": "Packaging sealer 8",
+    "symptom": "Top seal peels apart; jaw not warming. Reproduced on site.",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15013",
+    "asset": "Reefer 12",
+    "symptom": "Night shift: Condensing pressure high in afternoon, compressor cycling",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15181",
+    "asset": "Forklift 7",
+    "symptom": "Mast drifts down with load held still.",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15003",
+    "asset": "Conveyor 3",
+    "symptom": "Night shift: Belt drive shrieks cold, OL opens after 8 sec",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15263",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Engine hot only sitting in traffic",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15370",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Repeat call: BFP2 vibration high; coupling insert shredded",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15218",
+    "asset": "Truck 21",
+    "symptom": "Day shift / Trk21 rear brake relay leaks air at rest",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15382",
+    "asset": "Palletizer 9",
+    "symptom": "pal9 vacuum won't hold, cups split",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15097",
+    "asset": "Hydraulic press 4",
+    "symptom": "Two-hand start intermittently ignored -- intermittent per operator",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15069",
+    "asset": "Air compressor 2",
+    "symptom": "Oil temp climbing until shutdown. Reproduced on site.",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15390",
+    "asset": "Palletizer 9",
+    "symptom": "Repeat call: Pal9 vacuum won't hold, cups split",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15312",
+    "asset": "Truck 22",
+    "symptom": "t22 lamps intermittent; 7way pins corroded",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15317",
+    "asset": "Truck 22",
+    "symptom": "Trailer lights blink on bumps, socket green -- intermittent per operator",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15127",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Motor runs but pump no output after service -- intermittent per operator",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15036",
+    "asset": "Conveyor 3",
+    "symptom": "Found: Conv won't go; PE stays made with no box present",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15184",
+    "asset": "Forklift 7",
+    "symptom": "Ops called. FL7 forks sinking, oil wet at lift cyl. Checked in place.",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15373",
+    "asset": "Dock leveler 4",
+    "symptom": "Night shift: Lip won't extend but deck raises",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15399",
+    "asset": "Palletizer 9",
+    "symptom": "Stops at home, prox never lights. Reproduced on site.",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15024",
+    "asset": "Conveyor 3",
+    "symptom": "Ops called. C3 tracking off to operator side under load. Checked in place.",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15169",
+    "asset": "Chiller 1",
+    "symptom": "Leaving water too warm; filter delta P high. Reproduced on site.",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15110",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Repeat call: P6 puddle below gland when running",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15269",
+    "asset": "Truck 21",
+    "symptom": "Engine hot only sitting in traffic. Reproduced on site.",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15391",
+    "asset": "Palletizer 9",
+    "symptom": "Stops at home, prox never lights.",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15037",
+    "asset": "Conveyor 3",
+    "symptom": "Cartons stack at photoeye though belt clear -- intermittent per operator",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15351",
+    "asset": "Dust collector 5",
+    "symptom": "Pulse cleaning silent, no air at manifold.",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15047",
+    "asset": "Air compressor 2",
+    "symptom": "Receiver won't build air; unload valve hissing -- intermittent per operator",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15017",
+    "asset": "Reefer 12",
+    "symptom": "Condensing pressure high in afternoon, compressor cycling -- intermittent per operator",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15228",
+    "asset": "Truck 21",
+    "symptom": "Day shift / T21 brake pedal pulse, front rotors runout",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15012",
+    "asset": "Reefer 12",
+    "symptom": "rf12 cuts in/out above 90f; fins packed with fuzz",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15283",
+    "asset": "Reefer 12",
+    "symptom": "Night shift: Box warms overnight, door gasket daylight",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15075",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ram creeps down when parked",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15046",
+    "asset": "Air compressor 2",
+    "symptom": "Found: Comp2 runs nonstop, air dumping by unloader",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15379",
+    "asset": "Dock leveler 4",
+    "symptom": "Lip won't extend but deck raises. Reproduced on site.",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15318",
+    "asset": "Truck 22",
+    "symptom": "Day shift / T22 lamps intermittent; 7way pins corroded",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15280",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: T21 SCR dose nozzle crusted shut",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15175",
+    "asset": "Chiller 1",
+    "symptom": "Ice on suction tube; evap blocked with frost",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15063",
+    "asset": "Air compressor 2",
+    "symptom": "Night shift: Oil temp climbing until shutdown",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15049",
+    "asset": "Air compressor 2",
+    "symptom": "Receiver won't build air; unload valve hissing. Reproduced on site.",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15385",
+    "asset": "Palletizer 9",
+    "symptom": "Gripper drops carton, suction cups cracked",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15367",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Coupling clacks with each revolution -- intermittent per operator",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15337",
+    "asset": "Truck 22",
+    "symptom": "Diesel wet under tank after fill -- intermittent per operator",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15400",
+    "asset": "Palletizer 9",
+    "symptom": "Repeat call: Pal9 home flag bent away from sensor",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15142",
+    "asset": "Packaging sealer 8",
+    "symptom": "pk8 web wandering; edge guide roller drags",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15113",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Night shift: Gravel noise, suction gauge deep vacuum",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15061",
+    "asset": "Air compressor 2",
+    "symptom": "Oil temp climbing until shutdown.",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15381",
+    "asset": "Palletizer 9",
+    "symptom": "Gripper drops carton, suction cups cracked.",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15249",
+    "asset": "Truck 21",
+    "symptom": "Coolant down every shift, sweet smell cab. Reproduced on site.",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15056",
+    "asset": "Air compressor 2",
+    "symptom": "Found: Comp2 dryer dewpoint high; drain not spitting",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15068",
+    "asset": "Air compressor 2",
+    "symptom": "Day shift / C2 hi temp after lunch; cooler furry",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15084",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ops called. Press4 growls, milky bubbles in sightglass. Checked in place.",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15332",
+    "asset": "Truck 22",
+    "symptom": "t22 fuel dripping at tank strap rub mark",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15027",
+    "asset": "Conveyor 3",
+    "symptom": "Belt walks left and rubs guard -- intermittent per operator",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15371",
+    "asset": "Dock leveler 4",
+    "symptom": "Lip won't extend but deck raises.",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15320",
+    "asset": "Truck 22",
+    "symptom": "Repeat call: T22 lamps intermittent; 7way pins corroded",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15213",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Air pressure falls parked; hiss at relay",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15156",
+    "asset": "Packaging sealer 8",
+    "symptom": "Found: Sealer leaves bags joined with ragged edge",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15094",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ops called. P4 won't cycle; left palm switch flaky. Checked in place.",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15354",
+    "asset": "Dust collector 5",
+    "symptom": "Ops called. DC5 solenoid coil open, no bag shake pulses. Checked in place.",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15126",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Found: P6 spinning; dry casing following drain down",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15207",
+    "asset": "Forklift 7",
+    "symptom": "Hard to steer; steer axle dry and creaks -- intermittent per operator",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15233",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Engine slow crank, grounds green",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15341",
+    "asset": "Dust collector 5",
+    "symptom": "Suction weak; filter DP pegged high.",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15117",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Gravel noise, suction gauge deep vacuum -- intermittent per operator",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15099",
+    "asset": "Hydraulic press 4",
+    "symptom": "Two-hand start intermittently ignored. Reproduced on site.",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15300",
+    "asset": "Reefer 12",
+    "symptom": "Repeat call: Rf12 fan shaft locked, blade won't turn",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15066",
+    "asset": "Air compressor 2",
+    "symptom": "Found: C2 hi temp after lunch; cooler furry",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15360",
+    "asset": "Dust collector 5",
+    "symptom": "Repeat call: DC5 solenoid coil open, no bag shake pulses",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15020",
+    "asset": "Reefer 12",
+    "symptom": "Repeat call: Rf12 cuts in/out above 90F; fins packed with fuzz",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15238",
+    "asset": "Truck 21",
+    "symptom": "Day shift / Trk21 starter drags; batt tests good",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15133",
+    "asset": "Packaging sealer 8",
+    "symptom": "Night shift: Top seal peels apart; jaw not warming",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15021",
+    "asset": "Conveyor 3",
+    "symptom": "Belt walks left and rubs guard.",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15080",
+    "asset": "Hydraulic press 4",
+    "symptom": "Repeat call: Press platen sinks slow with valve centered",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15093",
+    "asset": "Hydraulic press 4",
+    "symptom": "Night shift: Two-hand start intermittently ignored",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15039",
+    "asset": "Conveyor 3",
+    "symptom": "Cartons stack at photoeye though belt clear. Reproduced on site.",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15376",
+    "asset": "Dock leveler 4",
+    "symptom": "Found: Dock4 lip cyl hose wet and burst",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15054",
+    "asset": "Air compressor 2",
+    "symptom": "Ops called. Comp2 dryer dewpoint high; drain not spitting. Checked in place.",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15035",
+    "asset": "Conveyor 3",
+    "symptom": "Cartons stack at photoeye though belt clear",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15293",
+    "asset": "Reefer 12",
+    "symptom": "Night shift: Evap fan noisy then stops, fuse blown",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15232",
+    "asset": "Truck 21",
+    "symptom": "trk21 starter drags; batt tests good",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15102",
+    "asset": "Centrifugal pump 6",
+    "symptom": "p6 puddle below gland when running",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15348",
+    "asset": "Dust collector 5",
+    "symptom": "Day shift / DC5 hood barely pulls, bags blinded",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15100",
+    "asset": "Hydraulic press 4",
+    "symptom": "Repeat call: P4 won't cycle; left palm switch flaky",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15347",
+    "asset": "Dust collector 5",
+    "symptom": "Suction weak; filter DP pegged high -- intermittent per operator",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15014",
+    "asset": "Reefer 12",
+    "symptom": "Ops called. Rf12 cuts in/out above 90F; fins packed with fuzz. Checked in place.",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15321",
+    "asset": "Truck 22",
+    "symptom": "Pulls right, RF tire edge scrubbed.",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15205",
+    "asset": "Forklift 7",
+    "symptom": "Hard to steer; steer axle dry & creaks",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15333",
+    "asset": "Truck 22",
+    "symptom": "Night shift: Diesel wet under tank after fill",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15137",
+    "asset": "Packaging sealer 8",
+    "symptom": "Top seal peels apart; jaw not warming -- intermittent per operator",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15359",
+    "asset": "Dust collector 5",
+    "symptom": "Pulse cleaning silent, no air at manifold. Reproduced on site.",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15277",
+    "asset": "Truck 21",
+    "symptom": "DEF warning derate, crystallized doser -- intermittent per operator",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15241",
+    "asset": "Truck 21",
+    "symptom": "Coolant down every shift, sweet smell cab.",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15011",
+    "asset": "Reefer 12",
+    "symptom": "Condensing pressure high in afternoon, compressor cycling.",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15067",
+    "asset": "Air compressor 2",
+    "symptom": "Oil temp climbing until shutdown -- intermittent per operator",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15210",
+    "asset": "Forklift 7",
+    "symptom": "Repeat call: FL7 wheel stiff turning left and right",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15265",
+    "asset": "Truck 21",
+    "symptom": "Engine hot only sitting in traffic",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15310",
+    "asset": "Reefer 12",
+    "symptom": "Repeat call: Rf12 won't clear frost during defrost cycle",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15043",
+    "asset": "Air compressor 2",
+    "symptom": "Night shift: Receiver won't build air; unload valve hissing",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15062",
+    "asset": "Air compressor 2",
+    "symptom": "c2 hi temp after lunch; cooler furry",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15324",
+    "asset": "Truck 22",
+    "symptom": "Ops called. T22 uneven front tire wear; toe way off. Checked in place.",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15372",
+    "asset": "Dock leveler 4",
+    "symptom": "dock4 lip cyl hose wet and burst",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15132",
+    "asset": "Packaging sealer 8",
+    "symptom": "seal8 upper heater cold, open circuit",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15302",
+    "asset": "Reefer 12",
+    "symptom": "rf12 won't clear frost during defrost cycle",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15172",
+    "asset": "Chiller 1",
+    "symptom": "ch1 evap ices solid, airflow low",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15098",
+    "asset": "Hydraulic press 4",
+    "symptom": "Day shift / P4 won't cycle; left palm switch flaky",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15245",
+    "asset": "Truck 21",
+    "symptom": "Coolant down every shift, sweet smell cab",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15298",
+    "asset": "Reefer 12",
+    "symptom": "Day shift / Rf12 fan shaft locked, blade won't turn",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15090",
+    "asset": "Hydraulic press 4",
+    "symptom": "Repeat call: Press4 growls, milky bubbles in sightglass",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15340",
+    "asset": "Truck 22",
+    "symptom": "Repeat call: T22 fuel dripping at tank strap rub mark",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15222",
+    "asset": "Truck 21",
+    "symptom": "t21 brake pedal pulse, front rotors runout",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15334",
+    "asset": "Truck 22",
+    "symptom": "Ops called. T22 fuel dripping at tank strap rub mark. Checked in place.",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15259",
+    "asset": "Truck 21",
+    "symptom": "Power low uphill, boost hose split. Reproduced on site.",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15050",
+    "asset": "Air compressor 2",
+    "symptom": "Repeat call: Comp2 runs nonstop, air dumping by unloader",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15191",
+    "asset": "Forklift 7",
+    "symptom": "Battery dies before lunch, cell 4 low SG.",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15295",
+    "asset": "Reefer 12",
+    "symptom": "Evap fan noisy then stops, fuse blown",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15077",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ram creeps down when parked -- intermittent per operator",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15271",
+    "asset": "Truck 21",
+    "symptom": "DEF warning derate, crystallized doser.",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15192",
+    "asset": "Forklift 7",
+    "symptom": "fl7 short runtime even after full charge",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15153",
+    "asset": "Packaging sealer 8",
+    "symptom": "Night shift: Cuts halfway thru bag, knife dull",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15368",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Day shift / BFP2 vibration high; coupling insert shredded",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15004",
+    "asset": "Conveyor 3",
+    "symptom": "Ops called. Conv3 squeeling first thing; motor overload kicked. Checked in place.",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15057",
+    "asset": "Air compressor 2",
+    "symptom": "Water coming out of air tools -- intermittent per operator",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15338",
+    "asset": "Truck 22",
+    "symptom": "Day shift / T22 fuel dripping at tank strap rub mark",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15378",
+    "asset": "Dock leveler 4",
+    "symptom": "Day shift / Dock4 lip cyl hose wet and burst",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15079",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ram creeps down when parked. Reproduced on site.",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15255",
+    "asset": "Truck 21",
+    "symptom": "Power low uphill, boost hose split",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15345",
+    "asset": "Dust collector 5",
+    "symptom": "Suction weak; filter DP pegged high",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15204",
+    "asset": "Forklift 7",
+    "symptom": "Ops called. FL7 wheel stiff turning left and right. Checked in place.",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15268",
+    "asset": "Truck 21",
+    "symptom": "Day shift / T21 fan clutch won't lock at idle",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15301",
+    "asset": "Reefer 12",
+    "symptom": "Ice on coil every load; defrost heater open.",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15116",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Found: Pump sounds like rocks, inlet basket plugged",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15007",
+    "asset": "Conveyor 3",
+    "symptom": "Belt drive shrieks cold, OL opens after 8 sec -- intermittent per operator",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15064",
+    "asset": "Air compressor 2",
+    "symptom": "Ops called. C2 hi temp after lunch; cooler furry. Checked in place.",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15357",
+    "asset": "Dust collector 5",
+    "symptom": "Pulse cleaning silent, no air at manifold -- intermittent per operator",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15071",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ram creeps down when parked.",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15109",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Water dripping around shaft at seal. Reproduced on site.",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15260",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: Trk21 hisses under accel, black smoke",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15111",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Gravel noise, suction gauge deep vacuum.",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15226",
+    "asset": "Truck 21",
+    "symptom": "Found: T21 brake pedal pulse, front rotors runout",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15197",
+    "asset": "Forklift 7",
+    "symptom": "Battery dies before lunch, cell 4 low SG -- intermittent per operator",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15281",
+    "asset": "Reefer 12",
+    "symptom": "Box warms overnight, door gasket daylight.",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15122",
+    "asset": "Centrifugal pump 6",
+    "symptom": "p6 spinning; dry casing following drain down",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15387",
+    "asset": "Palletizer 9",
+    "symptom": "Gripper drops carton, suction cups cracked -- intermittent per operator",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15246",
+    "asset": "Truck 21",
+    "symptom": "Found: T21 windshield fog oily, heater core damp",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15264",
+    "asset": "Truck 21",
+    "symptom": "Ops called. T21 fan clutch won't lock at idle. Checked in place.",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15346",
+    "asset": "Dust collector 5",
+    "symptom": "Found: DC5 hood barely pulls, bags blinded",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15242",
+    "asset": "Truck 21",
+    "symptom": "t21 windshield fog oily, heater core damp",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15096",
+    "asset": "Hydraulic press 4",
+    "symptom": "Found: P4 won't cycle; left palm switch flaky",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15284",
+    "asset": "Reefer 12",
+    "symptom": "Ops called. RF12 door seal torn lower corner. Checked in place.",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15154",
+    "asset": "Packaging sealer 8",
+    "symptom": "Ops called. Sealer leaves bags joined with ragged edge. Checked in place.",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15365",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Coupling clacks with each revolution",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15108",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Day shift / P6 puddle below gland when running",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15309",
+    "asset": "Reefer 12",
+    "symptom": "Ice on coil every load; defrost heater open. Reproduced on site.",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15015",
+    "asset": "Reefer 12",
+    "symptom": "Condensing pressure high in afternoon, compressor cycling",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15188",
+    "asset": "Forklift 7",
+    "symptom": "Day shift / FL7 forks sinking, oil wet at lift cyl",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15335",
+    "asset": "Truck 22",
+    "symptom": "Diesel wet under tank after fill",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15059",
+    "asset": "Air compressor 2",
+    "symptom": "Water coming out of air tools. Reproduced on site.",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15289",
+    "asset": "Reefer 12",
+    "symptom": "Box warms overnight, door gasket daylight. Reproduced on site.",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15138",
+    "asset": "Packaging sealer 8",
+    "symptom": "Day shift / Seal8 upper heater cold, open circuit",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15114",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Ops called. Pump sounds like rocks, inlet basket plugged. Checked in place.",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15396",
+    "asset": "Palletizer 9",
+    "symptom": "Found: Pal9 home flag bent away from sensor",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15053",
+    "asset": "Air compressor 2",
+    "symptom": "Night shift: Water coming out of air tools",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15065",
+    "asset": "Air compressor 2",
+    "symptom": "Oil temp climbing until shutdown",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15196",
+    "asset": "Forklift 7",
+    "symptom": "Found: FL7 short runtime even after full charge",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15018",
+    "asset": "Reefer 12",
+    "symptom": "Day shift / Rf12 cuts in/out above 90F; fins packed with fuzz",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15366",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Found: BFP2 vibration high; coupling insert shredded",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15055",
+    "asset": "Air compressor 2",
+    "symptom": "Water coming out of air tools",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15150",
+    "asset": "Packaging sealer 8",
+    "symptom": "Repeat call: Pk8 web wandering; edge guide roller drags",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15190",
+    "asset": "Forklift 7",
+    "symptom": "Repeat call: FL7 forks sinking, oil wet at lift cyl",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15248",
+    "asset": "Truck 21",
+    "symptom": "Day shift / T21 windshield fog oily, heater core damp",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15305",
+    "asset": "Reefer 12",
+    "symptom": "Ice on coil every load; defrost heater open",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15329",
+    "asset": "Truck 22",
+    "symptom": "Pulls right, RF tire edge scrubbed. Reproduced on site.",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15278",
+    "asset": "Truck 21",
+    "symptom": "Day shift / T21 SCR dose nozzle crusted shut",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15353",
+    "asset": "Dust collector 5",
+    "symptom": "Night shift: Pulse cleaning silent, no air at manifold",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15361",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Coupling clacks with each revolution.",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15070",
+    "asset": "Air compressor 2",
+    "symptom": "Repeat call: C2 hi temp after lunch; cooler furry",
+    "cause": "Oil cooler blocked with dust",
+    "fix": "Cleaned the oil cooler and verified operating temperature.",
+    "parts": "none",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15270",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: T21 fan clutch won't lock at idle",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15105",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Water dripping around shaft at seal",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15261",
+    "asset": "Truck 21",
+    "symptom": "Engine hot only sitting in traffic.",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15146",
+    "asset": "Packaging sealer 8",
+    "symptom": "Found: Pk8 web wandering; edge guide roller drags",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15342",
+    "asset": "Dust collector 5",
+    "symptom": "dc5 hood barely pulls, bags blinded",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15316",
+    "asset": "Truck 22",
+    "symptom": "Found: T22 lamps intermittent; 7way pins corroded",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15087",
+    "asset": "Hydraulic press 4",
+    "symptom": "Pump whining and fluid foamy -- intermittent per operator",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15176",
+    "asset": "Chiller 1",
+    "symptom": "Found: Ch1 evap ices solid, airflow low",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15212",
+    "asset": "Truck 21",
+    "symptom": "trk21 rear brake relay leaks air at rest",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15209",
+    "asset": "Forklift 7",
+    "symptom": "Hard to steer; steer axle dry and creaks. Reproduced on site.",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15151",
+    "asset": "Packaging sealer 8",
+    "symptom": "Cuts halfway thru bag, knife dull.",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15120",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Repeat call: Pump sounds like rocks, inlet basket plugged",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15384",
+    "asset": "Palletizer 9",
+    "symptom": "Ops called. Pal9 vacuum won't hold, cups split. Checked in place.",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15136",
+    "asset": "Packaging sealer 8",
+    "symptom": "Found: Seal8 upper heater cold, open circuit",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15030",
+    "asset": "Conveyor 3",
+    "symptom": "Repeat call: C3 tracking off to operator side under load",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15374",
+    "asset": "Dock leveler 4",
+    "symptom": "Ops called. Dock4 lip cyl hose wet and burst. Checked in place.",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15306",
+    "asset": "Reefer 12",
+    "symptom": "Found: Rf12 won't clear frost during defrost cycle",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15166",
+    "asset": "Chiller 1",
+    "symptom": "Found: Chlr low flow alarm, basket loaded with scale",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15143",
+    "asset": "Packaging sealer 8",
+    "symptom": "Night shift: Film pulling crooked across forming shoulder",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15311",
+    "asset": "Truck 22",
+    "symptom": "Trailer lights blink on bumps, socket green.",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15104",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Ops called. P6 puddle below gland when running. Checked in place.",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15095",
+    "asset": "Hydraulic press 4",
+    "symptom": "Two-h& start intermittently ignored",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15083",
+    "asset": "Hydraulic press 4",
+    "symptom": "Night shift: Pump whining and fluid foamy",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15308",
+    "asset": "Reefer 12",
+    "symptom": "Day shift / Rf12 won't clear frost during defrost cycle",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15328",
+    "asset": "Truck 22",
+    "symptom": "Day shift / T22 uneven front tire wear; toe way off",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15235",
+    "asset": "Truck 21",
+    "symptom": "Engine slow crank, grounds green",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15314",
+    "asset": "Truck 22",
+    "symptom": "Ops called. T22 lamps intermittent; 7way pins corroded. Checked in place.",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15217",
+    "asset": "Truck 21",
+    "symptom": "Air pressure falls parked; hiss at relay -- intermittent per operator",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15051",
+    "asset": "Air compressor 2",
+    "symptom": "Water coming out of air tools.",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15211",
+    "asset": "Truck 21",
+    "symptom": "Air pressure falls parked; hiss at relay.",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15325",
+    "asset": "Truck 22",
+    "symptom": "Pulls right, RF tire edge scrubbed",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15287",
+    "asset": "Reefer 12",
+    "symptom": "Box warms overnight, door gasket daylight -- intermittent per operator",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15168",
+    "asset": "Chiller 1",
+    "symptom": "Day shift / Chlr low flow alarm, basket loaded with scale",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15326",
+    "asset": "Truck 22",
+    "symptom": "Found: T22 uneven front tire wear; toe way off",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15040",
+    "asset": "Conveyor 3",
+    "symptom": "Repeat call: Conv won't go; PE stays made with no box present",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15380",
+    "asset": "Dock leveler 4",
+    "symptom": "Repeat call: Dock4 lip cyl hose wet and burst",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15286",
+    "asset": "Reefer 12",
+    "symptom": "Found: RF12 door seal torn lower corner",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15398",
+    "asset": "Palletizer 9",
+    "symptom": "Day shift / Pal9 home flag bent away from sensor",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15149",
+    "asset": "Packaging sealer 8",
+    "symptom": "Film pulling crooked across forming shoulder. Reproduced on site.",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15202",
+    "asset": "Forklift 7",
+    "symptom": "fl7 wheel stiff turning left and right",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15350",
+    "asset": "Dust collector 5",
+    "symptom": "Repeat call: DC5 hood barely pulls, bags blinded",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15291",
+    "asset": "Reefer 12",
+    "symptom": "Evap fan noisy then stops, fuse blown.",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15344",
+    "asset": "Dust collector 5",
+    "symptom": "Ops called. DC5 hood barely pulls, bags blinded. Checked in place.",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15124",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Ops called. P6 spinning; dry casing following drain down. Checked in place.",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15323",
+    "asset": "Truck 22",
+    "symptom": "Night shift: Pulls right, RF tire edge scrubbed",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15141",
+    "asset": "Packaging sealer 8",
+    "symptom": "Film pulling crooked across forming shoulder.",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15158",
+    "asset": "Packaging sealer 8",
+    "symptom": "Day shift / Sealer leaves bags joined with ragged edge",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15388",
+    "asset": "Palletizer 9",
+    "symptom": "Day shift / Pal9 vacuum won't hold, cups split",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15397",
+    "asset": "Palletizer 9",
+    "symptom": "Stops at home, prox never lights -- intermittent per operator",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15250",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: T21 windshield fog oily, heater core damp",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15395",
+    "asset": "Palletizer 9",
+    "symptom": "Stops at home, prox never lights",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15026",
+    "asset": "Conveyor 3",
+    "symptom": "Found: C3 tracking off to operator side under load",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15236",
+    "asset": "Truck 21",
+    "symptom": "Found: Trk21 starter drags; batt tests good",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15303",
+    "asset": "Reefer 12",
+    "symptom": "Night shift: Ice on coil every load; defrost heater open",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15220",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: Trk21 rear brake relay leaks air at rest",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15275",
+    "asset": "Truck 21",
+    "symptom": "DEF warning derate, crystallized doser",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15224",
+    "asset": "Truck 21",
+    "symptom": "Ops called. T21 brake pedal pulse, front rotors runout. Checked in place.",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15086",
+    "asset": "Hydraulic press 4",
+    "symptom": "Found: Press4 growls, milky bubbles in sightglass",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15103",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Night shift: Water dripping around shaft at seal",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15304",
+    "asset": "Reefer 12",
+    "symptom": "Ops called. Rf12 won't clear frost during defrost cycle. Checked in place.",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15186",
+    "asset": "Forklift 7",
+    "symptom": "Found: FL7 forks sinking, oil wet at lift cyl",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15214",
+    "asset": "Truck 21",
+    "symptom": "Ops called. Trk21 rear brake relay leaks air at rest. Checked in place.",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15028",
+    "asset": "Conveyor 3",
+    "symptom": "Day shift / C3 tracking off to operator side under load",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15187",
+    "asset": "Forklift 7",
+    "symptom": "Mast drifts down with load held still -- intermittent per operator",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15130",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Repeat call: P6 spinning; dry casing following drain down",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15343",
+    "asset": "Dust collector 5",
+    "symptom": "Night shift: Suction weak; filter DP pegged high",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15165",
+    "asset": "Chiller 1",
+    "symptom": "Leaving water too warm; filter delta P high",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15045",
+    "asset": "Air compressor 2",
+    "symptom": "Receiver won't build air; unload valve hissing",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15219",
+    "asset": "Truck 21",
+    "symptom": "Air pressure falls parked; hiss at relay. Reproduced on site.",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15273",
+    "asset": "Truck 21",
+    "symptom": "Night shift: DEF warning derate, crystallized doser",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15288",
+    "asset": "Reefer 12",
+    "symptom": "Day shift / RF12 door seal torn lower corner",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15088",
+    "asset": "Hydraulic press 4",
+    "symptom": "Day shift / Press4 growls, milky bubbles in sightglass",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15058",
+    "asset": "Air compressor 2",
+    "symptom": "Day shift / Comp2 dryer dewpoint high; drain not spitting",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15180",
+    "asset": "Chiller 1",
+    "symptom": "Repeat call: Ch1 evap ices solid, airflow low",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15091",
+    "asset": "Hydraulic press 4",
+    "symptom": "Two-hand start intermittently ignored.",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15276",
+    "asset": "Truck 21",
+    "symptom": "Found: T21 SCR dose nozzle crusted shut",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15001",
+    "asset": "Conveyor 3",
+    "symptom": "Belt drive shrieks cold, OL opens after 8 sec.",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15164",
+    "asset": "Chiller 1",
+    "symptom": "Ops called. Chlr low flow alarm, basket loaded with scale. Checked in place.",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15352",
+    "asset": "Dust collector 5",
+    "symptom": "dc5 solenoid coil open, no bag shake pulses",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15358",
+    "asset": "Dust collector 5",
+    "symptom": "Day shift / DC5 solenoid coil open, no bag shake pulses",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15125",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Motor runs but pump no output after service",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15167",
+    "asset": "Chiller 1",
+    "symptom": "Leaving water too warm; filter delta P high -- intermittent per operator",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15170",
+    "asset": "Chiller 1",
+    "symptom": "Repeat call: Chlr low flow alarm, basket loaded with scale",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15294",
+    "asset": "Reefer 12",
+    "symptom": "Ops called. Rf12 fan shaft locked, blade won't turn. Checked in place.",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15128",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Day shift / P6 spinning; dry casing following drain down",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15129",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Motor runs but pump no output after service. Reproduced on site.",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15074",
+    "asset": "Hydraulic press 4",
+    "symptom": "Ops called. Press platen sinks slow with valve centered. Checked in place.",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15002",
+    "asset": "Conveyor 3",
+    "symptom": "conv3 squeeling first thing; motor overload kicked",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15266",
+    "asset": "Truck 21",
+    "symptom": "Found: T21 fan clutch won't lock at idle",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15319",
+    "asset": "Truck 22",
+    "symptom": "Trailer lights blink on bumps, socket green. Reproduced on site.",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15179",
+    "asset": "Chiller 1",
+    "symptom": "Ice on suction tube; evap blocked with frost. Reproduced on site.",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15307",
+    "asset": "Reefer 12",
+    "symptom": "Ice on coil every load; defrost heater open -- intermittent per operator",
+    "cause": "Open defrost heater",
+    "fix": "Replaced the defrost heater and verified a defrost cycle.",
+    "parts": "defrost heater",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15198",
+    "asset": "Forklift 7",
+    "symptom": "Day shift / FL7 short runtime even after full charge",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15221",
+    "asset": "Truck 21",
+    "symptom": "Shakes steering wheel during braking.",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15016",
+    "asset": "Reefer 12",
+    "symptom": "Found: Rf12 cuts in/out above 90F; fins packed with fuzz",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15322",
+    "asset": "Truck 22",
+    "symptom": "t22 uneven front tire wear; toe way off",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15229",
+    "asset": "Truck 21",
+    "symptom": "Shakes steering wheel during braking. Reproduced on site.",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15155",
+    "asset": "Packaging sealer 8",
+    "symptom": "Cuts halfway thru bag, knife dull",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15282",
+    "asset": "Reefer 12",
+    "symptom": "rf12 door seal torn lower corner",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15178",
+    "asset": "Chiller 1",
+    "symptom": "Day shift / Ch1 evap ices solid, airflow low",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15223",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Shakes steering wheel during braking",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15195",
+    "asset": "Forklift 7",
+    "symptom": "Battery dies before lunch, cell 4 low SG",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 1.75
+  },
+  {
+    "id": "WO-15171",
+    "asset": "Chiller 1",
+    "symptom": "Ice on suction tube; evap blocked with frost.",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15392",
+    "asset": "Palletizer 9",
+    "symptom": "pal9 home flag bent away from sensor",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15005",
+    "asset": "Conveyor 3",
+    "symptom": "Belt drive shrieks cold, OL opens after 8 sec",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15044",
+    "asset": "Air compressor 2",
+    "symptom": "Ops called. Comp2 runs nonstop, air dumping by unloader. Checked in place.",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15299",
+    "asset": "Reefer 12",
+    "symptom": "Evap fan noisy then stops, fuse blown. Reproduced on site.",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15230",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: T21 brake pedal pulse, front rotors runout",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15330",
+    "asset": "Truck 22",
+    "symptom": "Repeat call: T22 uneven front tire wear; toe way off",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15383",
+    "asset": "Palletizer 9",
+    "symptom": "Night shift: Gripper drops carton, suction cups cracked",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15042",
+    "asset": "Air compressor 2",
+    "symptom": "comp2 runs nonstop, air dumping by unloader",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15313",
+    "asset": "Truck 22",
+    "symptom": "Night shift: Trailer lights blink on bumps, socket green",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15032",
+    "asset": "Conveyor 3",
+    "symptom": "conv won't go; pe stays made with no box present",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15327",
+    "asset": "Truck 22",
+    "symptom": "Pulls right, RF tire edge scrubbed -- intermittent per operator",
+    "cause": "Front axle alignment out",
+    "fix": "Adjusted front axle alignment and checked toe.",
+    "parts": "none",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15023",
+    "asset": "Conveyor 3",
+    "symptom": "Night shift: Belt walks left and rubs guard",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15297",
+    "asset": "Reefer 12",
+    "symptom": "Evap fan noisy then stops, fuse blown -- intermittent per operator",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15247",
+    "asset": "Truck 21",
+    "symptom": "Coolant down every shift, sweet smell cab -- intermittent per operator",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15362",
+    "asset": "Boiler feed pump 2",
+    "symptom": "bfp2 vibration high; coupling insert shredded",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15256",
+    "asset": "Truck 21",
+    "symptom": "Found: Trk21 hisses under accel, black smoke",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15082",
+    "asset": "Hydraulic press 4",
+    "symptom": "press4 growls, milky bubbles in sightglass",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15131",
+    "asset": "Packaging sealer 8",
+    "symptom": "Top seal peels apart; jaw not warming.",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15031",
+    "asset": "Conveyor 3",
+    "symptom": "Cartons stack at photoeye though belt clear.",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15355",
+    "asset": "Dust collector 5",
+    "symptom": "Pulse cleaning silent, no air at manifold",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 3.5
+  },
+  {
+    "id": "WO-15022",
+    "asset": "Conveyor 3",
+    "symptom": "c3 tracking off to operator side under load",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15033",
+    "asset": "Conveyor 3",
+    "symptom": "Night shift: Cartons stack at photoeye though belt clear",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15148",
+    "asset": "Packaging sealer 8",
+    "symptom": "Day shift / Pk8 web wandering; edge guide roller drags",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15048",
+    "asset": "Air compressor 2",
+    "symptom": "Day shift / Comp2 runs nonstop, air dumping by unloader",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15134",
+    "asset": "Packaging sealer 8",
+    "symptom": "Ops called. Seal8 upper heater cold, open circuit. Checked in place.",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15008",
+    "asset": "Conveyor 3",
+    "symptom": "Day shift / Conv3 squeeling first thing; motor overload kicked",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15193",
+    "asset": "Forklift 7",
+    "symptom": "Night shift: Battery dies before lunch, cell 4 low SG",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15200",
+    "asset": "Forklift 7",
+    "symptom": "Repeat call: FL7 short runtime even after full charge",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15253",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Power low uphill, boost hose split",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15339",
+    "asset": "Truck 22",
+    "symptom": "Diesel wet under tank after fill. Reproduced on site.",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15073",
+    "asset": "Hydraulic press 4",
+    "symptom": "Night shift: Ram creeps down when parked",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15243",
+    "asset": "Truck 21",
+    "symptom": "Night shift: Coolant down every shift, sweet smell cab",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15140",
+    "asset": "Packaging sealer 8",
+    "symptom": "Repeat call: Seal8 upper heater cold, open circuit",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15336",
+    "asset": "Truck 22",
+    "symptom": "Found: T22 fuel dripping at tank strap rub mark",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15227",
+    "asset": "Truck 21",
+    "symptom": "Shakes steering wheel during braking -- intermittent per operator",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15173",
+    "asset": "Chiller 1",
+    "symptom": "Night shift: Ice on suction tube; evap blocked with frost",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15244",
+    "asset": "Truck 21",
+    "symptom": "Ops called. T21 windshield fog oily, heater core damp. Checked in place.",
+    "cause": "Leaking heater core",
+    "fix": "Replaced the heater core and pressure-tested the cooling system.",
+    "parts": "heater core",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15199",
+    "asset": "Forklift 7",
+    "symptom": "Battery dies before lunch, cell 4 low SG. Reproduced on site.",
+    "cause": "Failed battery cell",
+    "fix": "Replaced the failed battery cell and equalized the pack.",
+    "parts": "battery cell",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15163",
+    "asset": "Chiller 1",
+    "symptom": "Night shift: Leaving water too warm; filter delta P high",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15085",
+    "asset": "Hydraulic press 4",
+    "symptom": "Pump whining & fluid foamy",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15160",
+    "asset": "Packaging sealer 8",
+    "symptom": "Repeat call: Sealer leaves bags joined with ragged edge",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15159",
+    "asset": "Packaging sealer 8",
+    "symptom": "Cuts halfway thru bag, knife dull. Reproduced on site.",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15121",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Motor runs but pump no output after service.",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 4.0
+  },
+  {
+    "id": "WO-15364",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Ops called. BFP2 vibration high; coupling insert shredded. Checked in place.",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 4.5
+  },
+  {
+    "id": "WO-15375",
+    "asset": "Dock leveler 4",
+    "symptom": "Lip won't extend but deck raises",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15257",
+    "asset": "Truck 21",
+    "symptom": "Power low uphill, boost hose split -- intermittent per operator",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15279",
+    "asset": "Truck 21",
+    "symptom": "DEF warning derate, crystallized doser. Reproduced on site.",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15092",
+    "asset": "Hydraulic press 4",
+    "symptom": "p4 won't cycle; left palm switch flaky",
+    "cause": "Worn left palm switch contacts",
+    "fix": "Replaced the left palm switch and verified both start inputs.",
+    "parts": "palm switch",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15369",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Coupling clacks with each revolution. Reproduced on site.",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15258",
+    "asset": "Truck 21",
+    "symptom": "Day shift / Trk21 hisses under accel, black smoke",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15206",
+    "asset": "Forklift 7",
+    "symptom": "Found: FL7 wheel stiff turning left and right",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15152",
+    "asset": "Packaging sealer 8",
+    "symptom": "sealer leaves bags joined with ragged edge",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15285",
+    "asset": "Reefer 12",
+    "symptom": "Box warms overnight, door gasket daylight",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15240",
+    "asset": "Truck 21",
+    "symptom": "Repeat call: Trk21 starter drags; batt tests good",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15038",
+    "asset": "Conveyor 3",
+    "symptom": "Day shift / Conv won't go; PE stays made with no box present",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15025",
+    "asset": "Conveyor 3",
+    "symptom": "Belt walks left & rubs guard",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15203",
+    "asset": "Forklift 7",
+    "symptom": "Night shift: Hard to steer; steer axle dry and creaks",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 2.0
+  },
+  {
+    "id": "WO-15386",
+    "asset": "Palletizer 9",
+    "symptom": "Found: Pal9 vacuum won't hold, cups split",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 0.75
+  },
+  {
+    "id": "WO-15052",
+    "asset": "Air compressor 2",
+    "symptom": "comp2 dryer dewpoint high; drain not spitting",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15078",
+    "asset": "Hydraulic press 4",
+    "symptom": "Day shift / Press platen sinks slow with valve centered",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15254",
+    "asset": "Truck 21",
+    "symptom": "Ops called. Trk21 hisses under accel, black smoke. Checked in place.",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 2.75
+  },
+  {
+    "id": "WO-15272",
+    "asset": "Truck 21",
+    "symptom": "t21 scr dose nozzle crusted shut",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15147",
+    "asset": "Packaging sealer 8",
+    "symptom": "Film pulling crooked across forming shoulder -- intermittent per operator",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 3.25
+  },
+  {
+    "id": "WO-15393",
+    "asset": "Palletizer 9",
+    "symptom": "Night shift: Stops at home, prox never lights",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 9.0
+  },
+  {
+    "id": "WO-15315",
+    "asset": "Truck 22",
+    "symptom": "Trailer lights blink on bumps, socket green",
+    "cause": "Corroded trailer electrical socket",
+    "fix": "Replaced the trailer socket and checked all light circuits.",
+    "parts": "7-way socket",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15089",
+    "asset": "Hydraulic press 4",
+    "symptom": "Pump whining and fluid foamy. Reproduced on site.",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15274",
+    "asset": "Truck 21",
+    "symptom": "Ops called. T21 SCR dose nozzle crusted shut. Checked in place.",
+    "cause": "Blocked DEF injector",
+    "fix": "Replaced the DEF injector and verified dosing.",
+    "parts": "DEF injector",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15072",
+    "asset": "Hydraulic press 4",
+    "symptom": "press platen sinks slow with valve centered",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15101",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Water dripping around shaft at seal.",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15010",
+    "asset": "Conveyor 3",
+    "symptom": "Repeat call: Conv3 squeeling first thing; motor overload kicked",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15252",
+    "asset": "Truck 21",
+    "symptom": "trk21 hisses under accel, black smoke",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15034",
+    "asset": "Conveyor 3",
+    "symptom": "Ops called. Conv won't go; PE stays made with no box present. Checked in place.",
+    "cause": "Dirty photoeye lens",
+    "fix": "Cleaned the photoeye lens and realigned the reflector.",
+    "parts": "none",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15208",
+    "asset": "Forklift 7",
+    "symptom": "Day shift / FL7 wheel stiff turning left and right",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15231",
+    "asset": "Truck 21",
+    "symptom": "Engine slow crank, grounds green.",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15331",
+    "asset": "Truck 22",
+    "symptom": "Diesel wet under tank after fill.",
+    "cause": "Fuel tank abrasion hole",
+    "fix": "Replaced the fuel tank and installed strap isolators.",
+    "parts": "fuel tank; isolators",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15389",
+    "asset": "Palletizer 9",
+    "symptom": "Gripper drops carton, suction cups cracked. Reproduced on site.",
+    "cause": "Cracked vacuum suction cups",
+    "fix": "Replaced the suction cups and checked vacuum hold.",
+    "parts": "suction cups",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15162",
+    "asset": "Chiller 1",
+    "symptom": "chlr low flow alarm, basket loaded with scale",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15292",
+    "asset": "Reefer 12",
+    "symptom": "rf12 fan shaft locked, blade won't turn",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15225",
+    "asset": "Truck 21",
+    "symptom": "Shakes steering wheel during braking",
+    "cause": "Warped front brake rotors",
+    "fix": "Replaced the front brake rotors and checked runout.",
+    "parts": "rotor pair",
+    "downtime_hours": 7.0
+  },
+  {
+    "id": "WO-15185",
+    "asset": "Forklift 7",
+    "symptom": "Mast drifts down with load held still",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15290",
+    "asset": "Reefer 12",
+    "symptom": "Repeat call: RF12 door seal torn lower corner",
+    "cause": "Damaged door gasket",
+    "fix": "Replaced the door gasket and checked the seal.",
+    "parts": "door gasket",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15237",
+    "asset": "Truck 21",
+    "symptom": "Engine slow crank, grounds green -- intermittent per operator",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 1.5
+  },
+  {
+    "id": "WO-15041",
+    "asset": "Air compressor 2",
+    "symptom": "Receiver won't build air; unload valve hissing.",
+    "cause": "Unloader valve stuck open",
+    "fix": "Replaced the unloader valve and checked receiver pressure.",
+    "parts": "unloader valve",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15251",
+    "asset": "Truck 21",
+    "symptom": "Power low uphill, boost hose split.",
+    "cause": "Split charge-air hose",
+    "fix": "Replaced the charge-air hose and checked boost pressure.",
+    "parts": "charge-air hose",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15215",
+    "asset": "Truck 21",
+    "symptom": "Air pressure falls parked; hiss at relay",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15234",
+    "asset": "Truck 21",
+    "symptom": "Ops called. Trk21 starter drags; batt tests good. Checked in place.",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 8.0
+  },
+  {
+    "id": "WO-15296",
+    "asset": "Reefer 12",
+    "symptom": "Found: Rf12 fan shaft locked, blade won't turn",
+    "cause": "Seized evaporator fan bearing",
+    "fix": "Replaced the evaporator fan motor and checked airflow.",
+    "parts": "fan motor",
+    "downtime_hours": 2.5
+  },
+  {
+    "id": "WO-15119",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Gravel noise, suction gauge deep vacuum. Reproduced on site.",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15216",
+    "asset": "Truck 21",
+    "symptom": "Found: Trk21 rear brake relay leaks air at rest",
+    "cause": "Brake relay valve leak",
+    "fix": "Replaced the brake relay valve and performed a leak test.",
+    "parts": "relay valve",
+    "downtime_hours": 6.0
+  },
+  {
+    "id": "WO-15262",
+    "asset": "Truck 21",
+    "symptom": "t21 fan clutch won't lock at idle",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15157",
+    "asset": "Packaging sealer 8",
+    "symptom": "Cuts halfway thru bag, knife dull -- intermittent per operator",
+    "cause": "Worn cutoff blade",
+    "fix": "Replaced the cutoff blade and checked cut quality.",
+    "parts": "cutoff blade",
+    "downtime_hours": 5.0
+  },
+  {
+    "id": "WO-15115",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Gravel noise, suction gauge deep vacuum",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 5.25
+  },
+  {
+    "id": "WO-15161",
+    "asset": "Chiller 1",
+    "symptom": "Leaving water too warm; filter delta P high.",
+    "cause": "Clogged water filter",
+    "fix": "Cleaned the water filter and checked chilled-water flow.",
+    "parts": "filter gasket",
+    "downtime_hours": 2.25
+  },
+  {
+    "id": "WO-15182",
+    "asset": "Forklift 7",
+    "symptom": "fl7 forks sinking, oil wet at lift cyl",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15106",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Found: P6 puddle below gland when running",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15118",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Day shift / Pump sounds like rocks, inlet basket plugged",
+    "cause": "Blocked suction strainer",
+    "fix": "Cleaned the suction strainer and confirmed flow.",
+    "parts": "none",
+    "downtime_hours": 7.5
+  },
+  {
+    "id": "WO-15177",
+    "asset": "Chiller 1",
+    "symptom": "Ice on suction tube; evap blocked with frost -- intermittent per operator",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15135",
+    "asset": "Packaging sealer 8",
+    "symptom": "Top seal peels apart; jaw not warming",
+    "cause": "Upper heater element burned out",
+    "fix": "Replaced the upper heater element and checked jaw temperature.",
+    "parts": "heater element",
+    "downtime_hours": 8.75
+  },
+  {
+    "id": "WO-15201",
+    "asset": "Forklift 7",
+    "symptom": "Hard to steer; steer axle dry and creaks.",
+    "cause": "Dry steering kingpins",
+    "fix": "Lubricated the steering kingpins and checked steering effort.",
+    "parts": "grease",
+    "downtime_hours": 0.5
+  },
+  {
+    "id": "WO-15144",
+    "asset": "Packaging sealer 8",
+    "symptom": "Ops called. Pk8 web wandering; edge guide roller drags. Checked in place.",
+    "cause": "Guide roller bearing seized",
+    "fix": "Replaced the guide roller bearing and centered the film.",
+    "parts": "roller bearing",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15183",
+    "asset": "Forklift 7",
+    "symptom": "Night shift: Mast drifts down with load held still",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15363",
+    "asset": "Boiler feed pump 2",
+    "symptom": "Night shift: Coupling clacks with each revolution",
+    "cause": "Worn flexible coupling insert",
+    "fix": "Replaced the coupling insert and aligned the shafts.",
+    "parts": "coupling insert",
+    "downtime_hours": 3.75
+  },
+  {
+    "id": "WO-15239",
+    "asset": "Truck 21",
+    "symptom": "Engine slow crank, grounds green. Reproduced on site.",
+    "cause": "Corroded engine ground cable",
+    "fix": "Replaced the engine ground cable and checked cranking voltage.",
+    "parts": "ground cable",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15174",
+    "asset": "Chiller 1",
+    "symptom": "Ops called. Ch1 evap ices solid, airflow low. Checked in place.",
+    "cause": "Evaporator fan motor failed",
+    "fix": "Replaced the evaporator fan motor and defrosted the coil.",
+    "parts": "fan motor",
+    "downtime_hours": 6.25
+  },
+  {
+    "id": "WO-15060",
+    "asset": "Air compressor 2",
+    "symptom": "Repeat call: Comp2 dryer dewpoint high; drain not spitting",
+    "cause": "Automatic condensate drain stuck",
+    "fix": "Replaced the automatic drain and drained the receiver.",
+    "parts": "drain assembly",
+    "downtime_hours": 7.25
+  },
+  {
+    "id": "WO-15394",
+    "asset": "Palletizer 9",
+    "symptom": "Ops called. Pal9 home flag bent away from sensor. Checked in place.",
+    "cause": "Bent home sensor flag",
+    "fix": "Straightened the home sensor flag and checked detection.",
+    "parts": "none",
+    "downtime_hours": 1.0
+  },
+  {
+    "id": "WO-15189",
+    "asset": "Forklift 7",
+    "symptom": "Mast drifts down with load held still. Reproduced on site.",
+    "cause": "Lift cylinder rod seal leaking",
+    "fix": "Replaced the lift cylinder rod seal and checked mast hold.",
+    "parts": "rod seal",
+    "downtime_hours": 3.0
+  },
+  {
+    "id": "WO-15356",
+    "asset": "Dust collector 5",
+    "symptom": "Found: DC5 solenoid coil open, no bag shake pulses",
+    "cause": "Failed pulse solenoid coil",
+    "fix": "Replaced the pulse solenoid coil and verified cleaning pulses.",
+    "parts": "solenoid coil",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15076",
+    "asset": "Hydraulic press 4",
+    "symptom": "Found: Press platen sinks slow with valve centered",
+    "cause": "Cylinder piston seal bypass",
+    "fix": "Replaced the piston seals and checked ram hold.",
+    "parts": "seal kit",
+    "downtime_hours": 7.75
+  },
+  {
+    "id": "WO-15349",
+    "asset": "Dust collector 5",
+    "symptom": "Suction weak; filter DP pegged high. Reproduced on site.",
+    "cause": "Dust filter bags clogged",
+    "fix": "Replaced the filter bags and checked suction.",
+    "parts": "filter bags",
+    "downtime_hours": 4.75
+  },
+  {
+    "id": "WO-15029",
+    "asset": "Conveyor 3",
+    "symptom": "Belt walks left and rubs guard. Reproduced on site.",
+    "cause": "Skewed tail roller",
+    "fix": "Squared the tail roller and adjusted belt tracking.",
+    "parts": "none",
+    "downtime_hours": 1.25
+  },
+  {
+    "id": "WO-15009",
+    "asset": "Conveyor 3",
+    "symptom": "Belt drive shrieks cold, OL opens after 8 sec. Reproduced on site.",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 6.5
+  },
+  {
+    "id": "WO-15123",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Night shift: Motor runs but pump no output after service",
+    "cause": "Pump lost prime",
+    "fix": "Primed the pump casing and vented trapped air.",
+    "parts": "none",
+    "downtime_hours": 5.5
+  },
+  {
+    "id": "WO-15081",
+    "asset": "Hydraulic press 4",
+    "symptom": "Pump whining and fluid foamy.",
+    "cause": "Suction hose drawing air",
+    "fix": "Replaced the suction hose and bled the hydraulic circuit.",
+    "parts": "suction hose",
+    "downtime_hours": 5.75
+  },
+  {
+    "id": "WO-15019",
+    "asset": "Reefer 12",
+    "symptom": "Condensing pressure high in afternoon, compressor cycling. Reproduced on site.",
+    "cause": "Blocked condenser fins",
+    "fix": "Cleaned the condenser fins and verified stable head pressure.",
+    "parts": "coil cleaner",
+    "downtime_hours": 8.25
+  },
+  {
+    "id": "WO-15377",
+    "asset": "Dock leveler 4",
+    "symptom": "Lip won't extend but deck raises -- intermittent per operator",
+    "cause": "Ruptured lip cylinder hose",
+    "fix": "Replaced the lip cylinder hose and checked lip travel.",
+    "parts": "hydraulic hose",
+    "downtime_hours": 8.5
+  },
+  {
+    "id": "WO-15267",
+    "asset": "Truck 21",
+    "symptom": "Engine hot only sitting in traffic -- intermittent per operator",
+    "cause": "Failed radiator fan clutch",
+    "fix": "Replaced the radiator fan clutch and checked idle temperature.",
+    "parts": "fan clutch",
+    "downtime_hours": 6.75
+  },
+  {
+    "id": "WO-15006",
+    "asset": "Conveyor 3",
+    "symptom": "Found: Conv3 squeeling first thing; motor overload kicked",
+    "cause": "Seized drive-end bearing",
+    "fix": "Replaced the drive-end bearing and aligned the pulley.",
+    "parts": "6205 bearing",
+    "downtime_hours": 4.25
+  },
+  {
+    "id": "WO-15107",
+    "asset": "Centrifugal pump 6",
+    "symptom": "Water dripping around shaft at seal -- intermittent per operator",
+    "cause": "Mechanical seal worn",
+    "fix": "Replaced the mechanical seal and checked for leakage.",
+    "parts": "mechanical seal",
+    "downtime_hours": 5.0
+  }
+]

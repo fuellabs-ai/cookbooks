@@ -1,0 +1,12 @@
+{
+  "split": {
+    "DEV": 20,
+    "TEST": 40
+  },
+  "retrieval": "asset + symptom only; cosine, passage/query prefixes, no tuning; BM25 k1=1.5 b=.75 same text",
+  "gate": "TEST Embed Hit@3 >= .75",
+  "summary": "Liquid temperature 0; top 3 only; exact contiguous fix step copied from cited input order. Raw outputs checked before display. All nonempty steps grounded; citations must be present. TEST pass >= .75 AND citation existence 1.0. Twenty TEST outputs for hand review.",
+  "model": "harims95/hobbylm-embed-140m",
+  "revision": "ea708cee107818fa0c1871eebd26d82a1e3fb1aa",
+  "limitations": "40 authored failure families with 10 stylistic historical variants each. Correlated synthetic records, not 400 independent failures. Labels indicate same failure family, not a diagnosis."
+}

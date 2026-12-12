@@ -1,0 +1,296 @@
+{
+  "H01.1": {
+    "ids": [
+      "H02"
+    ],
+    "label": "in"
+  },
+  "H01.2": {
+    "ids": [
+      "H08"
+    ],
+    "label": "unclear"
+  },
+  "H02.1": {
+    "ids": [
+      "H11"
+    ],
+    "label": "out"
+  },
+  "H03.1": {
+    "ids": [
+      "H12"
+    ],
+    "label": "unclear"
+  },
+  "H04.1": {
+    "ids": [
+      "H07"
+    ],
+    "label": "in"
+  },
+  "H05.1": {
+    "ids": [
+      "H15"
+    ],
+    "label": "in"
+  },
+  "H05.2": {
+    "ids": [
+      "H04"
+    ],
+    "label": "in"
+  },
+  "H06.1": {
+    "ids": [
+      "H09"
+    ],
+    "label": "out"
+  },
+  "H07.1": {
+    "ids": [
+      "H10"
+    ],
+    "label": "out"
+  },
+  "H08.1": {
+    "ids": [
+      "H05"
+    ],
+    "label": "in"
+  },
+  "H08.2": {
+    "ids": [
+      "H17"
+    ],
+    "label": "unclear"
+  },
+  "H09.1": {
+    "ids": [
+      "H16"
+    ],
+    "label": "out"
+  },
+  "H10.1": {
+    "ids": [
+      "H06"
+    ],
+    "label": "in"
+  },
+  "H10.2": {
+    "ids": [
+      "H06"
+    ],
+    "label": "out"
+  },
+  "H11.1": {
+    "ids": [
+      "H14"
+    ],
+    "label": "unclear"
+  },
+  "H12.1": {
+    "ids": [
+      "H11"
+    ],
+    "label": "unclear"
+  },
+  "H13.1": {
+    "ids": [
+      "H03"
+    ],
+    "label": "in"
+  },
+  "H13.2": {
+    "ids": [
+      "H13"
+    ],
+    "label": "out"
+  },
+  "H14.1": {
+    "ids": [
+      "H20"
+    ],
+    "label": "unclear"
+  },
+  "H15.1": {
+    "ids": [
+      "H19"
+    ],
+    "label": "unclear"
+  },
+  "H16.1": {
+    "ids": [
+      "H17"
+    ],
+    "label": "out"
+  },
+  "H17.1": {
+    "ids": [
+      "H02"
+    ],
+    "label": "in"
+  },
+  "H18.1": {
+    "ids": [
+      "H04"
+    ],
+    "label": "out"
+  },
+  "H19.1": {
+    "ids": [
+      "H07"
+    ],
+    "label": "unclear"
+  },
+  "H20.1": {
+    "ids": [
+      "H15"
+    ],
+    "label": "in"
+  },
+  "A01.1": {
+    "ids": [
+      "A02"
+    ],
+    "label": "in"
+  },
+  "A01.2": {
+    "ids": [
+      "A09"
+    ],
+    "label": "unclear"
+  },
+  "A02.1": {
+    "ids": [
+      "A12"
+    ],
+    "label": "out"
+  },
+  "A03.1": {
+    "ids": [
+      "A16"
+    ],
+    "label": "unclear"
+  },
+  "A04.1": {
+    "ids": [
+      "A06"
+    ],
+    "label": "in"
+  },
+  "A05.1": {
+    "ids": [
+      "A04"
+    ],
+    "label": "in"
+  },
+  "A05.2": {
+    "ids": [
+      "A13"
+    ],
+    "label": "out"
+  },
+  "A06.1": {
+    "ids": [
+      "A03"
+    ],
+    "label": "in"
+  },
+  "A07.1": {
+    "ids": [
+      "A05"
+    ],
+    "label": "in"
+  },
+  "A08.1": {
+    "ids": [
+      "A08"
+    ],
+    "label": "out"
+  },
+  "A09.1": {
+    "ids": [
+      "A08"
+    ],
+    "label": "in"
+  },
+  "A10.1": {
+    "ids": [
+      "A11"
+    ],
+    "label": "out"
+  },
+  "A10.2": {
+    "ids": [
+      "A17"
+    ],
+    "label": "in"
+  },
+  "A11.1": {
+    "ids": [
+      "A14"
+    ],
+    "label": "out"
+  },
+  "A12.1": {
+    "ids": [
+      "A14"
+    ],
+    "label": "unclear"
+  },
+  "A13.1": {
+    "ids": [
+      "A15"
+    ],
+    "label": "out"
+  },
+  "A14.1": {
+    "ids": [
+      "A10"
+    ],
+    "label": "in"
+  },
+  "A14.2": {
+    "ids": [
+      "A02"
+    ],
+    "label": "in"
+  },
+  "A15.1": {
+    "ids": [
+      "A18"
+    ],
+    "label": "unclear"
+  },
+  "A16.1": {
+    "ids": [
+      "A20"
+    ],
+    "label": "unclear"
+  },
+  "A17.1": {
+    "ids": [
+      "A07"
+    ],
+    "label": "in"
+  },
+  "A18.1": {
+    "ids": [
+      "A18"
+    ],
+    "label": "in"
+  },
+  "A19.1": {
+    "ids": [
+      "A05"
+    ],
+    "label": "out"
+  },
+  "A20.1": {
+    "ids": [
+      "A10"
+    ],
+    "label": "unclear"
+  }
+}
