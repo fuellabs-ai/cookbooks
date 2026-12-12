@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "Q001",
+    "text": "shoes for standing all day",
+    "split": "TEST",
+    "embed": [
+      "P026",
+      "P032",
+      "P031",
+      "P001",
+      "P002"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P126"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q002",
+    "text": "my feet hurt after an eight hour shift",
+    "split": "TEST",
+    "embed": [
+      "P005",
+      "P003",
+      "P001",
+      "P004",
+      "P002"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q003",
+    "text": "boots for walking the dog in a downpour",
+    "split": "TEST",
+    "embed": [
+      "P007",
+      "P037",
+      "P010",
+      "P039",
+      "P002"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q004",
+    "text": "keep my feet dry on rainy errands",
+    "split": "TEST",
+    "embed": [
+      "P044",
+      "P042",
+      "P045",
+      "P052",
+      "P039"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q005",
+    "text": "what can I wear across a shallow river",
+    "split": "TEST",
+    "embed": [
+      "P114",
+      "P115",
+      "P111",
+      "P112",
+      "P015"
+    ],
+    "bm25": [
+      "P226",
+      "P227",
+      "P228",
+      "P229",
+      "P230"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q006",
+    "text": "sandals that won't stay soggy after wading",
+    "split": "TEST",
+    "embed": [
+      "P037",
+      "P012",
+      "P039",
+      "P017",
+      "P052"
+    ],
+    "bm25": [
+      "P161",
+      "P162",
+      "P163",
+      "P164",
+      "P165"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q007",
+    "text": "my toes freeze around the house",
+    "split": "DEV",
+    "embed": [
+      "P143",
+      "P278",
+      "P280",
+      "P279",
+      "P142"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q008",
+    "text": "cozy footwear for winter mornings indoors",
+    "split": "DEV",
+    "embed": [
+      "P020",
+      "P038",
+      "P040",
+      "P037",
+      "P018"
+    ],
+    "bm25": [
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q009",
+    "text": "footwear for rocky weekend hikes",
+    "split": "TEST",
+    "embed": [
+      "P099",
+      "P039",
+      "P096",
+      "P097",
+      "P024"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q010",
+    "text": "help me avoid slipping on dirt paths",
+    "split": "TEST",
+    "embed": [
+      "P039",
+      "P037",
+      "P182",
+      "P040",
+      "P184"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P021"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q011",
+    "text": "shoes for lifting and gym classes",
+    "split": "TEST",
+    "embed": [
+      "P026",
+      "P029",
+      "P027",
+      "P030",
+      "P002"
+    ],
+    "bm25": [
+      "P026",
+      "P027",
+      "P028",
+      "P029",
+      "P030"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q012",
+    "text": "something stable for side to side workouts",
+    "split": "TEST",
+    "embed": [
+      "P030",
+      "P027",
+      "P029",
+      "P026",
+      "P028"
+    ],
+    "bm25": [
+      "P121",
+      "P122",
+      "P123",
+      "P124",
+      "P125"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q013",
+    "text": "spare shoes that fit in my carry on",
+    "split": "TEST",
+    "embed": [
+      "P035",
+      "P032",
+      "P031",
+      "P034",
+      "P270"
+    ],
+    "bm25": [
+      "P076",
+      "P077",
+      "P078",
+      "P079",
+      "P080"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q014",
+    "text": "comfortable flats to pack for vacation",
+    "split": "TEST",
+    "embed": [
+      "P257",
+      "P256",
+      "P032",
+      "P259",
+      "P260"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q015",
+    "text": "warm boots for shoveling the driveway",
+    "split": "DEV",
+    "embed": [
+      "P037",
+      "P039",
+      "P040",
+      "P002",
+      "P036"
+    ],
+    "bm25": [
+      "P096",
+      "P097",
+      "P098",
+      "P099",
+      "P100"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q016",
+    "text": "walking to work when the streets are snowy",
+    "split": "DEV",
+    "embed": [
+      "P040",
+      "P037",
+      "P038",
+      "P039",
+      "P036"
+    ],
+    "bm25": [
+      "P211",
+      "P212",
+      "P213",
+      "P214",
+      "P215"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q017",
+    "text": "easy cleanup shoes for muddy gardening",
+    "split": "TEST",
+    "embed": [
+      "P042",
+      "P044",
+      "P041",
+      "P045",
+      "P043"
+    ],
+    "bm25": [
+      "P066",
+      "P067",
+      "P068",
+      "P069",
+      "P070"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q018",
+    "text": "footwear I can hose off after yardwork",
+    "split": "TEST",
+    "embed": [
+      "P045",
+      "P043",
+      "P044",
+      "P042",
+      "P041"
+    ],
+    "bm25": [
+      "P041",
+      "P042",
+      "P043",
+      "P044",
+      "P045"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q019",
+    "text": "shoes for a wedding reception",
+    "split": "TEST",
+    "embed": [
+      "P047",
+      "P046",
+      "P049",
+      "P050",
+      "P032"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q020",
+    "text": "something dressy with a low heel",
+    "split": "TEST",
+    "embed": [
+      "P050",
+      "P047",
+      "P049",
+      "P046",
+      "P048"
+    ],
+    "bm25": [
+      "P240",
+      "P050",
+      "P045",
+      "P236",
+      "P237"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q021",
+    "text": "jacket for hiking when it pours",
+    "split": "TEST",
+    "embed": [
+      "P087",
+      "P090",
+      "P089",
+      "P086",
+      "P088"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q022",
+    "text": "keep my upper body dry on a wet walk",
+    "split": "TEST",
+    "embed": [
+      "P029",
+      "P027",
+      "P030",
+      "P072",
+      "P044"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q023",
+    "text": "shirt to protect me from sun while fishing",
+    "split": "DEV",
+    "embed": [
+      "P233",
+      "P232",
+      "P058",
+      "P234",
+      "P231"
+    ],
+    "bm25": [
+      "P156",
+      "P157",
+      "P158",
+      "P159",
+      "P160"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q024",
+    "text": "cover my arms without roasting at the lake",
+    "split": "DEV",
+    "embed": [
+      "P060",
+      "P232",
+      "P145",
+      "P235",
+      "P059"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P261"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q025",
+    "text": "something soft to sleep in",
+    "split": "TEST",
+    "embed": [
+      "P063",
+      "P062",
+      "P061",
+      "P257",
+      "P064"
+    ],
+    "bm25": [
+      "P061",
+      "P062",
+      "P063",
+      "P064",
+      "P065"
+    ],
+    "keyword": [
+      "P061",
+      "P062",
+      "P063",
+      "P064",
+      "P065"
+    ]
+  },
+  {
+    "id": "Q026",
+    "text": "pajamas that don't scratch",
+    "split": "TEST",
+    "embed": [
+      "P064",
+      "P065",
+      "P062",
+      "P061",
+      "P063"
+    ],
+    "bm25": [
+      "P061",
+      "P062",
+      "P063",
+      "P064",
+      "P065"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q027",
+    "text": "underwear for a freezing ski trip",
+    "split": "TEST",
+    "embed": [
+      "P040",
+      "P038",
+      "P037",
+      "P036",
+      "P039"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q028",
+    "text": "extra warmth under my winter clothes",
+    "split": "TEST",
+    "embed": [
+      "P105",
+      "P104",
+      "P101",
+      "P070",
+      "P103"
+    ],
+    "bm25": [
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q029",
+    "text": "shirt that won't stay drenched after a jog",
+    "split": "TEST",
+    "embed": [
+      "P075",
+      "P100",
+      "P114",
+      "P104",
+      "P072"
+    ],
+    "bm25": [
+      "P161",
+      "P162",
+      "P163",
+      "P164",
+      "P165"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q030",
+    "text": "what to wear for sweaty workouts",
+    "split": "TEST",
+    "embed": [
+      "P075",
+      "P071",
+      "P072",
+      "P074",
+      "P114"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q031",
+    "text": "keep dirt off my clothes while repotting",
+    "split": "DEV",
+    "embed": [
+      "P199",
+      "P185",
+      "P075",
+      "P074",
+      "P072"
+    ],
+    "bm25": [
+      "P156",
+      "P157",
+      "P158",
+      "P159",
+      "P051"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q032",
+    "text": "somewhere to stash tools while tending plants",
+    "split": "DEV",
+    "embed": [
+      "P290",
+      "P288",
+      "P148",
+      "P295",
+      "P228"
+    ],
+    "bm25": [
+      "P156",
+      "P157",
+      "P158",
+      "P159",
+      "P160"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q033",
+    "text": "pants for crawling around fixing things",
+    "split": "TEST",
+    "embed": [
+      "P189",
+      "P199",
+      "P082",
+      "P260",
+      "P085"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P126"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q034",
+    "text": "trousers with room for hardware and tools",
+    "split": "TEST",
+    "embed": [
+      "P081",
+      "P085",
+      "P083",
+      "P082",
+      "P035"
+    ],
+    "bm25": [
+      "P236",
+      "P237",
+      "P238",
+      "P239",
+      "P240"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q035",
+    "text": "jacket I can stuff into a tiny bag",
+    "split": "TEST",
+    "embed": [
+      "P090",
+      "P087",
+      "P089",
+      "P086",
+      "P088"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q036",
+    "text": "light protection against breezes on vacation",
+    "split": "TEST",
+    "embed": [
+      "P127",
+      "P126",
+      "P039",
+      "P276",
+      "P128"
+    ],
+    "bm25": [
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q037",
+    "text": "something for a chilly office",
+    "split": "TEST",
+    "embed": [
+      "P280",
+      "P277",
+      "P279",
+      "P276",
+      "P278"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P095"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q038",
+    "text": "a layer to leave at my desk",
+    "split": "TEST",
+    "embed": [
+      "P205",
+      "P180",
+      "P150",
+      "P202",
+      "P220"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q039",
+    "text": "socks for long walks without damp feet",
+    "split": "DEV",
+    "embed": [
+      "P002",
+      "P037",
+      "P005",
+      "P039",
+      "P040"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q040",
+    "text": "cushion inside my hiking boots",
+    "split": "DEV",
+    "embed": [
+      "P257",
+      "P260",
+      "P256",
+      "P259",
+      "P258"
+    ],
+    "bm25": [
+      "P096",
+      "P097",
+      "P098",
+      "P099",
+      "P100"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q041",
+    "text": "keep cold wind off my neck",
+    "split": "TEST",
+    "embed": [
+      "P105",
+      "P104",
+      "P103",
+      "P102",
+      "P101"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q042",
+    "text": "winter gift for someone who walks to work",
+    "split": "TEST",
+    "embed": [
+      "P040",
+      "P038",
+      "P037",
+      "P039",
+      "P277"
+    ],
+    "bm25": [
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q043",
+    "text": "use my phone without freezing my hands",
+    "split": "TEST",
+    "embed": [
+      "P110",
+      "P107",
+      "P109",
+      "P108",
+      "P235"
+    ],
+    "bm25": [
+      "P106",
+      "P107",
+      "P108",
+      "P109",
+      "P016"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q044",
+    "text": "gloves I don't have to remove to text",
+    "split": "TEST",
+    "embed": [
+      "P235",
+      "P233",
+      "P110",
+      "P093",
+      "P232"
+    ],
+    "bm25": [
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q045",
+    "text": "shorts for swimming on vacation",
+    "split": "TEST",
+    "embed": [
+      "P115",
+      "P111",
+      "P114",
+      "P112",
+      "P113"
+    ],
+    "bm25": [
+      "P111",
+      "P112",
+      "P113",
+      "P114",
+      "P115"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q046",
+    "text": "something that dries after a dip",
+    "split": "TEST",
+    "embed": [
+      "P152",
+      "P153",
+      "P044",
+      "P154",
+      "P151"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q047",
+    "text": "pants for stretching class",
+    "split": "DEV",
+    "embed": [
+      "P117",
+      "P120",
+      "P119",
+      "P116",
+      "P118"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P126"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q048",
+    "text": "leggings that aren't see through when bending",
+    "split": "DEV",
+    "embed": [
+      "P120",
+      "P119",
+      "P116",
+      "P118",
+      "P085"
+    ],
+    "bm25": [
+      "P191",
+      "P192",
+      "P193",
+      "P194",
+      "P195"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q049",
+    "text": "easy summer outfit with pockets",
+    "split": "TEST",
+    "embed": [
+      "P122",
+      "P125",
+      "P087",
+      "P124",
+      "P090"
+    ],
+    "bm25": [
+      "P066",
+      "P067",
+      "P068",
+      "P069",
+      "P070"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q050",
+    "text": "a breezy dress for hot afternoons",
+    "split": "TEST",
+    "embed": [
+      "P067",
+      "P104",
+      "P276",
+      "P101",
+      "P102"
+    ],
+    "bm25": [
+      "P231",
+      "P232",
+      "P233",
+      "P234",
+      "P235"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q051",
+    "text": "something to keep my coffee hot all morning",
+    "split": "TEST",
+    "embed": [
+      "P232",
+      "P165",
+      "P162",
+      "P231",
+      "P127"
+    ],
+    "bm25": [
+      "P231",
+      "P232",
+      "P233",
+      "P234",
+      "P051"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q052",
+    "text": "my tea gets cold before I finish work",
+    "split": "TEST",
+    "embed": [
+      "P233",
+      "P235",
+      "P232",
+      "P280",
+      "P231"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P095"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q053",
+    "text": "make coffee without paper filters",
+    "split": "TEST",
+    "embed": [
+      "P135",
+      "P132",
+      "P134",
+      "P131",
+      "P133"
+    ],
+    "bm25": [
+      "P206",
+      "P207",
+      "P208",
+      "P209",
+      "P201"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q054",
+    "text": "a manual brewer for my kitchen",
+    "split": "TEST",
+    "embed": [
+      "P165",
+      "P164",
+      "P163",
+      "P161",
+      "P134"
+    ],
+    "bm25": [
+      "P161",
+      "P162",
+      "P163",
+      "P164",
+      "P165"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q055",
+    "text": "stop tomato juice running across the counter",
+    "split": "DEV",
+    "embed": [
+      "P152",
+      "P155",
+      "P137",
+      "P154",
+      "P139"
+    ],
+    "bm25": [
+      "P071",
+      "P072",
+      "P073",
+      "P074",
+      "P075"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q056",
+    "text": "a stable surface for chopping dinner",
+    "split": "DEV",
+    "embed": [
+      "P137",
+      "P140",
+      "P139",
+      "P136",
+      "P138"
+    ],
+    "bm25": [
+      "P026",
+      "P027",
+      "P028",
+      "P029",
+      "P030"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q057",
+    "text": "pan for eggs that won't stick",
+    "split": "TEST",
+    "embed": [
+      "P144",
+      "P142",
+      "P145",
+      "P141",
+      "P143"
+    ],
+    "bm25": [
+      "P141",
+      "P142",
+      "P143",
+      "P144",
+      "P145"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q058",
+    "text": "cook breakfast with easier cleanup",
+    "split": "TEST",
+    "embed": [
+      "P152",
+      "P127",
+      "P142",
+      "P155",
+      "P147"
+    ],
+    "bm25": [
+      "P236",
+      "P237",
+      "P238",
+      "P239",
+      "P240"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q059",
+    "text": "keep last night's dinner fresh",
+    "split": "TEST",
+    "embed": [
+      "P127",
+      "P129",
+      "P126",
+      "P146",
+      "P162"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P251"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q060",
+    "text": "boxes for organizing leftovers in the fridge",
+    "split": "TEST",
+    "embed": [
+      "P150",
+      "P146",
+      "P147",
+      "P148",
+      "P149"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q061",
+    "text": "my washed lettuce makes the salad soggy",
+    "split": "TEST",
+    "embed": [
+      "P155",
+      "P152",
+      "P151",
+      "P153",
+      "P154"
+    ],
+    "bm25": [
+      "P151",
+      "P152",
+      "P153",
+      "P154",
+      "P155"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q062",
+    "text": "dry greens after rinsing them",
+    "split": "TEST",
+    "embed": [
+      "P153",
+      "P155",
+      "P152",
+      "P154",
+      "P151"
+    ],
+    "bm25": [
+      "P151",
+      "P152",
+      "P153",
+      "P154",
+      "P155"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q063",
+    "text": "somewhere to put bread on the counter",
+    "split": "DEV",
+    "embed": [
+      "P155",
+      "P160",
+      "P154",
+      "P152",
+      "P151"
+    ],
+    "bm25": [
+      "P156",
+      "P157",
+      "P158",
+      "P159",
+      "P160"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q064",
+    "text": "keep a loaf covered without sealing it in plastic",
+    "split": "DEV",
+    "embed": [
+      "P160",
+      "P157",
+      "P156",
+      "P159",
+      "P158"
+    ],
+    "bm25": [
+      "P291",
+      "P292",
+      "P293",
+      "P294",
+      "P141"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q065",
+    "text": "pour water slowly over coffee grounds",
+    "split": "TEST",
+    "embed": [
+      "P162",
+      "P164",
+      "P134",
+      "P132",
+      "P165"
+    ],
+    "bm25": [
+      "P161",
+      "P162",
+      "P163",
+      "P164",
+      "P165"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q066",
+    "text": "a kettle for controlled hand brewing",
+    "split": "TEST",
+    "embed": [
+      "P165",
+      "P164",
+      "P163",
+      "P161",
+      "P162"
+    ],
+    "bm25": [
+      "P161",
+      "P162",
+      "P163",
+      "P164",
+      "P151"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q067",
+    "text": "help me sleep when the sun is up",
+    "split": "TEST",
+    "embed": [
+      "P064",
+      "P062",
+      "P061",
+      "P063",
+      "P257"
+    ],
+    "bm25": [
+      "P211",
+      "P212",
+      "P213",
+      "P214",
+      "P215"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q068",
+    "text": "darken a bedroom for night shift sleep",
+    "split": "TEST",
+    "embed": [
+      "P130",
+      "P127",
+      "P129",
+      "P245",
+      "P126"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q069",
+    "text": "bedding for someone who sleeps hot",
+    "split": "TEST",
+    "embed": [
+      "P175",
+      "P070",
+      "P173",
+      "P067",
+      "P172"
+    ],
+    "bm25": [
+      "P231",
+      "P232",
+      "P233",
+      "P234",
+      "P235"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q070",
+    "text": "crisp sheets that won't slip off a tall bed",
+    "split": "TEST",
+    "embed": [
+      "P174",
+      "P175",
+      "P172",
+      "P171",
+      "P173"
+    ],
+    "bm25": [
+      "P171",
+      "P172",
+      "P173",
+      "P174",
+      "P176"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q071",
+    "text": "sit up comfortably while reading in bed",
+    "split": "DEV",
+    "embed": [
+      "P180",
+      "P179",
+      "P220",
+      "P175",
+      "P178"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q072",
+    "text": "support behind my back when watching TV in bed",
+    "split": "DEV",
+    "embed": [
+      "P180",
+      "P220",
+      "P179",
+      "P205",
+      "P178"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q073",
+    "text": "stop wet footprints at the front door",
+    "split": "TEST",
+    "embed": [
+      "P185",
+      "P285",
+      "P182",
+      "P184",
+      "P020"
+    ],
+    "bm25": [
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P221"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q074",
+    "text": "something to catch water from visitors' shoes",
+    "split": "TEST",
+    "embed": [
+      "P044",
+      "P042",
+      "P045",
+      "P297",
+      "P299"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q075",
+    "text": "make more room for sweaters in a small closet",
+    "split": "TEST",
+    "embed": [
+      "P130",
+      "P190",
+      "P127",
+      "P035",
+      "P129"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q076",
+    "text": "organize folded clothes without buying a dresser",
+    "split": "TEST",
+    "embed": [
+      "P190",
+      "P187",
+      "P186",
+      "P189",
+      "P240"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q077",
+    "text": "see the hallway at night without flipping a switch",
+    "split": "TEST",
+    "embed": [
+      "P127",
+      "P130",
+      "P129",
+      "P126",
+      "P128"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q078",
+    "text": "light inside a dark closet when I open it",
+    "split": "TEST",
+    "embed": [
+      "P194",
+      "P195",
+      "P193",
+      "P192",
+      "P191"
+    ],
+    "bm25": [
+      "P191",
+      "P192",
+      "P193",
+      "P194",
+      "P195"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q079",
+    "text": "get dog hair off my couch",
+    "split": "DEV",
+    "embed": [
+      "P199",
+      "P197",
+      "P200",
+      "P198",
+      "P196"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q080",
+    "text": "remove cat fluff from a jacket",
+    "split": "DEV",
+    "embed": [
+      "P200",
+      "P199",
+      "P198",
+      "P197",
+      "P233"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q081",
+    "text": "hide the wires under my workstation",
+    "split": "TEST",
+    "embed": [
+      "P205",
+      "P203",
+      "P202",
+      "P204",
+      "P201"
+    ],
+    "bm25": [
+      "P201",
+      "P202",
+      "P203",
+      "P204",
+      "P041"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q082",
+    "text": "keep charging cords off the floor",
+    "split": "TEST",
+    "embed": [
+      "P205",
+      "P202",
+      "P204",
+      "P130",
+      "P201"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q083",
+    "text": "clean the bottom of my reusable water bottle",
+    "split": "TEST",
+    "embed": [
+      "P255",
+      "P251",
+      "P210",
+      "P252",
+      "P207"
+    ],
+    "bm25": [
+      "P251",
+      "P252",
+      "P253",
+      "P254",
+      "P255"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q084",
+    "text": "reach inside a tall narrow thermos",
+    "split": "TEST",
+    "embed": [
+      "P069",
+      "P070",
+      "P067",
+      "P145",
+      "P144"
+    ],
+    "bm25": [
+      "P271",
+      "P272",
+      "P273",
+      "P274",
+      "P275"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q085",
+    "text": "my bedroom air feels too dry",
+    "split": "TEST",
+    "embed": [
+      "P175",
+      "P128",
+      "P055",
+      "P130",
+      "P129"
+    ],
+    "bm25": [
+      "P171",
+      "P172",
+      "P173",
+      "P174",
+      "P175"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q086",
+    "text": "add humidity while I sleep",
+    "split": "TEST",
+    "embed": [
+      "P260",
+      "P055",
+      "P128",
+      "P054",
+      "P127"
+    ],
+    "bm25": [
+      "P061",
+      "P062",
+      "P063",
+      "P064",
+      "P156"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q087",
+    "text": "raise my computer so I don't hunch",
+    "split": "DEV",
+    "embed": [
+      "P219",
+      "P220",
+      "P217",
+      "P218",
+      "P216"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q088",
+    "text": "a portable way to bring my screen to eye level",
+    "split": "DEV",
+    "embed": [
+      "P220",
+      "P217",
+      "P219",
+      "P218",
+      "P216"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q089",
+    "text": "cushion under my feet while washing dishes",
+    "split": "TEST",
+    "embed": [
+      "P004",
+      "P005",
+      "P044",
+      "P002",
+      "P001"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q090",
+    "text": "standing at the sink makes my heels ache",
+    "split": "TEST",
+    "embed": [
+      "P185",
+      "P005",
+      "P030",
+      "P165",
+      "P220"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q091",
+    "text": "gift for a dad who grills",
+    "split": "TEST",
+    "embed": [
+      "P154",
+      "P155",
+      "P152",
+      "P209",
+      "P151"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q092",
+    "text": "tools for flipping burgers over charcoal",
+    "split": "TEST",
+    "embed": [
+      "P227",
+      "P230",
+      "P229",
+      "P226",
+      "P228"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P171"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q093",
+    "text": "protect my hands when moving hot barbecue trays",
+    "split": "TEST",
+    "embed": [
+      "P234",
+      "P232",
+      "P231",
+      "P235",
+      "P233"
+    ],
+    "bm25": [
+      "P231",
+      "P232",
+      "P233",
+      "P234",
+      "P235"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q094",
+    "text": "an oven glove with wrist coverage",
+    "split": "TEST",
+    "embed": [
+      "P234",
+      "P233",
+      "P232",
+      "P235",
+      "P059"
+    ],
+    "bm25": [
+      "P236",
+      "P237",
+      "P238",
+      "P239",
+      "P240"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q095",
+    "text": "a seat I can bring to my kid's soccer game",
+    "split": "DEV",
+    "embed": [
+      "P239",
+      "P245",
+      "P244",
+      "P240",
+      "P034"
+    ],
+    "bm25": [
+      "P236",
+      "P237",
+      "P238",
+      "P239",
+      "P240"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q096",
+    "text": "somewhere to sit at a campsite",
+    "split": "DEV",
+    "embed": [
+      "P244",
+      "P242",
+      "P259",
+      "P245",
+      "P241"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q097",
+    "text": "see what I'm doing with both hands free after dark",
+    "split": "TEST",
+    "embed": [
+      "P195",
+      "P245",
+      "P110",
+      "P235",
+      "P194"
+    ],
+    "bm25": [
+      "P241",
+      "P242",
+      "P243",
+      "P244",
+      "P245"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q098",
+    "text": "a light to wear while setting up camp",
+    "split": "TEST",
+    "embed": [
+      "P245",
+      "P241",
+      "P244",
+      "P242",
+      "P243"
+    ],
+    "bm25": [
+      "P156",
+      "P157",
+      "P158",
+      "P159",
+      "P160"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q099",
+    "text": "keep our picnic dry if it rains",
+    "split": "TEST",
+    "embed": [
+      "P279",
+      "P247",
+      "P277",
+      "P249",
+      "P054"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q100",
+    "text": "a roof over the campsite cooking area",
+    "split": "TEST",
+    "embed": [
+      "P246",
+      "P249",
+      "P247",
+      "P144",
+      "P259"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P095"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q101",
+    "text": "drink from a stream on a hike",
+    "split": "TEST",
+    "embed": [
+      "P255",
+      "P015",
+      "P209",
+      "P014",
+      "P252"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q102",
+    "text": "clean up creek water before drinking",
+    "split": "TEST",
+    "embed": [
+      "P015",
+      "P207",
+      "P209",
+      "P012",
+      "P210"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q103",
+    "text": "something between my sleeping bag and hard dirt",
+    "split": "DEV",
+    "embed": [
+      "P257",
+      "P260",
+      "P259",
+      "P256",
+      "P258"
+    ],
+    "bm25": [
+      "P256",
+      "P257",
+      "P258",
+      "P259",
+      "P246"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q104",
+    "text": "sleep more comfortably in a tent",
+    "split": "DEV",
+    "embed": [
+      "P258",
+      "P260",
+      "P257",
+      "P259",
+      "P256"
+    ],
+    "bm25": [
+      "P286",
+      "P287",
+      "P288",
+      "P289",
+      "P061"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q105",
+    "text": "eat outside without mosquitoes bothering us",
+    "split": "TEST",
+    "embed": [
+      "P262",
+      "P265",
+      "P264",
+      "P292",
+      "P293"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q106",
+    "text": "keep bugs away from the picnic table",
+    "split": "TEST",
+    "embed": [
+      "P262",
+      "P264",
+      "P265",
+      "P261",
+      "P263"
+    ],
+    "bm25": [
+      "P261",
+      "P262",
+      "P263",
+      "P264",
+      "P265"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q107",
+    "text": "keep clothes dry during kayaking",
+    "split": "TEST",
+    "embed": [
+      "P111",
+      "P114",
+      "P115",
+      "P112",
+      "P072"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q108",
+    "text": "protect my spare outfit from boat spray",
+    "split": "TEST",
+    "embed": [
+      "P055",
+      "P051",
+      "P231",
+      "P111",
+      "P235"
+    ],
+    "bm25": [
+      "P036",
+      "P037",
+      "P038",
+      "P039",
+      "P040"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q109",
+    "text": "pack hiking snacks without crushing them together",
+    "split": "TEST",
+    "embed": [
+      "P272",
+      "P275",
+      "P274",
+      "P271",
+      "P257"
+    ],
+    "bm25": [
+      "P096",
+      "P097",
+      "P098",
+      "P099",
+      "P100"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q110",
+    "text": "a little box for trail mix and fruit",
+    "split": "TEST",
+    "embed": [
+      "P275",
+      "P272",
+      "P271",
+      "P274",
+      "P273"
+    ],
+    "bm25": [
+      "P271",
+      "P272",
+      "P273",
+      "P274",
+      "P275"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q111",
+    "text": "keep lunch cold at the beach",
+    "split": "DEV",
+    "embed": [
+      "P277",
+      "P279",
+      "P280",
+      "P276",
+      "P278"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q112",
+    "text": "bring chilled drinks to a cookout",
+    "split": "DEV",
+    "embed": [
+      "P165",
+      "P164",
+      "P279",
+      "P162",
+      "P134"
+    ],
+    "bm25": [
+      "P276",
+      "P277",
+      "P278",
+      "P279",
+      "P280"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q113",
+    "text": "sit on damp grass without wet pants",
+    "split": "TEST",
+    "embed": [
+      "P074",
+      "P072",
+      "P184",
+      "P075",
+      "P285"
+    ],
+    "bm25": [
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q114",
+    "text": "a blanket for lunch on the lawn",
+    "split": "TEST",
+    "embed": [
+      "P179",
+      "P264",
+      "P262",
+      "P178",
+      "P199"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P281"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q115",
+    "text": "dig holes for seedlings in pots",
+    "split": "TEST",
+    "embed": [
+      "P294",
+      "P295",
+      "P291",
+      "P292",
+      "P289"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q116",
+    "text": "a hand shovel for planting bulbs",
+    "split": "TEST",
+    "embed": [
+      "P290",
+      "P288",
+      "P289",
+      "P286",
+      "P293"
+    ],
+    "bm25": [
+      "P151",
+      "P152",
+      "P153",
+      "P154",
+      "P155"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q117",
+    "text": "bring songbirds into my backyard",
+    "split": "TEST",
+    "embed": [
+      "P293",
+      "P292",
+      "P295",
+      "P294",
+      "P248"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q118",
+    "text": "watch birds eating outside the kitchen",
+    "split": "TEST",
+    "embed": [
+      "P294",
+      "P295",
+      "P292",
+      "P264",
+      "P291"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q119",
+    "text": "give my dog a drink on a long walk",
+    "split": "DEV",
+    "embed": [
+      "P300",
+      "P207",
+      "P130",
+      "P127",
+      "P210"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P231"
+    ],
+    "keyword": []
+  },
+  {
+    "id": "Q120",
+    "text": "a pet water dish that fits in my bag",
+    "split": "DEV",
+    "embed": [
+      "P300",
+      "P299",
+      "P297",
+      "P296",
+      "P298"
+    ],
+    "bm25": [
+      "P236",
+      "P237",
+      "P238",
+      "P239",
+      "P240"
+    ],
+    "keyword": []
+  }
+]

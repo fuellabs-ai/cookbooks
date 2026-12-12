@@ -1,0 +1,108 @@
+{
+  "revision": "ea708cee107818fa0c1871eebd26d82a1e3fb1aa",
+  "created_after_benchmark": true,
+  "results": [
+    {
+      "id": "U6",
+      "query": "A gift for someone who needs light while fixing a tent after sunset",
+      "relevant_ids": [
+        "P241",
+        "P242",
+        "P243",
+        "P244",
+        "P245"
+      ],
+      "top5": [
+        "P242",
+        "P244",
+        "P241",
+        "P243",
+        "P257"
+      ],
+      "hit1": true,
+      "hit5": true
+    },
+    {
+      "id": "U7",
+      "query": "I finish work at dawn and need my room dark enough to sleep",
+      "relevant_ids": [
+        "P166",
+        "P167",
+        "P168",
+        "P169",
+        "P170"
+      ],
+      "top5": [
+        "P130",
+        "P127",
+        "P128",
+        "P129",
+        "P126"
+      ],
+      "hit1": false,
+      "hit5": false
+    },
+    {
+      "id": "U8",
+      "query": "What could help plant tiny flowers in a narrow pot?",
+      "relevant_ids": [
+        "P286",
+        "P287",
+        "P288",
+        "P289",
+        "P290"
+      ],
+      "top5": [
+        "P290",
+        "P288",
+        "P289",
+        "P287",
+        "P295"
+      ],
+      "hit1": true,
+      "hit5": true
+    },
+    {
+      "id": "U9",
+      "query": "Answer a text outside in January without taking off my gloves",
+      "relevant_ids": [
+        "P106",
+        "P107",
+        "P108",
+        "P109",
+        "P110"
+      ],
+      "top5": [
+        "P093",
+        "P233",
+        "P058",
+        "P235",
+        "P108"
+      ],
+      "hit1": false,
+      "hit5": true
+    },
+    {
+      "id": "U10",
+      "query": "My neck aches from looking down at my notebook computer",
+      "relevant_ids": [
+        "P216",
+        "P217",
+        "P218",
+        "P219",
+        "P220"
+      ],
+      "top5": [
+        "P220",
+        "P110",
+        "P205",
+        "P219",
+        "P218"
+      ],
+      "hit1": true,
+      "hit5": true
+    }
+  ],
+  "hit5": 4,
+  "n": 5
+}

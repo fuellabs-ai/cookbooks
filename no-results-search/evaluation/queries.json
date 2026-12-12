@@ -1,0 +1,602 @@
+[
+  {
+    "id": "Q001",
+    "text": "shoes for standing all day",
+    "split": "TEST"
+  },
+  {
+    "id": "Q002",
+    "text": "my feet hurt after an eight hour shift",
+    "split": "TEST"
+  },
+  {
+    "id": "Q003",
+    "text": "boots for walking the dog in a downpour",
+    "split": "TEST"
+  },
+  {
+    "id": "Q004",
+    "text": "keep my feet dry on rainy errands",
+    "split": "TEST"
+  },
+  {
+    "id": "Q005",
+    "text": "what can I wear across a shallow river",
+    "split": "TEST"
+  },
+  {
+    "id": "Q006",
+    "text": "sandals that won't stay soggy after wading",
+    "split": "TEST"
+  },
+  {
+    "id": "Q007",
+    "text": "my toes freeze around the house",
+    "split": "DEV"
+  },
+  {
+    "id": "Q008",
+    "text": "cozy footwear for winter mornings indoors",
+    "split": "DEV"
+  },
+  {
+    "id": "Q009",
+    "text": "footwear for rocky weekend hikes",
+    "split": "TEST"
+  },
+  {
+    "id": "Q010",
+    "text": "help me avoid slipping on dirt paths",
+    "split": "TEST"
+  },
+  {
+    "id": "Q011",
+    "text": "shoes for lifting and gym classes",
+    "split": "TEST"
+  },
+  {
+    "id": "Q012",
+    "text": "something stable for side to side workouts",
+    "split": "TEST"
+  },
+  {
+    "id": "Q013",
+    "text": "spare shoes that fit in my carry on",
+    "split": "TEST"
+  },
+  {
+    "id": "Q014",
+    "text": "comfortable flats to pack for vacation",
+    "split": "TEST"
+  },
+  {
+    "id": "Q015",
+    "text": "warm boots for shoveling the driveway",
+    "split": "DEV"
+  },
+  {
+    "id": "Q016",
+    "text": "walking to work when the streets are snowy",
+    "split": "DEV"
+  },
+  {
+    "id": "Q017",
+    "text": "easy cleanup shoes for muddy gardening",
+    "split": "TEST"
+  },
+  {
+    "id": "Q018",
+    "text": "footwear I can hose off after yardwork",
+    "split": "TEST"
+  },
+  {
+    "id": "Q019",
+    "text": "shoes for a wedding reception",
+    "split": "TEST"
+  },
+  {
+    "id": "Q020",
+    "text": "something dressy with a low heel",
+    "split": "TEST"
+  },
+  {
+    "id": "Q021",
+    "text": "jacket for hiking when it pours",
+    "split": "TEST"
+  },
+  {
+    "id": "Q022",
+    "text": "keep my upper body dry on a wet walk",
+    "split": "TEST"
+  },
+  {
+    "id": "Q023",
+    "text": "shirt to protect me from sun while fishing",
+    "split": "DEV"
+  },
+  {
+    "id": "Q024",
+    "text": "cover my arms without roasting at the lake",
+    "split": "DEV"
+  },
+  {
+    "id": "Q025",
+    "text": "something soft to sleep in",
+    "split": "TEST"
+  },
+  {
+    "id": "Q026",
+    "text": "pajamas that don't scratch",
+    "split": "TEST"
+  },
+  {
+    "id": "Q027",
+    "text": "underwear for a freezing ski trip",
+    "split": "TEST"
+  },
+  {
+    "id": "Q028",
+    "text": "extra warmth under my winter clothes",
+    "split": "TEST"
+  },
+  {
+    "id": "Q029",
+    "text": "shirt that won't stay drenched after a jog",
+    "split": "TEST"
+  },
+  {
+    "id": "Q030",
+    "text": "what to wear for sweaty workouts",
+    "split": "TEST"
+  },
+  {
+    "id": "Q031",
+    "text": "keep dirt off my clothes while repotting",
+    "split": "DEV"
+  },
+  {
+    "id": "Q032",
+    "text": "somewhere to stash tools while tending plants",
+    "split": "DEV"
+  },
+  {
+    "id": "Q033",
+    "text": "pants for crawling around fixing things",
+    "split": "TEST"
+  },
+  {
+    "id": "Q034",
+    "text": "trousers with room for hardware and tools",
+    "split": "TEST"
+  },
+  {
+    "id": "Q035",
+    "text": "jacket I can stuff into a tiny bag",
+    "split": "TEST"
+  },
+  {
+    "id": "Q036",
+    "text": "light protection against breezes on vacation",
+    "split": "TEST"
+  },
+  {
+    "id": "Q037",
+    "text": "something for a chilly office",
+    "split": "TEST"
+  },
+  {
+    "id": "Q038",
+    "text": "a layer to leave at my desk",
+    "split": "TEST"
+  },
+  {
+    "id": "Q039",
+    "text": "socks for long walks without damp feet",
+    "split": "DEV"
+  },
+  {
+    "id": "Q040",
+    "text": "cushion inside my hiking boots",
+    "split": "DEV"
+  },
+  {
+    "id": "Q041",
+    "text": "keep cold wind off my neck",
+    "split": "TEST"
+  },
+  {
+    "id": "Q042",
+    "text": "winter gift for someone who walks to work",
+    "split": "TEST"
+  },
+  {
+    "id": "Q043",
+    "text": "use my phone without freezing my hands",
+    "split": "TEST"
+  },
+  {
+    "id": "Q044",
+    "text": "gloves I don't have to remove to text",
+    "split": "TEST"
+  },
+  {
+    "id": "Q045",
+    "text": "shorts for swimming on vacation",
+    "split": "TEST"
+  },
+  {
+    "id": "Q046",
+    "text": "something that dries after a dip",
+    "split": "TEST"
+  },
+  {
+    "id": "Q047",
+    "text": "pants for stretching class",
+    "split": "DEV"
+  },
+  {
+    "id": "Q048",
+    "text": "leggings that aren't see through when bending",
+    "split": "DEV"
+  },
+  {
+    "id": "Q049",
+    "text": "easy summer outfit with pockets",
+    "split": "TEST"
+  },
+  {
+    "id": "Q050",
+    "text": "a breezy dress for hot afternoons",
+    "split": "TEST"
+  },
+  {
+    "id": "Q051",
+    "text": "something to keep my coffee hot all morning",
+    "split": "TEST"
+  },
+  {
+    "id": "Q052",
+    "text": "my tea gets cold before I finish work",
+    "split": "TEST"
+  },
+  {
+    "id": "Q053",
+    "text": "make coffee without paper filters",
+    "split": "TEST"
+  },
+  {
+    "id": "Q054",
+    "text": "a manual brewer for my kitchen",
+    "split": "TEST"
+  },
+  {
+    "id": "Q055",
+    "text": "stop tomato juice running across the counter",
+    "split": "DEV"
+  },
+  {
+    "id": "Q056",
+    "text": "a stable surface for chopping dinner",
+    "split": "DEV"
+  },
+  {
+    "id": "Q057",
+    "text": "pan for eggs that won't stick",
+    "split": "TEST"
+  },
+  {
+    "id": "Q058",
+    "text": "cook breakfast with easier cleanup",
+    "split": "TEST"
+  },
+  {
+    "id": "Q059",
+    "text": "keep last night's dinner fresh",
+    "split": "TEST"
+  },
+  {
+    "id": "Q060",
+    "text": "boxes for organizing leftovers in the fridge",
+    "split": "TEST"
+  },
+  {
+    "id": "Q061",
+    "text": "my washed lettuce makes the salad soggy",
+    "split": "TEST"
+  },
+  {
+    "id": "Q062",
+    "text": "dry greens after rinsing them",
+    "split": "TEST"
+  },
+  {
+    "id": "Q063",
+    "text": "somewhere to put bread on the counter",
+    "split": "DEV"
+  },
+  {
+    "id": "Q064",
+    "text": "keep a loaf covered without sealing it in plastic",
+    "split": "DEV"
+  },
+  {
+    "id": "Q065",
+    "text": "pour water slowly over coffee grounds",
+    "split": "TEST"
+  },
+  {
+    "id": "Q066",
+    "text": "a kettle for controlled hand brewing",
+    "split": "TEST"
+  },
+  {
+    "id": "Q067",
+    "text": "help me sleep when the sun is up",
+    "split": "TEST"
+  },
+  {
+    "id": "Q068",
+    "text": "darken a bedroom for night shift sleep",
+    "split": "TEST"
+  },
+  {
+    "id": "Q069",
+    "text": "bedding for someone who sleeps hot",
+    "split": "TEST"
+  },
+  {
+    "id": "Q070",
+    "text": "crisp sheets that won't slip off a tall bed",
+    "split": "TEST"
+  },
+  {
+    "id": "Q071",
+    "text": "sit up comfortably while reading in bed",
+    "split": "DEV"
+  },
+  {
+    "id": "Q072",
+    "text": "support behind my back when watching TV in bed",
+    "split": "DEV"
+  },
+  {
+    "id": "Q073",
+    "text": "stop wet footprints at the front door",
+    "split": "TEST"
+  },
+  {
+    "id": "Q074",
+    "text": "something to catch water from visitors' shoes",
+    "split": "TEST"
+  },
+  {
+    "id": "Q075",
+    "text": "make more room for sweaters in a small closet",
+    "split": "TEST"
+  },
+  {
+    "id": "Q076",
+    "text": "organize folded clothes without buying a dresser",
+    "split": "TEST"
+  },
+  {
+    "id": "Q077",
+    "text": "see the hallway at night without flipping a switch",
+    "split": "TEST"
+  },
+  {
+    "id": "Q078",
+    "text": "light inside a dark closet when I open it",
+    "split": "TEST"
+  },
+  {
+    "id": "Q079",
+    "text": "get dog hair off my couch",
+    "split": "DEV"
+  },
+  {
+    "id": "Q080",
+    "text": "remove cat fluff from a jacket",
+    "split": "DEV"
+  },
+  {
+    "id": "Q081",
+    "text": "hide the wires under my workstation",
+    "split": "TEST"
+  },
+  {
+    "id": "Q082",
+    "text": "keep charging cords off the floor",
+    "split": "TEST"
+  },
+  {
+    "id": "Q083",
+    "text": "clean the bottom of my reusable water bottle",
+    "split": "TEST"
+  },
+  {
+    "id": "Q084",
+    "text": "reach inside a tall narrow thermos",
+    "split": "TEST"
+  },
+  {
+    "id": "Q085",
+    "text": "my bedroom air feels too dry",
+    "split": "TEST"
+  },
+  {
+    "id": "Q086",
+    "text": "add humidity while I sleep",
+    "split": "TEST"
+  },
+  {
+    "id": "Q087",
+    "text": "raise my computer so I don't hunch",
+    "split": "DEV"
+  },
+  {
+    "id": "Q088",
+    "text": "a portable way to bring my screen to eye level",
+    "split": "DEV"
+  },
+  {
+    "id": "Q089",
+    "text": "cushion under my feet while washing dishes",
+    "split": "TEST"
+  },
+  {
+    "id": "Q090",
+    "text": "standing at the sink makes my heels ache",
+    "split": "TEST"
+  },
+  {
+    "id": "Q091",
+    "text": "gift for a dad who grills",
+    "split": "TEST"
+  },
+  {
+    "id": "Q092",
+    "text": "tools for flipping burgers over charcoal",
+    "split": "TEST"
+  },
+  {
+    "id": "Q093",
+    "text": "protect my hands when moving hot barbecue trays",
+    "split": "TEST"
+  },
+  {
+    "id": "Q094",
+    "text": "an oven glove with wrist coverage",
+    "split": "TEST"
+  },
+  {
+    "id": "Q095",
+    "text": "a seat I can bring to my kid's soccer game",
+    "split": "DEV"
+  },
+  {
+    "id": "Q096",
+    "text": "somewhere to sit at a campsite",
+    "split": "DEV"
+  },
+  {
+    "id": "Q097",
+    "text": "see what I'm doing with both hands free after dark",
+    "split": "TEST"
+  },
+  {
+    "id": "Q098",
+    "text": "a light to wear while setting up camp",
+    "split": "TEST"
+  },
+  {
+    "id": "Q099",
+    "text": "keep our picnic dry if it rains",
+    "split": "TEST"
+  },
+  {
+    "id": "Q100",
+    "text": "a roof over the campsite cooking area",
+    "split": "TEST"
+  },
+  {
+    "id": "Q101",
+    "text": "drink from a stream on a hike",
+    "split": "TEST"
+  },
+  {
+    "id": "Q102",
+    "text": "clean up creek water before drinking",
+    "split": "TEST"
+  },
+  {
+    "id": "Q103",
+    "text": "something between my sleeping bag and hard dirt",
+    "split": "DEV"
+  },
+  {
+    "id": "Q104",
+    "text": "sleep more comfortably in a tent",
+    "split": "DEV"
+  },
+  {
+    "id": "Q105",
+    "text": "eat outside without mosquitoes bothering us",
+    "split": "TEST"
+  },
+  {
+    "id": "Q106",
+    "text": "keep bugs away from the picnic table",
+    "split": "TEST"
+  },
+  {
+    "id": "Q107",
+    "text": "keep clothes dry during kayaking",
+    "split": "TEST"
+  },
+  {
+    "id": "Q108",
+    "text": "protect my spare outfit from boat spray",
+    "split": "TEST"
+  },
+  {
+    "id": "Q109",
+    "text": "pack hiking snacks without crushing them together",
+    "split": "TEST"
+  },
+  {
+    "id": "Q110",
+    "text": "a little box for trail mix and fruit",
+    "split": "TEST"
+  },
+  {
+    "id": "Q111",
+    "text": "keep lunch cold at the beach",
+    "split": "DEV"
+  },
+  {
+    "id": "Q112",
+    "text": "bring chilled drinks to a cookout",
+    "split": "DEV"
+  },
+  {
+    "id": "Q113",
+    "text": "sit on damp grass without wet pants",
+    "split": "TEST"
+  },
+  {
+    "id": "Q114",
+    "text": "a blanket for lunch on the lawn",
+    "split": "TEST"
+  },
+  {
+    "id": "Q115",
+    "text": "dig holes for seedlings in pots",
+    "split": "TEST"
+  },
+  {
+    "id": "Q116",
+    "text": "a hand shovel for planting bulbs",
+    "split": "TEST"
+  },
+  {
+    "id": "Q117",
+    "text": "bring songbirds into my backyard",
+    "split": "TEST"
+  },
+  {
+    "id": "Q118",
+    "text": "watch birds eating outside the kitchen",
+    "split": "TEST"
+  },
+  {
+    "id": "Q119",
+    "text": "give my dog a drink on a long walk",
+    "split": "DEV"
+  },
+  {
+    "id": "Q120",
+    "text": "a pet water dish that fits in my bag",
+    "split": "DEV"
+  }
+]

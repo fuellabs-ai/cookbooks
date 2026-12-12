@@ -1,0 +1,574 @@
+[
+  {
+    "id": "Q004",
+    "text": "keep my feet dry on rainy errands",
+    "split": "TEST",
+    "embed": [
+      "P044",
+      "P042",
+      "P045",
+      "P052",
+      "P039"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": [],
+    "expected_product": "Rainlane Ankle Boot / Slate",
+    "first_product": "Garden Rinse Clog / Clay"
+  },
+  {
+    "id": "Q010",
+    "text": "help me avoid slipping on dirt paths",
+    "split": "TEST",
+    "embed": [
+      "P039",
+      "P037",
+      "P182",
+      "P040",
+      "P184"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P021"
+    ],
+    "keyword": [],
+    "expected_product": "Summit Grip Hiker / Slate",
+    "first_product": "Snowpath Insulated Boot / Clay"
+  },
+  {
+    "id": "Q021",
+    "text": "jacket for hiking when it pours",
+    "split": "TEST",
+    "embed": [
+      "P087",
+      "P090",
+      "P089",
+      "P086",
+      "P088"
+    ],
+    "bm25": [
+      "P086",
+      "P087",
+      "P088",
+      "P089",
+      "P090"
+    ],
+    "keyword": [],
+    "expected_product": "Drytrail Storm Shell / Slate",
+    "first_product": "Foldaway Travel Jacket / Sand"
+  },
+  {
+    "id": "Q022",
+    "text": "keep my upper body dry on a wet walk",
+    "split": "TEST",
+    "embed": [
+      "P029",
+      "P027",
+      "P030",
+      "P072",
+      "P044"
+    ],
+    "bm25": [
+      "P176",
+      "P177",
+      "P178",
+      "P179",
+      "P180"
+    ],
+    "keyword": [],
+    "expected_product": "Drytrail Storm Shell / Slate",
+    "first_product": "Quickstep Training Sneaker / Clay"
+  },
+  {
+    "id": "Q027",
+    "text": "underwear for a freezing ski trip",
+    "split": "TEST",
+    "embed": [
+      "P040",
+      "P038",
+      "P037",
+      "P036",
+      "P039"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": [],
+    "expected_product": "Thermalloft Base Layer / Slate",
+    "first_product": "Snowpath Insulated Boot / Ink"
+  },
+  {
+    "id": "Q036",
+    "text": "light protection against breezes on vacation",
+    "split": "TEST",
+    "embed": [
+      "P127",
+      "P126",
+      "P039",
+      "P276",
+      "P128"
+    ],
+    "bm25": [
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025"
+    ],
+    "keyword": [],
+    "expected_product": "Foldaway Travel Jacket / Slate",
+    "first_product": "Dawnkeeper Travel Tumbler / Sand"
+  },
+  {
+    "id": "Q037",
+    "text": "something for a chilly office",
+    "split": "TEST",
+    "embed": [
+      "P280",
+      "P277",
+      "P279",
+      "P276",
+      "P278"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P095"
+    ],
+    "keyword": [],
+    "expected_product": "Quietknit Office Cardigan / Slate",
+    "first_product": "Frosthaul Picnic Cooler / Ink"
+  },
+  {
+    "id": "Q038",
+    "text": "a layer to leave at my desk",
+    "split": "TEST",
+    "embed": [
+      "P205",
+      "P180",
+      "P150",
+      "P202",
+      "P220"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": [],
+    "expected_product": "Quietknit Office Cardigan / Slate",
+    "first_product": "Deskline Cable Tray / Ink"
+  },
+  {
+    "id": "Q042",
+    "text": "winter gift for someone who walks to work",
+    "split": "TEST",
+    "embed": [
+      "P040",
+      "P038",
+      "P037",
+      "P039",
+      "P277"
+    ],
+    "bm25": [
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ],
+    "keyword": [],
+    "expected_product": "Warmloop Winter Scarf / Slate",
+    "first_product": "Snowpath Insulated Boot / Ink"
+  },
+  {
+    "id": "Q046",
+    "text": "something that dries after a dip",
+    "split": "TEST",
+    "embed": [
+      "P152",
+      "P153",
+      "P044",
+      "P154",
+      "P151"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": [],
+    "expected_product": "Poolside Swim Short / Slate",
+    "first_product": "Spinleaf Salad Dryer / Sand"
+  },
+  {
+    "id": "Q050",
+    "text": "a breezy dress for hot afternoons",
+    "split": "TEST",
+    "embed": [
+      "P067",
+      "P104",
+      "P276",
+      "P101",
+      "P102"
+    ],
+    "bm25": [
+      "P231",
+      "P232",
+      "P233",
+      "P234",
+      "P235"
+    ],
+    "keyword": [],
+    "expected_product": "Picnic Cotton Dress / Slate",
+    "first_product": "Thermalloft Base Layer / Sand"
+  },
+  {
+    "id": "Q052",
+    "text": "my tea gets cold before I finish work",
+    "split": "TEST",
+    "embed": [
+      "P233",
+      "P235",
+      "P232",
+      "P280",
+      "P231"
+    ],
+    "bm25": [
+      "P091",
+      "P092",
+      "P093",
+      "P094",
+      "P095"
+    ],
+    "keyword": [],
+    "expected_product": "Dawnkeeper Travel Tumbler / Slate",
+    "first_product": "Coalguard Heat Mitt / Fern"
+  },
+  {
+    "id": "Q067",
+    "text": "help me sleep when the sun is up",
+    "split": "TEST",
+    "embed": [
+      "P064",
+      "P062",
+      "P061",
+      "P063",
+      "P257"
+    ],
+    "bm25": [
+      "P211",
+      "P212",
+      "P213",
+      "P214",
+      "P215"
+    ],
+    "keyword": [],
+    "expected_product": "Softnest Blackout Curtain / Slate",
+    "first_product": "Cloudrest Sleep Set / Clay"
+  },
+  {
+    "id": "Q068",
+    "text": "darken a bedroom for night shift sleep",
+    "split": "TEST",
+    "embed": [
+      "P130",
+      "P127",
+      "P129",
+      "P245",
+      "P126"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": [],
+    "expected_product": "Softnest Blackout Curtain / Slate",
+    "first_product": "Dawnkeeper Travel Tumbler / Ink"
+  },
+  {
+    "id": "Q074",
+    "text": "something to catch water from visitors' shoes",
+    "split": "TEST",
+    "embed": [
+      "P044",
+      "P042",
+      "P045",
+      "P297",
+      "P299"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": [],
+    "expected_product": "Quietstep Entry Mat / Slate",
+    "first_product": "Garden Rinse Clog / Clay"
+  },
+  {
+    "id": "Q077",
+    "text": "see the hallway at night without flipping a switch",
+    "split": "TEST",
+    "embed": [
+      "P127",
+      "P130",
+      "P129",
+      "P126",
+      "P128"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": [],
+    "expected_product": "Glowpath Motion Light / Slate",
+    "first_product": "Dawnkeeper Travel Tumbler / Sand"
+  },
+  {
+    "id": "Q084",
+    "text": "reach inside a tall narrow thermos",
+    "split": "TEST",
+    "embed": [
+      "P069",
+      "P070",
+      "P067",
+      "P145",
+      "P144"
+    ],
+    "bm25": [
+      "P271",
+      "P272",
+      "P273",
+      "P274",
+      "P275"
+    ],
+    "keyword": [],
+    "expected_product": "Sipclean Bottle Brush / Slate",
+    "first_product": "Thermalloft Base Layer / Clay"
+  },
+  {
+    "id": "Q085",
+    "text": "my bedroom air feels too dry",
+    "split": "TEST",
+    "embed": [
+      "P175",
+      "P128",
+      "P055",
+      "P130",
+      "P129"
+    ],
+    "bm25": [
+      "P171",
+      "P172",
+      "P173",
+      "P174",
+      "P175"
+    ],
+    "keyword": [],
+    "expected_product": "Calmsteam Humidifier / Slate",
+    "first_product": "Coolweave Sheet Set / Ink"
+  },
+  {
+    "id": "Q086",
+    "text": "add humidity while I sleep",
+    "split": "TEST",
+    "embed": [
+      "P260",
+      "P055",
+      "P128",
+      "P054",
+      "P127"
+    ],
+    "bm25": [
+      "P061",
+      "P062",
+      "P063",
+      "P064",
+      "P156"
+    ],
+    "keyword": [],
+    "expected_product": "Calmsteam Humidifier / Slate",
+    "first_product": "Packnest Sleeping Pad / Ink"
+  },
+  {
+    "id": "Q089",
+    "text": "cushion under my feet while washing dishes",
+    "split": "TEST",
+    "embed": [
+      "P004",
+      "P005",
+      "P044",
+      "P002",
+      "P001"
+    ],
+    "bm25": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "keyword": [],
+    "expected_product": "Soothefoot Floor Mat / Slate",
+    "first_product": "Shift Cushion Walker / Clay"
+  },
+  {
+    "id": "Q090",
+    "text": "standing at the sink makes my heels ache",
+    "split": "TEST",
+    "embed": [
+      "P185",
+      "P005",
+      "P030",
+      "P165",
+      "P220"
+    ],
+    "bm25": [
+      "P221",
+      "P222",
+      "P223",
+      "P224",
+      "P225"
+    ],
+    "keyword": [],
+    "expected_product": "Soothefoot Floor Mat / Slate",
+    "first_product": "Quietstep Entry Mat / Ink"
+  },
+  {
+    "id": "Q091",
+    "text": "gift for a dad who grills",
+    "split": "TEST",
+    "embed": [
+      "P154",
+      "P155",
+      "P152",
+      "P209",
+      "P151"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P300"
+    ],
+    "keyword": [],
+    "expected_product": "Emberturn Grill Kit / Slate",
+    "first_product": "Spinleaf Salad Dryer / Clay"
+  },
+  {
+    "id": "Q102",
+    "text": "clean up creek water before drinking",
+    "split": "TEST",
+    "embed": [
+      "P015",
+      "P207",
+      "P209",
+      "P012",
+      "P210"
+    ],
+    "bm25": [
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015"
+    ],
+    "keyword": [],
+    "expected_product": "Trailwell Filter Bottle / Slate",
+    "first_product": "Creek Crossing Sandal / Ink"
+  },
+  {
+    "id": "Q107",
+    "text": "keep clothes dry during kayaking",
+    "split": "TEST",
+    "embed": [
+      "P111",
+      "P114",
+      "P115",
+      "P112",
+      "P072"
+    ],
+    "bm25": [
+      "P051",
+      "P052",
+      "P053",
+      "P054",
+      "P055"
+    ],
+    "keyword": [],
+    "expected_product": "Dryhaul Rolltop Sack / Slate",
+    "first_product": "Poolside Swim Short / Slate"
+  },
+  {
+    "id": "Q108",
+    "text": "protect my spare outfit from boat spray",
+    "split": "TEST",
+    "embed": [
+      "P055",
+      "P051",
+      "P231",
+      "P111",
+      "P235"
+    ],
+    "bm25": [
+      "P036",
+      "P037",
+      "P038",
+      "P039",
+      "P040"
+    ],
+    "keyword": [],
+    "expected_product": "Dryhaul Rolltop Sack / Slate",
+    "first_product": "Drytrail Storm Shell / Ink"
+  },
+  {
+    "id": "Q114",
+    "text": "a blanket for lunch on the lawn",
+    "split": "TEST",
+    "embed": [
+      "P179",
+      "P264",
+      "P262",
+      "P178",
+      "P199"
+    ],
+    "bm25": [
+      "P296",
+      "P297",
+      "P298",
+      "P299",
+      "P281"
+    ],
+    "keyword": [],
+    "expected_product": "Groundfold Picnic Blanket / Slate",
+    "first_product": "Cloudback Reading Pillow / Clay"
+  }
+]
