@@ -1,0 +1,10 @@
+Query: purchase arrived smashed and needs replacing
+embed: 3 rows
+  EMAIL-0277 | 0.721 | Item damaged on arrival
+  EMAIL-0267 | 0.713 | Item damaged on arrival — follow-up
+  EMAIL-0269 | 0.712 | Item damaged on arrival
+full-text: 0 rows
+ilike: 3 rows
+  EMAIL-0041 | 2.000 | Need proof of payment
+  EMAIL-0043 | 2.000 | Need proof of payment — follow-up
+  EMAIL-0045 | 2.000 | Need proof of payment

@@ -1,0 +1,22 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg16@sha256:33198da2828a14c30348d2ccb4750833d5ed9a44c88d840a0e523d7417120337
+    environment:
+      POSTGRES_DB: inbox
+      POSTGRES_USER: inbox
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate a local development password first}
+    ports:
+      - target: 5432
+        published: "${PGPORT:-54329}"
+        host_ip: ${PG_BIND_ADDRESS:?Resolve the localhost bind address first}
+        protocol: tcp
+    volumes:
+      - inbox_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U inbox -d inbox"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  inbox_data:

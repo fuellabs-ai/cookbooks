@@ -1,0 +1,562 @@
+[
+  {
+    "id": "Q-001",
+    "split": "DEV",
+    "query": "customer upset about being charged twice",
+    "kind": "paraphrase",
+    "intent": "duplicate_payment"
+  },
+  {
+    "id": "Q-002",
+    "split": "DEV",
+    "query": "two withdrawals for one invoice",
+    "kind": "lexical_control",
+    "intent": "duplicate_payment"
+  },
+  {
+    "id": "Q-003",
+    "split": "TEST",
+    "query": "money not back after a return was approved",
+    "kind": "paraphrase",
+    "intent": "refund_delay"
+  },
+  {
+    "id": "Q-004",
+    "split": "TEST",
+    "query": "refund credit missing",
+    "kind": "lexical_control",
+    "intent": "refund_delay"
+  },
+  {
+    "id": "Q-005",
+    "split": "TEST",
+    "query": "paperwork to show the business purchase was paid",
+    "kind": "paraphrase",
+    "intent": "receipt_request"
+  },
+  {
+    "id": "Q-006",
+    "split": "TEST",
+    "query": "receipt for subscription payment",
+    "kind": "lexical_control",
+    "intent": "receipt_request"
+  },
+  {
+    "id": "Q-007",
+    "split": "TEST",
+    "query": "nonprofit wants the tax removed from future bills",
+    "kind": "paraphrase",
+    "intent": "tax_exemption"
+  },
+  {
+    "id": "Q-008",
+    "split": "TEST",
+    "query": "sales tax exemption certificate",
+    "kind": "lexical_control",
+    "intent": "tax_exemption"
+  },
+  {
+    "id": "Q-009",
+    "split": "DEV",
+    "query": "bank has funds but checkout refuses the payment",
+    "kind": "paraphrase",
+    "intent": "card_decline"
+  },
+  {
+    "id": "Q-010",
+    "split": "DEV",
+    "query": "card declined checkout",
+    "kind": "lexical_control",
+    "intent": "card_decline"
+  },
+  {
+    "id": "Q-011",
+    "split": "TEST",
+    "query": "stop billing again when this subscription ends",
+    "kind": "paraphrase",
+    "intent": "cancel_renewal"
+  },
+  {
+    "id": "Q-012",
+    "split": "TEST",
+    "query": "disable automatic renewal",
+    "kind": "lexical_control",
+    "intent": "cancel_renewal"
+  },
+  {
+    "id": "Q-013",
+    "split": "TEST",
+    "query": "explanation of the amount due for upgrading midway through the month",
+    "kind": "paraphrase",
+    "intent": "proration"
+  },
+  {
+    "id": "Q-014",
+    "split": "TEST",
+    "query": "prorated upgrade invoice",
+    "kind": "lexical_control",
+    "intent": "proration"
+  },
+  {
+    "id": "Q-015",
+    "split": "TEST",
+    "query": "switch what denomination the subscription is billed in",
+    "kind": "paraphrase",
+    "intent": "currency"
+  },
+  {
+    "id": "Q-016",
+    "split": "TEST",
+    "query": "billing currency US dollars",
+    "kind": "lexical_control",
+    "intent": "currency"
+  },
+  {
+    "id": "Q-017",
+    "split": "DEV",
+    "query": "put the new office location on invoices but leave delivery alone",
+    "kind": "paraphrase",
+    "intent": "billing_address"
+  },
+  {
+    "id": "Q-018",
+    "split": "DEV",
+    "query": "invoice billing address update",
+    "kind": "lexical_control",
+    "intent": "billing_address"
+  },
+  {
+    "id": "Q-019",
+    "split": "TEST",
+    "query": "coupon accepted but customer paid full price",
+    "kind": "paraphrase",
+    "intent": "discount_missing"
+  },
+  {
+    "id": "Q-020",
+    "split": "TEST",
+    "query": "promo code discount missing",
+    "kind": "lexical_control",
+    "intent": "discount_missing"
+  },
+  {
+    "id": "Q-021",
+    "split": "TEST",
+    "query": "shipment appears stuck in transit with no recent movement",
+    "kind": "paraphrase",
+    "intent": "tracking_stalled"
+  },
+  {
+    "id": "Q-022",
+    "split": "TEST",
+    "query": "tracking sorting center scans",
+    "kind": "lexical_control",
+    "intent": "tracking_stalled"
+  },
+  {
+    "id": "Q-023",
+    "split": "TEST",
+    "query": "order says it arrived but customer never received the box",
+    "kind": "paraphrase",
+    "intent": "marked_delivered"
+  },
+  {
+    "id": "Q-024",
+    "split": "TEST",
+    "query": "delivered package missing",
+    "kind": "lexical_control",
+    "intent": "marked_delivered"
+  },
+  {
+    "id": "Q-025",
+    "split": "DEV",
+    "query": "customer received something other than what they bought",
+    "kind": "paraphrase",
+    "intent": "wrong_item"
+  },
+  {
+    "id": "Q-026",
+    "split": "DEV",
+    "query": "wrong product exchange",
+    "kind": "lexical_control",
+    "intent": "wrong_item"
+  },
+  {
+    "id": "Q-027",
+    "split": "TEST",
+    "query": "purchase arrived smashed and needs replacing",
+    "kind": "paraphrase",
+    "intent": "broken_arrival"
+  },
+  {
+    "id": "Q-028",
+    "split": "TEST",
+    "query": "damaged item replacement",
+    "kind": "lexical_control",
+    "intent": "broken_arrival"
+  },
+  {
+    "id": "Q-029",
+    "split": "TEST",
+    "query": "buyer moved and needs an unshipped order sent elsewhere",
+    "kind": "paraphrase",
+    "intent": "change_delivery"
+  },
+  {
+    "id": "Q-030",
+    "split": "TEST",
+    "query": "change shipping address",
+    "kind": "lexical_control",
+    "intent": "change_delivery"
+  },
+  {
+    "id": "Q-031",
+    "split": "TEST",
+    "query": "why did only some of the purchased items arrive",
+    "kind": "paraphrase",
+    "intent": "split_shipment"
+  },
+  {
+    "id": "Q-032",
+    "split": "TEST",
+    "query": "partial order separate shipment",
+    "kind": "lexical_control",
+    "intent": "split_shipment"
+  },
+  {
+    "id": "Q-033",
+    "split": "DEV",
+    "query": "customer cannot send the purchase back without return postage",
+    "kind": "paraphrase",
+    "intent": "return_label"
+  },
+  {
+    "id": "Q-034",
+    "split": "DEV",
+    "query": "return shipping label",
+    "kind": "lexical_control",
+    "intent": "return_label"
+  },
+  {
+    "id": "Q-035",
+    "split": "TEST",
+    "query": "nobody came to pick up the package being sent back",
+    "kind": "paraphrase",
+    "intent": "pickup_missed"
+  },
+  {
+    "id": "Q-036",
+    "split": "TEST",
+    "query": "missed return pickup",
+    "kind": "lexical_control",
+    "intent": "pickup_missed"
+  },
+  {
+    "id": "Q-037",
+    "split": "TEST",
+    "query": "buyer cannot use their postal box during checkout",
+    "kind": "paraphrase",
+    "intent": "po_box"
+  },
+  {
+    "id": "Q-038",
+    "split": "TEST",
+    "query": "PO box shipping address",
+    "kind": "lexical_control",
+    "intent": "po_box"
+  },
+  {
+    "id": "Q-039",
+    "split": "TEST",
+    "query": "customer unavailable to sign for the delivery",
+    "kind": "paraphrase",
+    "intent": "signature"
+  },
+  {
+    "id": "Q-040",
+    "split": "TEST",
+    "query": "signature required pickup point",
+    "kind": "lexical_control",
+    "intent": "signature"
+  },
+  {
+    "id": "Q-041",
+    "split": "DEV",
+    "query": "anyone asking to move their account to a new email",
+    "kind": "paraphrase",
+    "intent": "change_email"
+  },
+  {
+    "id": "Q-042",
+    "split": "DEV",
+    "query": "keep purchase history under a different login address",
+    "kind": "paraphrase",
+    "intent": "change_email"
+  },
+  {
+    "id": "Q-043",
+    "split": "TEST",
+    "query": "recovery URL is already out of date before it can be used",
+    "kind": "paraphrase",
+    "intent": "reset_password"
+  },
+  {
+    "id": "Q-044",
+    "split": "TEST",
+    "query": "cannot regain access because recovery token is stale",
+    "kind": "paraphrase",
+    "intent": "reset_password"
+  },
+  {
+    "id": "Q-045",
+    "split": "TEST",
+    "query": "locked out after losing the device used for security codes",
+    "kind": "paraphrase",
+    "intent": "mfa_lost"
+  },
+  {
+    "id": "Q-046",
+    "split": "TEST",
+    "query": "second factor unavailable after replacing a phone",
+    "kind": "paraphrase",
+    "intent": "mfa_lost"
+  },
+  {
+    "id": "Q-047",
+    "split": "TEST",
+    "query": "access blocked because somebody guessed the password too many times",
+    "kind": "paraphrase",
+    "intent": "unlock"
+  },
+  {
+    "id": "Q-048",
+    "split": "TEST",
+    "query": "remove lockout caused by failed sign-in attempts",
+    "kind": "paraphrase",
+    "intent": "unlock"
+  },
+  {
+    "id": "Q-049",
+    "split": "DEV",
+    "query": "request to wipe a user's stored personal details",
+    "kind": "paraphrase",
+    "intent": "delete_account"
+  },
+  {
+    "id": "Q-050",
+    "split": "DEV",
+    "query": "person wants their profile removed for good",
+    "kind": "paraphrase",
+    "intent": "delete_account"
+  },
+  {
+    "id": "Q-051",
+    "split": "TEST",
+    "query": "take a complete copy of account information somewhere else",
+    "kind": "paraphrase",
+    "intent": "export_data"
+  },
+  {
+    "id": "Q-052",
+    "split": "TEST",
+    "query": "request for a portable archive of user history",
+    "kind": "paraphrase",
+    "intent": "export_data"
+  },
+  {
+    "id": "Q-053",
+    "split": "DEV",
+    "query": "put two separate user accounts together",
+    "kind": "paraphrase",
+    "intent": "merge_accounts"
+  },
+  {
+    "id": "Q-054",
+    "split": "DEV",
+    "query": "combine duplicate registrations without losing past purchases",
+    "kind": "paraphrase",
+    "intent": "merge_accounts"
+  },
+  {
+    "id": "Q-055",
+    "split": "TEST",
+    "query": "new colleague has not received the message needed to join",
+    "kind": "paraphrase",
+    "intent": "team_invite"
+  },
+  {
+    "id": "Q-056",
+    "split": "TEST",
+    "query": "workspace access invitation did not get sent",
+    "kind": "paraphrase",
+    "intent": "team_invite"
+  },
+  {
+    "id": "Q-057",
+    "split": "DEV",
+    "query": "stop a departed staff member from using the workspace",
+    "kind": "paraphrase",
+    "intent": "remove_member"
+  },
+  {
+    "id": "Q-058",
+    "split": "DEV",
+    "query": "offboard somebody who can still open the shared account",
+    "kind": "paraphrase",
+    "intent": "remove_member"
+  },
+  {
+    "id": "Q-059",
+    "split": "DEV",
+    "query": "end access on all previously signed-in devices",
+    "kind": "paraphrase",
+    "intent": "session_logout"
+  },
+  {
+    "id": "Q-060",
+    "split": "DEV",
+    "query": "disconnect an old computer from an active session",
+    "kind": "paraphrase",
+    "intent": "session_logout"
+  },
+  {
+    "id": "Q-061",
+    "split": "TEST",
+    "query": "phone application shuts down when a user tries to include an image",
+    "kind": "paraphrase",
+    "intent": "mobile_crash"
+  },
+  {
+    "id": "Q-062",
+    "split": "TEST",
+    "query": "user gets into the account but the home screen stays empty",
+    "kind": "paraphrase",
+    "intent": "blank_dashboard"
+  },
+  {
+    "id": "Q-063",
+    "split": "TEST",
+    "query": "attachment within the stated allowance is incorrectly considered too big",
+    "kind": "paraphrase",
+    "intent": "upload_limit"
+  },
+  {
+    "id": "Q-064",
+    "split": "TEST",
+    "query": "checkout math adds up to an incorrect subtotal",
+    "kind": "paraphrase",
+    "intent": "wrong_total"
+  },
+  {
+    "id": "Q-065",
+    "split": "TEST",
+    "query": "known purchase cannot be located by its identifier",
+    "kind": "paraphrase",
+    "intent": "search_empty"
+  },
+  {
+    "id": "Q-066",
+    "split": "TEST",
+    "query": "changes are acknowledged but do not survive reopening the page",
+    "kind": "paraphrase",
+    "intent": "save_failure"
+  },
+  {
+    "id": "Q-067",
+    "split": "TEST",
+    "query": "a single event triggers repeated copies of the message",
+    "kind": "paraphrase",
+    "intent": "duplicate_notification"
+  },
+  {
+    "id": "Q-068",
+    "split": "TEST",
+    "query": "scheduled event moves several hours because of a zone conversion",
+    "kind": "paraphrase",
+    "intent": "timezone_bug"
+  },
+  {
+    "id": "Q-069",
+    "split": "TEST",
+    "query": "download completes but the saved document contains nothing",
+    "kind": "paraphrase",
+    "intent": "attachment_download"
+  },
+  {
+    "id": "Q-070",
+    "split": "TEST",
+    "query": "person who cannot use a mouse is blocked from submitting",
+    "kind": "paraphrase",
+    "intent": "keyboard_focus"
+  },
+  {
+    "id": "Q-071",
+    "split": "TEST",
+    "query": "feature request to prepare correspondence now for delivery in the future",
+    "kind": "paraphrase",
+    "intent": "scheduled_send"
+  },
+  {
+    "id": "Q-072",
+    "split": "TEST",
+    "query": "request to update a lot of support cases in one action",
+    "kind": "paraphrase",
+    "intent": "bulk_edit"
+  },
+  {
+    "id": "Q-073",
+    "split": "TEST",
+    "query": "request for a dimmer interface when working after sunset",
+    "kind": "paraphrase",
+    "intent": "dark_mode"
+  },
+  {
+    "id": "Q-074",
+    "split": "TEST",
+    "query": "continue using the inbox during an internet outage",
+    "kind": "paraphrase",
+    "intent": "offline"
+  },
+  {
+    "id": "Q-075",
+    "split": "TEST",
+    "query": "avoid reconstructing a frequently used set of search conditions",
+    "kind": "paraphrase",
+    "intent": "saved_filters"
+  },
+  {
+    "id": "Q-076",
+    "split": "TEST",
+    "query": "send incoming support cases to the right people without manual sorting",
+    "kind": "paraphrase",
+    "intent": "assignment"
+  },
+  {
+    "id": "Q-077",
+    "split": "TEST",
+    "query": "feature that helps staff understand foreign-language correspondence",
+    "kind": "paraphrase",
+    "intent": "translation"
+  },
+  {
+    "id": "Q-078",
+    "split": "TEST",
+    "query": "find out which coworker modified a support case",
+    "kind": "paraphrase",
+    "intent": "audit_trail"
+  },
+  {
+    "id": "Q-079",
+    "split": "TEST",
+    "query": "feature to consolidate multiple submissions of the same complaint",
+    "kind": "paraphrase",
+    "intent": "duplicate_ticket"
+  },
+  {
+    "id": "Q-080",
+    "split": "TEST",
+    "query": "download detailed support speed measurements for analysis",
+    "kind": "paraphrase",
+    "intent": "report_export"
+  }
+]

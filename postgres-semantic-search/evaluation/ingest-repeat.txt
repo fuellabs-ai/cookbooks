@@ -1,0 +1,2 @@
+Ingested 0 emails; skipped 1000 unchanged emails.
+CPU model: ea708cee107818fa0c1871eebd26d82a1e3fb1aa; vector(512), passage mode.

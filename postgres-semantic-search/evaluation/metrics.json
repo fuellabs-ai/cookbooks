@@ -1,0 +1,99 @@
+{
+  "DEV": {
+    "n": 20,
+    "embed": {
+      "hit1": 0.8,
+      "hit5": 0.9,
+      "recall10": 0.41500000000000004,
+      "sql_median_ms": 0.16502100334037095,
+      "sql_p95_ms": 0.23104200226953256,
+      "end_to_end_median_ms": 41.84862550755497,
+      "end_to_end_p95_ms": 44.80887178797275
+    },
+    "full_text": {
+      "hit1": 0.2,
+      "hit5": 0.2,
+      "recall10": 0.1,
+      "sql_median_ms": 0.2515204978408292,
+      "sql_p95_ms": 0.296274981519673,
+      "end_to_end_median_ms": 0.2515204978408292,
+      "end_to_end_p95_ms": 0.296274981519673
+    },
+    "ilike": {
+      "hit1": 0.65,
+      "hit5": 0.65,
+      "recall10": 0.32,
+      "sql_median_ms": 2.6556464872555807,
+      "sql_p95_ms": 3.5886006546206777,
+      "end_to_end_median_ms": 2.6556464872555807,
+      "end_to_end_p95_ms": 3.5886006546206777
+    },
+    "hybrid": {
+      "hit1": 0.8,
+      "hit5": 0.9,
+      "recall10": 0.41500000000000004,
+      "sql_median_ms": 0.6019379943609238,
+      "sql_p95_ms": 0.6742476136423647,
+      "end_to_end_median_ms": 42.150562003371306,
+      "end_to_end_p95_ms": 44.936783966841176
+    },
+    "ann_exact_overlap_at10": 1.0
+  },
+  "TEST": {
+    "n": 60,
+    "embed": {
+      "hit1": 0.9,
+      "hit5": 0.95,
+      "recall10": 0.4408333333333333,
+      "sql_median_ms": 0.1669999910518527,
+      "sql_p95_ms": 0.2078350822557695,
+      "end_to_end_median_ms": 42.782272008480504,
+      "end_to_end_p95_ms": 45.40482316369889
+    },
+    "full_text": {
+      "hit1": 0.11666666666666667,
+      "hit5": 0.11666666666666667,
+      "recall10": 0.058333333333333334,
+      "sql_median_ms": 0.18772900511976331,
+      "sql_p95_ms": 0.26269344525644556,
+      "end_to_end_median_ms": 0.18772900511976331,
+      "end_to_end_p95_ms": 0.26269344525644556
+    },
+    "ilike": {
+      "hit1": 0.6333333333333333,
+      "hit5": 0.6333333333333333,
+      "recall10": 0.32,
+      "sql_median_ms": 3.010292013641447,
+      "sql_p95_ms": 4.038924998894799,
+      "end_to_end_median_ms": 3.010292013641447,
+      "end_to_end_p95_ms": 4.038924998894799
+    },
+    "hybrid": {
+      "hit1": 0.9,
+      "hit5": 0.95,
+      "recall10": 0.4408333333333333,
+      "sql_median_ms": 0.6173954898258671,
+      "sql_p95_ms": 0.7334205438382924,
+      "end_to_end_median_ms": 43.180021006264724,
+      "end_to_end_p95_ms": 45.70339309429983
+    },
+    "ann_exact_overlap_at10": 1.0
+  },
+  "gates": {
+    "headline": true,
+    "include_hybrid": false
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "postgres_version": "16.16",
+    "pgvector_version": "0.8.1",
+    "model": "harims95/hobbylm-embed-140m",
+    "revision": "ea708cee107818fa0c1871eebd26d82a1e3fb1aa",
+    "torch_threads": 4,
+    "model_load_ms": 2213.0696249951143,
+    "corpus_embedding_ms": 11944.160250015557,
+    "sql_ingest_ms": 440.7022079976741,
+    "notes": "Native private PostgreSQL, not Docker; warmed connections, single client, local shared laptop, no connection setup included; ANN plan forced for vector via enable_seqscan=off, settings excluded from query timing; one untimed warmup then 5 repeats per query; encoding is fresh each repeat."
+  }
+}
