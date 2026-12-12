@@ -1,0 +1,6 @@
+The renewal price increase is capped at 5%.
+Renewal requires the customer to opt in.
+Termination requires 30 days of notice.
+Invoices are sent to the billing contact.
+Support requests go through the customer portal.
+A named implementation manager is included.

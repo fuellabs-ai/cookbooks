@@ -1,0 +1,9 @@
+{
+  "key.json": "6ccb4f864834682a71a60ebbc436e76d4261e5b8f3e7ca34e8535f43616f3a4f",
+  "samples/travel-cover/old.txt": "9df8daccba171b122056d99a9abf6a1a25662193b1dc4eb648f67f7b2ddb6263",
+  "samples/travel-cover/new.txt": "ff42293dd44fc2796e83bb0cbdca0dc25b161976179c3e9fd7090caf0ea6cb6b",
+  "samples/home-cover/old.txt": "8be53dc19a6afe923a71ff91f3a605e92ff0719435f540ce2db581cab0a1e3cb",
+  "samples/home-cover/new.txt": "5c3c93f7d8f3fc9324161d8a9b0fb19b21de6d931db68aeb894fedeec5eff11f",
+  "samples/car-cover/old.txt": "00fd1682005d09dfb7bda9a72f6886324bc649b9241ce46629f46ef4702c63a2",
+  "samples/car-cover/new.txt": "dfaa36890b05b28490c58a91916aaea839e8f55b8daf7e1f8a4b7aad192ab3f0"
+}

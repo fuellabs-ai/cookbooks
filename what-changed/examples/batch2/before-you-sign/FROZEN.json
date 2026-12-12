@@ -1,0 +1,9 @@
+{
+  "key.json": "924a7f30a74aea0ff3ffe0197bb0525122f150987d6d28d8149c31fd43791f44",
+  "samples/saas-order-form/old.txt": "a1a99ee1f5a90fc8175c97215fbe17a040c4a1707998632c285a0fa7e3c862dc",
+  "samples/saas-order-form/new.txt": "ecca97a3326423ed7aaa1ad0ecb09f9a7629ce530b8d2d1f6839ea6e52236e03",
+  "samples/creator-deal/old.txt": "4a0710f80e1b0af0918963321e0d73ba77d6f917a1ffd10e9862ad9388072319",
+  "samples/creator-deal/new.txt": "28fbf1ff8bb5dfe6bed45ae6decbfeb0cd550a4e76b2f4c03ee856ac51628c14",
+  "samples/agency-sow/old.txt": "75e072f5c3cdddb5c9a680787d2de658c27079e90f3072dac971dc5ffddbc451",
+  "samples/agency-sow/new.txt": "115067544eaa9cca23ad2067c710e8e3d28bb0d41eaebea1293c9582a2b5249a"
+}

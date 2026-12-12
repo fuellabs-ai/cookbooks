@@ -1,0 +1,226 @@
+[
+  {
+    "name": "ecommerce_supplier_spec",
+    "rows": [
+      {
+        "old": "Lid material: polypropylene, BPA free",
+        "new": "Lid material: bamboo with a silicone gasket",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Dimensions: 26.5 cm tall, 7.2 cm diameter",
+        "new": "Dimensions: 27.5 cm tall, 7.2 cm diameter",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Minimum order quantity: 500 units",
+        "new": "Minimum order quantity: 250 units",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Lead time: 45 days from confirmed purchase order",
+        "new": "Lead time: 60 days from confirmed purchase order",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Insulation: keeps drinks cold for 24 hours and hot for 12 hours",
+        "new": "Insulation performance: cold drinks stay cold for 24 hours, hot drinks stay hot for 12 hours",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Colors available: slate, moss, sand",
+        "new": "Available colors: sand, slate and moss",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Certifications: FDA food contact compliant",
+        "new": "Certifications: compliant with FDA food contact requirements",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Care: hand wash only, do not use in a microwave",
+        "new": "Care instructions: hand wash only, keep away from microwave ovens",
+        "kind": "same",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "gtm_pricing_page",
+    "rows": [
+      {
+        "old": "Track up to 10,000 events per month.",
+        "new": "Track unlimited events per month.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "$79 per month.",
+        "new": "$89 per month.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "",
+        "new": "Scale plan",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "$199 per month.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Everything in Growth, with data residency in EU and US regions.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "A named onboarding contact is included.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Nimbus is SOC 2 Type II certified.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "30-day free trial.",
+        "new": "Free trial lasts 30 days.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "No credit card required.",
+        "new": "Credit card not needed.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Contact sales for a quote.",
+        "new": "Get in touch with our sales team for a quote.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Nimbus processes events in real time.",
+        "new": "Events are processed by Nimbus as they happen.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Setup takes less than 15 minutes.",
+        "new": "Setup takes under 15 minutes.",
+        "kind": "same",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "npd_product_brief",
+    "rows": [
+      {
+        "old": "190 calories per serving.",
+        "new": "170 calories per serving.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Made in a facility that processes tree nuts.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Now with chia seeds.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "No artificial flavors.",
+        "new": "Made without artificial flavors.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "8 g of protein per 55 g serving.",
+        "new": "Each 55 g serving has 8 g of protein.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Scan the code for the full nutrition table.",
+        "new": "Scan the QR code to see the full nutrition information.",
+        "kind": "same",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "sales_proposal_v7",
+    "rows": [
+      {
+        "old": "Phase 3: rollout support and training for the merchandising team, 4 weeks.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "Deliverables: audit report, pilot model, rollout playbook, 2 training sessions.",
+        "new": "Deliverables: audit report, pilot model, rollout playbook.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Payment terms: 50% upfront, 50% on final delivery.",
+        "new": "Payment terms: 40% upfront, 60% on final delivery.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "",
+        "new": "Also included: an executive dashboard for weekly forecast review, delivered with the pilot model.",
+        "kind": "added",
+        "numeric": false
+      },
+      {
+        "old": "Travel costs billed at cost, capped at $2,000.",
+        "new": "Travel expenses passed through at cost with a $2,000 cap.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Project start: February 2, 2026.",
+        "new": "Start date: February 2, 2026.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Cedar Grove provides historical sales data within 5 business days of kickoff.",
+        "new": "Historical sales data will be supplied by Cedar Grove within 5 business days of kickoff.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "One review cycle per deliverable, additional cycles billed hourly.",
+        "new": "Each deliverable includes one review cycle; extra review cycles are billed hourly.",
+        "kind": "same",
+        "numeric": false
+      }
+    ]
+  }
+]

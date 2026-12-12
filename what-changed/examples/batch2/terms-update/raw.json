@@ -1,0 +1,380 @@
+[
+  {
+    "sample": "app-terms",
+    "response": {
+      "counts": {
+        "changed": 3,
+        "added": 1,
+        "removed": 1,
+        "reworded": 2,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "reworded",
+          "old": "Contact the help desk to report a problem.",
+          "new": "Report a problem by contacting the help desk.",
+          "similarity": 0.9815535545349121,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "We shall delete your activity history when you close the account.",
+          "new": "We may delete your activity history when you close the account.",
+          "similarity": 0.9809240698814392,
+          "reason": "numbers/dates differ (old: none | new: May)"
+        },
+        {
+          "label": "changed",
+          "old": "Account cancellation takes effect within 30 days.",
+          "new": "Account cancellation takes effect within 3 days.",
+          "similarity": 0.9737653136253357,
+          "reason": "numbers/dates differ (old: 30 | new: 3)"
+        },
+        {
+          "label": "reworded",
+          "old": "You can download a copy of your account records.",
+          "new": "A copy of your account records is available for download.",
+          "similarity": 0.9629577994346619,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "The service does not renew automatically.",
+          "new": "The service renews automatically.",
+          "similarity": 0.950543999671936,
+          "reason": "claim words differ (old: negation | new: none)"
+        },
+        {
+          "label": "removed",
+          "old": "Your messages remain private.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "We share activity with advertising partners.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "We shall delete your activity history when you close the account.",
+        "new": "We may delete your activity history when you close the account.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Account cancellation takes effect within 30 days.",
+        "new": "Account cancellation takes effect within 3 days.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "The service does not renew automatically.",
+        "new": "The service renews automatically.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "You can download a copy of your account records.",
+        "new": "A copy of your account records is available for download.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Contact the help desk to report a problem.",
+        "new": "Report a problem by contacting the help desk.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Your messages remain private.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "We share activity with advertising partners.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "streaming",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "You may cancel at any time without a cancellation charge.",
+          "new": "You may cancel at any time with a cancellation charge.",
+          "similarity": 0.9810822010040283,
+          "reason": "claim words differ (old: negation | new: none)"
+        },
+        {
+          "label": "changed",
+          "old": "The monthly subscription costs $8.",
+          "new": "The monthly subscription costs $12.",
+          "similarity": 0.9699305295944214,
+          "reason": "numbers/dates differ (old: $8 | new: $12)"
+        },
+        {
+          "label": "reworded",
+          "old": "The household plan includes offline downloads.",
+          "new": "The household plan excludes offline downloads.",
+          "similarity": 0.9506406188011169,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Use the account menu to change your password.",
+          "new": "Your password can be changed in the account menu.",
+          "similarity": 0.9480900764465332,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Playback can be paused whenever you like.",
+          "new": "You can pause playback at any time.",
+          "similarity": 0.9008318781852722,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "removed",
+          "old": "Unused gift credit is refundable.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Disputes must be resolved through private arbitration.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "The monthly subscription costs $8.",
+        "new": "The monthly subscription costs $12.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "You may cancel at any time without a cancellation charge.",
+        "new": "You may cancel at any time with a cancellation charge.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "The household plan includes offline downloads.",
+        "new": "The household plan excludes offline downloads.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Playback can be paused whenever you like.",
+        "new": "You can pause playback at any time.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Use the account menu to change your password.",
+        "new": "Your password can be changed in the account menu.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Unused gift credit is refundable.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Disputes must be resolved through private arbitration.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "bank-terms",
+    "response": {
+      "counts": {
+        "changed": 3,
+        "added": 1,
+        "removed": 1,
+        "reworded": 2,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "The bank shall notify you before a fee increase.",
+          "new": "The bank may notify you before a fee increase.",
+          "similarity": 0.9872412085533142,
+          "reason": "numbers/dates differ (old: none | new: May)"
+        },
+        {
+          "label": "changed",
+          "old": "Dispute a transaction within 30 days.",
+          "new": "Dispute a transaction within 3 days.",
+          "similarity": 0.967205286026001,
+          "reason": "numbers/dates differ (old: 30 | new: 3)"
+        },
+        {
+          "label": "reworded",
+          "old": "You can view your statements in the account portal.",
+          "new": "Your statements are available to view in the account portal.",
+          "similarity": 0.9668160676956177,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Keep your access code confidential.",
+          "new": "Your access code must be kept confidential.",
+          "similarity": 0.9585709571838379,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "The monthly account fee is capped at $5.",
+          "new": "The monthly account fee has no cap.",
+          "similarity": 0.9147381782531738,
+          "reason": "numbers/dates differ (old: $5 | new: none)"
+        },
+        {
+          "label": "removed",
+          "old": "The first replacement card is free.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Dormant accounts incur a $10 monthly charge.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "The monthly account fee is capped at $5.",
+        "new": "The monthly account fee has no cap.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Dispute a transaction within 30 days.",
+        "new": "Dispute a transaction within 3 days.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "The bank shall notify you before a fee increase.",
+        "new": "The bank may notify you before a fee increase.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "You can view your statements in the account portal.",
+        "new": "Your statements are available to view in the account portal.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Keep your access code confidential.",
+        "new": "Your access code must be kept confidential.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "The first replacement card is free.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Dormant accounts incur a $10 monthly charge.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  }
+]
