@@ -1,0 +1,401 @@
+id,asset,symptom,cause,fix,parts,downtime_hours
+WO-15145,Packaging sealer 8,Film pulling crooked across forming shoulder,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,1.75
+WO-15112,Centrifugal pump 6,"pump sounds like rocks, inlet basket plugged",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,3.0
+WO-15194,Forklift 7,Ops called. FL7 short runtime even after full charge. Checked in place.,Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,1.0
+WO-15139,Packaging sealer 8,Top seal peels apart; jaw not warming. Reproduced on site.,Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,3.0
+WO-15013,Reefer 12,"Night shift: Condensing pressure high in afternoon, compressor cycling",Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,3.75
+WO-15181,Forklift 7,Mast drifts down with load held still.,Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,5.75
+WO-15003,Conveyor 3,"Night shift: Belt drive shrieks cold, OL opens after 8 sec",Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,2.0
+WO-15263,Truck 21,Night shift: Engine hot only sitting in traffic,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,3.75
+WO-15370,Boiler feed pump 2,Repeat call: BFP2 vibration high; coupling insert shredded,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,9.0
+WO-15218,Truck 21,Day shift / Trk21 rear brake relay leaks air at rest,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,7.5
+WO-15382,Palletizer 9,"pal9 vacuum won't hold, cups split",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,6.5
+WO-15097,Hydraulic press 4,Two-hand start intermittently ignored -- intermittent per operator,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,3.25
+WO-15069,Air compressor 2,Oil temp climbing until shutdown. Reproduced on site.,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,8.25
+WO-15390,Palletizer 9,"Repeat call: Pal9 vacuum won't hold, cups split",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,3.75
+WO-15312,Truck 22,t22 lamps intermittent; 7way pins corroded,Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,3.0
+WO-15317,Truck 22,"Trailer lights blink on bumps, socket green -- intermittent per operator",Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,6.75
+WO-15127,Centrifugal pump 6,Motor runs but pump no output after service -- intermittent per operator,Pump lost prime,Primed the pump casing and vented trapped air.,none,8.5
+WO-15036,Conveyor 3,Found: Conv won't go; PE stays made with no box present,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,0.75
+WO-15184,Forklift 7,"Ops called. FL7 forks sinking, oil wet at lift cyl. Checked in place.",Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,8.0
+WO-15373,Dock leveler 4,Night shift: Lip won't extend but deck raises,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,5.5
+WO-15399,Palletizer 9,"Stops at home, prox never lights. Reproduced on site.",Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,4.75
+WO-15024,Conveyor 3,Ops called. C3 tracking off to operator side under load. Checked in place.,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,6.25
+WO-15169,Chiller 1,Leaving water too warm; filter delta P high. Reproduced on site.,Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,8.25
+WO-15110,Centrifugal pump 6,Repeat call: P6 puddle below gland when running,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,7.25
+WO-15269,Truck 21,Engine hot only sitting in traffic. Reproduced on site.,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,8.25
+WO-15391,Palletizer 9,"Stops at home, prox never lights.",Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,7.5
+WO-15037,Conveyor 3,Cartons stack at photoeye though belt clear -- intermittent per operator,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,1.5
+WO-15351,Dust collector 5,"Pulse cleaning silent, no air at manifold.",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,0.5
+WO-15047,Air compressor 2,Receiver won't build air; unload valve hissing -- intermittent per operator,Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,3.25
+WO-15017,Reefer 12,"Condensing pressure high in afternoon, compressor cycling -- intermittent per operator",Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,6.75
+WO-15228,Truck 21,"Day shift / T21 brake pedal pulse, front rotors runout",Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,0.5
+WO-15012,Reefer 12,rf12 cuts in/out above 90f; fins packed with fuzz,Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,3.0
+WO-15283,Reefer 12,"Night shift: Box warms overnight, door gasket daylight",Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,7.25
+WO-15075,Hydraulic press 4,Ram creeps down when parked,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,7.0
+WO-15046,Air compressor 2,"Found: Comp2 runs nonstop, air dumping by unloader",Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,2.5
+WO-15379,Dock leveler 4,Lip won't extend but deck raises. Reproduced on site.,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,1.25
+WO-15318,Truck 22,Day shift / T22 lamps intermittent; 7way pins corroded,Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,7.5
+WO-15280,Truck 21,Repeat call: T21 SCR dose nozzle crusted shut,Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,2.0
+WO-15175,Chiller 1,Ice on suction tube; evap blocked with frost,Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,7.0
+WO-15063,Air compressor 2,Night shift: Oil temp climbing until shutdown,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,3.75
+WO-15049,Air compressor 2,Receiver won't build air; unload valve hissing. Reproduced on site.,Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,4.75
+WO-15385,Palletizer 9,"Gripper drops carton, suction cups cracked",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,8.75
+WO-15367,Boiler feed pump 2,Coupling clacks with each revolution -- intermittent per operator,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,6.75
+WO-15337,Truck 22,Diesel wet under tank after fill -- intermittent per operator,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,1.5
+WO-15400,Palletizer 9,Repeat call: Pal9 home flag bent away from sensor,Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,5.5
+WO-15142,Packaging sealer 8,pk8 web wandering; edge guide roller drags,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,8.25
+WO-15113,Centrifugal pump 6,"Night shift: Gravel noise, suction gauge deep vacuum",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,3.75
+WO-15061,Air compressor 2,Oil temp climbing until shutdown.,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,2.25
+WO-15381,Palletizer 9,"Gripper drops carton, suction cups cracked.",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,5.75
+WO-15249,Truck 21,"Coolant down every shift, sweet smell cab. Reproduced on site.",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,4.75
+WO-15056,Air compressor 2,Found: Comp2 dryer dewpoint high; drain not spitting,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,4.25
+WO-15068,Air compressor 2,Day shift / C2 hi temp after lunch; cooler furry,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,7.5
+WO-15084,Hydraulic press 4,"Ops called. Press4 growls, milky bubbles in sightglass. Checked in place.",Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,8.0
+WO-15332,Truck 22,t22 fuel dripping at tank strap rub mark,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,6.5
+WO-15027,Conveyor 3,Belt walks left and rubs guard -- intermittent per operator,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,8.5
+WO-15371,Dock leveler 4,Lip won't extend but deck raises.,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,4.0
+WO-15320,Truck 22,Repeat call: T22 lamps intermittent; 7way pins corroded,Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,9.0
+WO-15213,Truck 21,Night shift: Air pressure falls parked; hiss at relay,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,3.75
+WO-15156,Packaging sealer 8,Found: Sealer leaves bags joined with ragged edge,Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,4.25
+WO-15094,Hydraulic press 4,Ops called. P4 won't cycle; left palm switch flaky. Checked in place.,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,1.0
+WO-15354,Dust collector 5,"Ops called. DC5 solenoid coil open, no bag shake pulses. Checked in place.",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,2.75
+WO-15126,Centrifugal pump 6,Found: P6 spinning; dry casing following drain down,Pump lost prime,Primed the pump casing and vented trapped air.,none,7.75
+WO-15207,Forklift 7,Hard to steer; steer axle dry and creaks -- intermittent per operator,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,5.0
+WO-15233,Truck 21,"Night shift: Engine slow crank, grounds green",Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,7.25
+WO-15341,Dust collector 5,Suction weak; filter DP pegged high.,Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,7.5
+WO-15117,Centrifugal pump 6,"Gravel noise, suction gauge deep vacuum -- intermittent per operator",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,6.75
+WO-15099,Hydraulic press 4,Two-hand start intermittently ignored. Reproduced on site.,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,4.75
+WO-15300,Reefer 12,"Repeat call: Rf12 fan shaft locked, blade won't turn",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,5.5
+WO-15066,Air compressor 2,Found: C2 hi temp after lunch; cooler furry,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,6.0
+WO-15360,Dust collector 5,"Repeat call: DC5 solenoid coil open, no bag shake pulses",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,7.25
+WO-15020,Reefer 12,Repeat call: Rf12 cuts in/out above 90F; fins packed with fuzz,Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,9.0
+WO-15238,Truck 21,Day shift / Trk21 starter drags; batt tests good,Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,2.25
+WO-15133,Packaging sealer 8,Night shift: Top seal peels apart; jaw not warming,Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,7.25
+WO-15021,Conveyor 3,Belt walks left and rubs guard.,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,4.0
+WO-15080,Hydraulic press 4,Repeat call: Press platen sinks slow with valve centered,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,2.0
+WO-15093,Hydraulic press 4,Night shift: Two-hand start intermittently ignored,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,9.0
+WO-15039,Conveyor 3,Cartons stack at photoeye though belt clear. Reproduced on site.,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,3.0
+WO-15376,Dock leveler 4,Found: Dock4 lip cyl hose wet and burst,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,7.75
+WO-15054,Air compressor 2,Ops called. Comp2 dryer dewpoint high; drain not spitting. Checked in place.,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,2.75
+WO-15035,Conveyor 3,Cartons stack at photoeye though belt clear,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,8.75
+WO-15293,Reefer 12,"Night shift: Evap fan noisy then stops, fuse blown",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,9.0
+WO-15232,Truck 21,trk21 starter drags; batt tests good,Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,6.5
+WO-15102,Centrifugal pump 6,p6 puddle below gland when running,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,1.25
+WO-15348,Dust collector 5,"Day shift / DC5 hood barely pulls, bags blinded",Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,4.0
+WO-15100,Hydraulic press 4,Repeat call: P4 won't cycle; left palm switch flaky,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,5.5
+WO-15347,Dust collector 5,Suction weak; filter DP pegged high -- intermittent per operator,Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,3.25
+WO-15014,Reefer 12,Ops called. Rf12 cuts in/out above 90F; fins packed with fuzz. Checked in place.,Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,4.5
+WO-15321,Truck 22,"Pulls right, RF tire edge scrubbed.",Front axle alignment out,Adjusted front axle alignment and checked toe.,none,4.0
+WO-15205,Forklift 7,Hard to steer; steer axle dry & creaks,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,3.5
+WO-15333,Truck 22,Night shift: Diesel wet under tank after fill,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,7.25
+WO-15137,Packaging sealer 8,Top seal peels apart; jaw not warming -- intermittent per operator,Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,1.5
+WO-15359,Dust collector 5,"Pulse cleaning silent, no air at manifold. Reproduced on site.",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,6.5
+WO-15277,Truck 21,"DEF warning derate, crystallized doser -- intermittent per operator",Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,8.5
+WO-15241,Truck 21,"Coolant down every shift, sweet smell cab.",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,7.5
+WO-15011,Reefer 12,"Condensing pressure high in afternoon, compressor cycling.",Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,2.25
+WO-15067,Air compressor 2,Oil temp climbing until shutdown -- intermittent per operator,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,6.75
+WO-15210,Forklift 7,Repeat call: FL7 wheel stiff turning left and right,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,7.25
+WO-15265,Truck 21,Engine hot only sitting in traffic,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,5.25
+WO-15310,Reefer 12,Repeat call: Rf12 won't clear frost during defrost cycle,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,7.25
+WO-15043,Air compressor 2,Night shift: Receiver won't build air; unload valve hissing,Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,9.0
+WO-15062,Air compressor 2,c2 hi temp after lunch; cooler furry,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,3.0
+WO-15324,Truck 22,Ops called. T22 uneven front tire wear; toe way off. Checked in place.,Front axle alignment out,Adjusted front axle alignment and checked toe.,none,6.25
+WO-15372,Dock leveler 4,dock4 lip cyl hose wet and burst,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,4.75
+WO-15132,Packaging sealer 8,"seal8 upper heater cold, open circuit",Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,6.5
+WO-15302,Reefer 12,rf12 won't clear frost during defrost cycle,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,1.25
+WO-15172,Chiller 1,"ch1 evap ices solid, airflow low",Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,4.75
+WO-15098,Hydraulic press 4,Day shift / P4 won't cycle; left palm switch flaky,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,4.0
+WO-15245,Truck 21,"Coolant down every shift, sweet smell cab",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,1.75
+WO-15298,Reefer 12,"Day shift / Rf12 fan shaft locked, blade won't turn",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,4.0
+WO-15090,Hydraulic press 4,"Repeat call: Press4 growls, milky bubbles in sightglass",Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,3.75
+WO-15340,Truck 22,Repeat call: T22 fuel dripping at tank strap rub mark,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,3.75
+WO-15222,Truck 21,"t21 brake pedal pulse, front rotors runout",Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,4.75
+WO-15334,Truck 22,Ops called. T22 fuel dripping at tank strap rub mark. Checked in place.,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,8.0
+WO-15259,Truck 21,"Power low uphill, boost hose split. Reproduced on site.",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,6.5
+WO-15050,Air compressor 2,"Repeat call: Comp2 runs nonstop, air dumping by unloader",Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,5.5
+WO-15191,Forklift 7,"Battery dies before lunch, cell 4 low SG.",Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,7.5
+WO-15295,Reefer 12,"Evap fan noisy then stops, fuse blown",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,1.75
+WO-15077,Hydraulic press 4,Ram creeps down when parked -- intermittent per operator,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,8.5
+WO-15271,Truck 21,"DEF warning derate, crystallized doser.",Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,4.0
+WO-15192,Forklift 7,fl7 short runtime even after full charge,Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,8.25
+WO-15153,Packaging sealer 8,"Night shift: Cuts halfway thru bag, knife dull",Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,2.0
+WO-15368,Boiler feed pump 2,Day shift / BFP2 vibration high; coupling insert shredded,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,7.5
+WO-15004,Conveyor 3,Ops called. Conv3 squeeling first thing; motor overload kicked. Checked in place.,Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,2.75
+WO-15057,Air compressor 2,Water coming out of air tools -- intermittent per operator,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,5.0
+WO-15338,Truck 22,Day shift / T22 fuel dripping at tank strap rub mark,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,2.25
+WO-15378,Dock leveler 4,Day shift / Dock4 lip cyl hose wet and burst,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,0.5
+WO-15079,Hydraulic press 4,Ram creeps down when parked. Reproduced on site.,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,1.25
+WO-15255,Truck 21,"Power low uphill, boost hose split",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,3.5
+WO-15345,Dust collector 5,Suction weak; filter DP pegged high,Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,1.75
+WO-15204,Forklift 7,Ops called. FL7 wheel stiff turning left and right. Checked in place.,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,2.75
+WO-15268,Truck 21,Day shift / T21 fan clutch won't lock at idle,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,7.5
+WO-15301,Reefer 12,Ice on coil every load; defrost heater open.,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,0.5
+WO-15116,Centrifugal pump 6,"Found: Pump sounds like rocks, inlet basket plugged",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,6.0
+WO-15007,Conveyor 3,"Belt drive shrieks cold, OL opens after 8 sec -- intermittent per operator",Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,5.0
+WO-15064,Air compressor 2,Ops called. C2 hi temp after lunch; cooler furry. Checked in place.,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,4.5
+WO-15357,Dust collector 5,"Pulse cleaning silent, no air at manifold -- intermittent per operator",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,5.0
+WO-15071,Hydraulic press 4,Ram creeps down when parked.,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,4.0
+WO-15109,Centrifugal pump 6,Water dripping around shaft at seal. Reproduced on site.,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,6.5
+WO-15260,Truck 21,"Repeat call: Trk21 hisses under accel, black smoke",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,7.25
+WO-15111,Centrifugal pump 6,"Gravel noise, suction gauge deep vacuum.",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,2.25
+WO-15226,Truck 21,"Found: T21 brake pedal pulse, front rotors runout",Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,7.75
+WO-15197,Forklift 7,"Battery dies before lunch, cell 4 low SG -- intermittent per operator",Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,3.25
+WO-15281,Reefer 12,"Box warms overnight, door gasket daylight.",Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,5.75
+WO-15122,Centrifugal pump 6,p6 spinning; dry casing following drain down,Pump lost prime,Primed the pump casing and vented trapped air.,none,4.75
+WO-15387,Palletizer 9,"Gripper drops carton, suction cups cracked -- intermittent per operator",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,1.5
+WO-15246,Truck 21,"Found: T21 windshield fog oily, heater core damp",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,2.5
+WO-15264,Truck 21,Ops called. T21 fan clutch won't lock at idle. Checked in place.,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,4.5
+WO-15346,Dust collector 5,"Found: DC5 hood barely pulls, bags blinded",Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,2.5
+WO-15242,Truck 21,"t21 windshield fog oily, heater core damp",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,8.25
+WO-15096,Hydraulic press 4,Found: P4 won't cycle; left palm switch flaky,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,2.5
+WO-15284,Reefer 12,Ops called. RF12 door seal torn lower corner. Checked in place.,Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,8.0
+WO-15154,Packaging sealer 8,Ops called. Sealer leaves bags joined with ragged edge. Checked in place.,Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,2.75
+WO-15365,Boiler feed pump 2,Coupling clacks with each revolution,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,5.25
+WO-15108,Centrifugal pump 6,Day shift / P6 puddle below gland when running,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,5.75
+WO-15309,Reefer 12,Ice on coil every load; defrost heater open. Reproduced on site.,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,6.5
+WO-15015,Reefer 12,"Condensing pressure high in afternoon, compressor cycling",Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,5.25
+WO-15188,Forklift 7,"Day shift / FL7 forks sinking, oil wet at lift cyl",Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,2.25
+WO-15335,Truck 22,Diesel wet under tank after fill,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,8.75
+WO-15059,Air compressor 2,Water coming out of air tools. Reproduced on site.,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,6.5
+WO-15289,Reefer 12,"Box warms overnight, door gasket daylight. Reproduced on site.",Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,3.0
+WO-15138,Packaging sealer 8,"Day shift / Seal8 upper heater cold, open circuit",Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,2.25
+WO-15114,Centrifugal pump 6,"Ops called. Pump sounds like rocks, inlet basket plugged. Checked in place.",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,4.5
+WO-15396,Palletizer 9,Found: Pal9 home flag bent away from sensor,Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,2.5
+WO-15053,Air compressor 2,Night shift: Water coming out of air tools,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,2.0
+WO-15065,Air compressor 2,Oil temp climbing until shutdown,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,5.25
+WO-15196,Forklift 7,Found: FL7 short runtime even after full charge,Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,2.5
+WO-15018,Reefer 12,Day shift / Rf12 cuts in/out above 90F; fins packed with fuzz,Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,7.5
+WO-15366,Boiler feed pump 2,Found: BFP2 vibration high; coupling insert shredded,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,6.0
+WO-15055,Air compressor 2,Water coming out of air tools,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,3.5
+WO-15150,Packaging sealer 8,Repeat call: Pk8 web wandering; edge guide roller drags,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,5.5
+WO-15190,Forklift 7,"Repeat call: FL7 forks sinking, oil wet at lift cyl",Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,3.75
+WO-15248,Truck 21,"Day shift / T21 windshield fog oily, heater core damp",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,4.0
+WO-15305,Reefer 12,Ice on coil every load; defrost heater open,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,3.5
+WO-15329,Truck 22,"Pulls right, RF tire edge scrubbed. Reproduced on site.",Front axle alignment out,Adjusted front axle alignment and checked toe.,none,1.25
+WO-15278,Truck 21,Day shift / T21 SCR dose nozzle crusted shut,Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,0.5
+WO-15353,Dust collector 5,"Night shift: Pulse cleaning silent, no air at manifold",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,2.0
+WO-15361,Boiler feed pump 2,Coupling clacks with each revolution.,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,2.25
+WO-15070,Air compressor 2,Repeat call: C2 hi temp after lunch; cooler furry,Oil cooler blocked with dust,Cleaned the oil cooler and verified operating temperature.,none,9.0
+WO-15270,Truck 21,Repeat call: T21 fan clutch won't lock at idle,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,9.0
+WO-15105,Centrifugal pump 6,Water dripping around shaft at seal,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,3.5
+WO-15261,Truck 21,Engine hot only sitting in traffic.,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,2.25
+WO-15146,Packaging sealer 8,Found: Pk8 web wandering; edge guide roller drags,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,2.5
+WO-15342,Dust collector 5,"dc5 hood barely pulls, bags blinded",Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,8.25
+WO-15316,Truck 22,Found: T22 lamps intermittent; 7way pins corroded,Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,6.0
+WO-15087,Hydraulic press 4,Pump whining and fluid foamy -- intermittent per operator,Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,1.5
+WO-15176,Chiller 1,"Found: Ch1 evap ices solid, airflow low",Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,7.75
+WO-15212,Truck 21,trk21 rear brake relay leaks air at rest,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,3.0
+WO-15209,Forklift 7,Hard to steer; steer axle dry and creaks. Reproduced on site.,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,6.5
+WO-15151,Packaging sealer 8,"Cuts halfway thru bag, knife dull.",Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,0.5
+WO-15120,Centrifugal pump 6,"Repeat call: Pump sounds like rocks, inlet basket plugged",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,9.0
+WO-15384,Palletizer 9,"Ops called. Pal9 vacuum won't hold, cups split. Checked in place.",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,8.0
+WO-15136,Packaging sealer 8,"Found: Seal8 upper heater cold, open circuit",Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,0.75
+WO-15030,Conveyor 3,Repeat call: C3 tracking off to operator side under load,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,2.0
+WO-15374,Dock leveler 4,Ops called. Dock4 lip cyl hose wet and burst. Checked in place.,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,6.25
+WO-15306,Reefer 12,Found: Rf12 won't clear frost during defrost cycle,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,4.25
+WO-15166,Chiller 1,"Found: Chlr low flow alarm, basket loaded with scale",Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,6.0
+WO-15143,Packaging sealer 8,Night shift: Film pulling crooked across forming shoulder,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,9.0
+WO-15311,Truck 22,"Trailer lights blink on bumps, socket green.",Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,2.25
+WO-15104,Centrifugal pump 6,Ops called. P6 puddle below gland when running. Checked in place.,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,2.75
+WO-15095,Hydraulic press 4,Two-h& start intermittently ignored,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,1.75
+WO-15083,Hydraulic press 4,Night shift: Pump whining and fluid foamy,Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,7.25
+WO-15308,Reefer 12,Day shift / Rf12 won't clear frost during defrost cycle,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,5.75
+WO-15328,Truck 22,Day shift / T22 uneven front tire wear; toe way off,Front axle alignment out,Adjusted front axle alignment and checked toe.,none,0.5
+WO-15235,Truck 21,"Engine slow crank, grounds green",Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,8.75
+WO-15314,Truck 22,Ops called. T22 lamps intermittent; 7way pins corroded. Checked in place.,Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,4.5
+WO-15217,Truck 21,Air pressure falls parked; hiss at relay -- intermittent per operator,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,6.75
+WO-15051,Air compressor 2,Water coming out of air tools.,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,0.5
+WO-15211,Truck 21,Air pressure falls parked; hiss at relay.,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,2.25
+WO-15325,Truck 22,"Pulls right, RF tire edge scrubbed",Front axle alignment out,Adjusted front axle alignment and checked toe.,none,7.0
+WO-15287,Reefer 12,"Box warms overnight, door gasket daylight -- intermittent per operator",Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,1.5
+WO-15168,Chiller 1,"Day shift / Chlr low flow alarm, basket loaded with scale",Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,7.5
+WO-15326,Truck 22,Found: T22 uneven front tire wear; toe way off,Front axle alignment out,Adjusted front axle alignment and checked toe.,none,7.75
+WO-15040,Conveyor 3,Repeat call: Conv won't go; PE stays made with no box present,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,3.75
+WO-15380,Dock leveler 4,Repeat call: Dock4 lip cyl hose wet and burst,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,2.0
+WO-15286,Reefer 12,Found: RF12 door seal torn lower corner,Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,0.75
+WO-15398,Palletizer 9,Day shift / Pal9 home flag bent away from sensor,Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,4.0
+WO-15149,Packaging sealer 8,Film pulling crooked across forming shoulder. Reproduced on site.,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,4.75
+WO-15202,Forklift 7,fl7 wheel stiff turning left and right,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,1.25
+WO-15350,Dust collector 5,"Repeat call: DC5 hood barely pulls, bags blinded",Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,5.5
+WO-15291,Reefer 12,"Evap fan noisy then stops, fuse blown.",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,7.5
+WO-15344,Dust collector 5,"Ops called. DC5 hood barely pulls, bags blinded. Checked in place.",Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,1.0
+WO-15124,Centrifugal pump 6,Ops called. P6 spinning; dry casing following drain down. Checked in place.,Pump lost prime,Primed the pump casing and vented trapped air.,none,6.25
+WO-15323,Truck 22,"Night shift: Pulls right, RF tire edge scrubbed",Front axle alignment out,Adjusted front axle alignment and checked toe.,none,5.5
+WO-15141,Packaging sealer 8,Film pulling crooked across forming shoulder.,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,7.5
+WO-15158,Packaging sealer 8,Day shift / Sealer leaves bags joined with ragged edge,Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,5.75
+WO-15388,Palletizer 9,"Day shift / Pal9 vacuum won't hold, cups split",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,2.25
+WO-15397,Palletizer 9,"Stops at home, prox never lights -- intermittent per operator",Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,3.25
+WO-15250,Truck 21,"Repeat call: T21 windshield fog oily, heater core damp",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,5.5
+WO-15395,Palletizer 9,"Stops at home, prox never lights",Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,1.75
+WO-15026,Conveyor 3,Found: C3 tracking off to operator side under load,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,7.75
+WO-15236,Truck 21,Found: Trk21 starter drags; batt tests good,Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,0.75
+WO-15303,Reefer 12,Night shift: Ice on coil every load; defrost heater open,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,2.0
+WO-15220,Truck 21,Repeat call: Trk21 rear brake relay leaks air at rest,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,9.0
+WO-15275,Truck 21,"DEF warning derate, crystallized doser",Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,7.0
+WO-15224,Truck 21,"Ops called. T21 brake pedal pulse, front rotors runout. Checked in place.",Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,6.25
+WO-15086,Hydraulic press 4,"Found: Press4 growls, milky bubbles in sightglass",Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,0.75
+WO-15103,Centrifugal pump 6,Night shift: Water dripping around shaft at seal,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,2.0
+WO-15304,Reefer 12,Ops called. Rf12 won't clear frost during defrost cycle. Checked in place.,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,2.75
+WO-15186,Forklift 7,"Found: FL7 forks sinking, oil wet at lift cyl",Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,0.75
+WO-15214,Truck 21,Ops called. Trk21 rear brake relay leaks air at rest. Checked in place.,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,4.5
+WO-15028,Conveyor 3,Day shift / C3 tracking off to operator side under load,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,0.5
+WO-15187,Forklift 7,Mast drifts down with load held still -- intermittent per operator,Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,1.5
+WO-15130,Centrifugal pump 6,Repeat call: P6 spinning; dry casing following drain down,Pump lost prime,Primed the pump casing and vented trapped air.,none,2.0
+WO-15343,Dust collector 5,Night shift: Suction weak; filter DP pegged high,Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,9.0
+WO-15165,Chiller 1,Leaving water too warm; filter delta P high,Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,5.25
+WO-15045,Air compressor 2,Receiver won't build air; unload valve hissing,Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,1.75
+WO-15219,Truck 21,Air pressure falls parked; hiss at relay. Reproduced on site.,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,8.25
+WO-15273,Truck 21,"Night shift: DEF warning derate, crystallized doser",Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,5.5
+WO-15288,Reefer 12,Day shift / RF12 door seal torn lower corner,Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,2.25
+WO-15088,Hydraulic press 4,"Day shift / Press4 growls, milky bubbles in sightglass",Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,2.25
+WO-15058,Air compressor 2,Day shift / Comp2 dryer dewpoint high; drain not spitting,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,5.75
+WO-15180,Chiller 1,"Repeat call: Ch1 evap ices solid, airflow low",Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,2.0
+WO-15091,Hydraulic press 4,Two-hand start intermittently ignored.,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,7.5
+WO-15276,Truck 21,Found: T21 SCR dose nozzle crusted shut,Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,7.75
+WO-15001,Conveyor 3,"Belt drive shrieks cold, OL opens after 8 sec.",Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,0.5
+WO-15164,Chiller 1,"Ops called. Chlr low flow alarm, basket loaded with scale. Checked in place.",Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,4.5
+WO-15352,Dust collector 5,"dc5 solenoid coil open, no bag shake pulses",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,1.25
+WO-15358,Dust collector 5,"Day shift / DC5 solenoid coil open, no bag shake pulses",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,5.75
+WO-15125,Centrifugal pump 6,Motor runs but pump no output after service,Pump lost prime,Primed the pump casing and vented trapped air.,none,7.0
+WO-15167,Chiller 1,Leaving water too warm; filter delta P high -- intermittent per operator,Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,6.75
+WO-15170,Chiller 1,"Repeat call: Chlr low flow alarm, basket loaded with scale",Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,9.0
+WO-15294,Reefer 12,"Ops called. Rf12 fan shaft locked, blade won't turn. Checked in place.",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,1.0
+WO-15128,Centrifugal pump 6,Day shift / P6 spinning; dry casing following drain down,Pump lost prime,Primed the pump casing and vented trapped air.,none,0.5
+WO-15129,Centrifugal pump 6,Motor runs but pump no output after service. Reproduced on site.,Pump lost prime,Primed the pump casing and vented trapped air.,none,1.25
+WO-15074,Hydraulic press 4,Ops called. Press platen sinks slow with valve centered. Checked in place.,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,6.25
+WO-15002,Conveyor 3,conv3 squeeling first thing; motor overload kicked,Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,1.25
+WO-15266,Truck 21,Found: T21 fan clutch won't lock at idle,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,6.0
+WO-15319,Truck 22,"Trailer lights blink on bumps, socket green. Reproduced on site.",Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,8.25
+WO-15179,Chiller 1,Ice on suction tube; evap blocked with frost. Reproduced on site.,Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,1.25
+WO-15307,Reefer 12,Ice on coil every load; defrost heater open -- intermittent per operator,Open defrost heater,Replaced the defrost heater and verified a defrost cycle.,defrost heater,5.0
+WO-15198,Forklift 7,Day shift / FL7 short runtime even after full charge,Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,4.0
+WO-15221,Truck 21,Shakes steering wheel during braking.,Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,4.0
+WO-15016,Reefer 12,Found: Rf12 cuts in/out above 90F; fins packed with fuzz,Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,6.0
+WO-15322,Truck 22,t22 uneven front tire wear; toe way off,Front axle alignment out,Adjusted front axle alignment and checked toe.,none,4.75
+WO-15229,Truck 21,Shakes steering wheel during braking. Reproduced on site.,Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,1.25
+WO-15155,Packaging sealer 8,"Cuts halfway thru bag, knife dull",Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,3.5
+WO-15282,Reefer 12,rf12 door seal torn lower corner,Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,6.5
+WO-15178,Chiller 1,"Day shift / Ch1 evap ices solid, airflow low",Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,0.5
+WO-15223,Truck 21,Night shift: Shakes steering wheel during braking,Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,5.5
+WO-15195,Forklift 7,"Battery dies before lunch, cell 4 low SG",Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,1.75
+WO-15171,Chiller 1,Ice on suction tube; evap blocked with frost.,Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,4.0
+WO-15392,Palletizer 9,pal9 home flag bent away from sensor,Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,8.25
+WO-15005,Conveyor 3,"Belt drive shrieks cold, OL opens after 8 sec",Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,3.5
+WO-15044,Air compressor 2,"Ops called. Comp2 runs nonstop, air dumping by unloader. Checked in place.",Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,1.0
+WO-15299,Reefer 12,"Evap fan noisy then stops, fuse blown. Reproduced on site.",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,4.75
+WO-15230,Truck 21,"Repeat call: T21 brake pedal pulse, front rotors runout",Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,2.0
+WO-15330,Truck 22,Repeat call: T22 uneven front tire wear; toe way off,Front axle alignment out,Adjusted front axle alignment and checked toe.,none,2.0
+WO-15383,Palletizer 9,"Night shift: Gripper drops carton, suction cups cracked",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,7.25
+WO-15042,Air compressor 2,"comp2 runs nonstop, air dumping by unloader",Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,8.25
+WO-15313,Truck 22,"Night shift: Trailer lights blink on bumps, socket green",Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,3.75
+WO-15032,Conveyor 3,conv won't go; pe stays made with no box present,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,6.5
+WO-15327,Truck 22,"Pulls right, RF tire edge scrubbed -- intermittent per operator",Front axle alignment out,Adjusted front axle alignment and checked toe.,none,8.5
+WO-15023,Conveyor 3,Night shift: Belt walks left and rubs guard,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,5.5
+WO-15297,Reefer 12,"Evap fan noisy then stops, fuse blown -- intermittent per operator",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,3.25
+WO-15247,Truck 21,"Coolant down every shift, sweet smell cab -- intermittent per operator",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,3.25
+WO-15362,Boiler feed pump 2,bfp2 vibration high; coupling insert shredded,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,3.0
+WO-15256,Truck 21,"Found: Trk21 hisses under accel, black smoke",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,4.25
+WO-15082,Hydraulic press 4,"press4 growls, milky bubbles in sightglass",Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,6.5
+WO-15131,Packaging sealer 8,Top seal peels apart; jaw not warming.,Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,5.75
+WO-15031,Conveyor 3,Cartons stack at photoeye though belt clear.,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,5.75
+WO-15355,Dust collector 5,"Pulse cleaning silent, no air at manifold",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,3.5
+WO-15022,Conveyor 3,c3 tracking off to operator side under load,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,4.75
+WO-15033,Conveyor 3,Night shift: Cartons stack at photoeye though belt clear,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,7.25
+WO-15148,Packaging sealer 8,Day shift / Pk8 web wandering; edge guide roller drags,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,4.0
+WO-15048,Air compressor 2,"Day shift / Comp2 runs nonstop, air dumping by unloader",Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,4.0
+WO-15134,Packaging sealer 8,"Ops called. Seal8 upper heater cold, open circuit. Checked in place.",Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,8.0
+WO-15008,Conveyor 3,Day shift / Conv3 squeeling first thing; motor overload kicked,Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,5.75
+WO-15193,Forklift 7,"Night shift: Battery dies before lunch, cell 4 low SG",Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,9.0
+WO-15200,Forklift 7,Repeat call: FL7 short runtime even after full charge,Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,5.5
+WO-15253,Truck 21,"Night shift: Power low uphill, boost hose split",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,2.0
+WO-15339,Truck 22,Diesel wet under tank after fill. Reproduced on site.,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,3.0
+WO-15073,Hydraulic press 4,Night shift: Ram creeps down when parked,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,5.5
+WO-15243,Truck 21,"Night shift: Coolant down every shift, sweet smell cab",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,9.0
+WO-15140,Packaging sealer 8,"Repeat call: Seal8 upper heater cold, open circuit",Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,3.75
+WO-15336,Truck 22,Found: T22 fuel dripping at tank strap rub mark,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,0.75
+WO-15227,Truck 21,Shakes steering wheel during braking -- intermittent per operator,Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,8.5
+WO-15173,Chiller 1,Night shift: Ice on suction tube; evap blocked with frost,Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,5.5
+WO-15244,Truck 21,"Ops called. T21 windshield fog oily, heater core damp. Checked in place.",Leaking heater core,Replaced the heater core and pressure-tested the cooling system.,heater core,1.0
+WO-15199,Forklift 7,"Battery dies before lunch, cell 4 low SG. Reproduced on site.",Failed battery cell,Replaced the failed battery cell and equalized the pack.,battery cell,4.75
+WO-15163,Chiller 1,Night shift: Leaving water too warm; filter delta P high,Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,3.75
+WO-15085,Hydraulic press 4,Pump whining & fluid foamy,Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,8.75
+WO-15160,Packaging sealer 8,Repeat call: Sealer leaves bags joined with ragged edge,Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,7.25
+WO-15159,Packaging sealer 8,"Cuts halfway thru bag, knife dull. Reproduced on site.",Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,6.5
+WO-15121,Centrifugal pump 6,Motor runs but pump no output after service.,Pump lost prime,Primed the pump casing and vented trapped air.,none,4.0
+WO-15364,Boiler feed pump 2,Ops called. BFP2 vibration high; coupling insert shredded. Checked in place.,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,4.5
+WO-15375,Dock leveler 4,Lip won't extend but deck raises,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,7.0
+WO-15257,Truck 21,"Power low uphill, boost hose split -- intermittent per operator",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,5.0
+WO-15279,Truck 21,"DEF warning derate, crystallized doser. Reproduced on site.",Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,1.25
+WO-15092,Hydraulic press 4,p4 won't cycle; left palm switch flaky,Worn left palm switch contacts,Replaced the left palm switch and verified both start inputs.,palm switch,8.25
+WO-15369,Boiler feed pump 2,Coupling clacks with each revolution. Reproduced on site.,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,8.25
+WO-15258,Truck 21,"Day shift / Trk21 hisses under accel, black smoke",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,5.75
+WO-15206,Forklift 7,Found: FL7 wheel stiff turning left and right,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,4.25
+WO-15152,Packaging sealer 8,sealer leaves bags joined with ragged edge,Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,1.25
+WO-15285,Reefer 12,"Box warms overnight, door gasket daylight",Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,8.75
+WO-15240,Truck 21,Repeat call: Trk21 starter drags; batt tests good,Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,3.75
+WO-15038,Conveyor 3,Day shift / Conv won't go; PE stays made with no box present,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,2.25
+WO-15025,Conveyor 3,Belt walks left & rubs guard,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,7.0
+WO-15203,Forklift 7,Night shift: Hard to steer; steer axle dry and creaks,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,2.0
+WO-15386,Palletizer 9,"Found: Pal9 vacuum won't hold, cups split",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,0.75
+WO-15052,Air compressor 2,comp2 dryer dewpoint high; drain not spitting,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,1.25
+WO-15078,Hydraulic press 4,Day shift / Press platen sinks slow with valve centered,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,0.5
+WO-15254,Truck 21,"Ops called. Trk21 hisses under accel, black smoke. Checked in place.",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,2.75
+WO-15272,Truck 21,t21 scr dose nozzle crusted shut,Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,4.75
+WO-15147,Packaging sealer 8,Film pulling crooked across forming shoulder -- intermittent per operator,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,3.25
+WO-15393,Palletizer 9,"Night shift: Stops at home, prox never lights",Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,9.0
+WO-15315,Truck 22,"Trailer lights blink on bumps, socket green",Corroded trailer electrical socket,Replaced the trailer socket and checked all light circuits.,7-way socket,5.25
+WO-15089,Hydraulic press 4,Pump whining and fluid foamy. Reproduced on site.,Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,3.0
+WO-15274,Truck 21,Ops called. T21 SCR dose nozzle crusted shut. Checked in place.,Blocked DEF injector,Replaced the DEF injector and verified dosing.,DEF injector,6.25
+WO-15072,Hydraulic press 4,press platen sinks slow with valve centered,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,4.75
+WO-15101,Centrifugal pump 6,Water dripping around shaft at seal.,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,0.5
+WO-15010,Conveyor 3,Repeat call: Conv3 squeeling first thing; motor overload kicked,Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,7.25
+WO-15252,Truck 21,"trk21 hisses under accel, black smoke",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,1.25
+WO-15034,Conveyor 3,Ops called. Conv won't go; PE stays made with no box present. Checked in place.,Dirty photoeye lens,Cleaned the photoeye lens and realigned the reflector.,none,8.0
+WO-15208,Forklift 7,Day shift / FL7 wheel stiff turning left and right,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,5.75
+WO-15231,Truck 21,"Engine slow crank, grounds green.",Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,5.75
+WO-15331,Truck 22,Diesel wet under tank after fill.,Fuel tank abrasion hole,Replaced the fuel tank and installed strap isolators.,fuel tank; isolators,5.75
+WO-15389,Palletizer 9,"Gripper drops carton, suction cups cracked. Reproduced on site.",Cracked vacuum suction cups,Replaced the suction cups and checked vacuum hold.,suction cups,3.0
+WO-15162,Chiller 1,"chlr low flow alarm, basket loaded with scale",Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,3.0
+WO-15292,Reefer 12,"rf12 fan shaft locked, blade won't turn",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,8.25
+WO-15225,Truck 21,Shakes steering wheel during braking,Warped front brake rotors,Replaced the front brake rotors and checked runout.,rotor pair,7.0
+WO-15185,Forklift 7,Mast drifts down with load held still,Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,8.75
+WO-15290,Reefer 12,Repeat call: RF12 door seal torn lower corner,Damaged door gasket,Replaced the door gasket and checked the seal.,door gasket,3.75
+WO-15237,Truck 21,"Engine slow crank, grounds green -- intermittent per operator",Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,1.5
+WO-15041,Air compressor 2,Receiver won't build air; unload valve hissing.,Unloader valve stuck open,Replaced the unloader valve and checked receiver pressure.,unloader valve,7.5
+WO-15251,Truck 21,"Power low uphill, boost hose split.",Split charge-air hose,Replaced the charge-air hose and checked boost pressure.,charge-air hose,0.5
+WO-15215,Truck 21,Air pressure falls parked; hiss at relay,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,5.25
+WO-15234,Truck 21,Ops called. Trk21 starter drags; batt tests good. Checked in place.,Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,8.0
+WO-15296,Reefer 12,"Found: Rf12 fan shaft locked, blade won't turn",Seized evaporator fan bearing,Replaced the evaporator fan motor and checked airflow.,fan motor,2.5
+WO-15119,Centrifugal pump 6,"Gravel noise, suction gauge deep vacuum. Reproduced on site.",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,8.25
+WO-15216,Truck 21,Found: Trk21 rear brake relay leaks air at rest,Brake relay valve leak,Replaced the brake relay valve and performed a leak test.,relay valve,6.0
+WO-15262,Truck 21,t21 fan clutch won't lock at idle,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,3.0
+WO-15157,Packaging sealer 8,"Cuts halfway thru bag, knife dull -- intermittent per operator",Worn cutoff blade,Replaced the cutoff blade and checked cut quality.,cutoff blade,5.0
+WO-15115,Centrifugal pump 6,"Gravel noise, suction gauge deep vacuum",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,5.25
+WO-15161,Chiller 1,Leaving water too warm; filter delta P high.,Clogged water filter,Cleaned the water filter and checked chilled-water flow.,filter gasket,2.25
+WO-15182,Forklift 7,"fl7 forks sinking, oil wet at lift cyl",Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,6.5
+WO-15106,Centrifugal pump 6,Found: P6 puddle below gland when running,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,4.25
+WO-15118,Centrifugal pump 6,"Day shift / Pump sounds like rocks, inlet basket plugged",Blocked suction strainer,Cleaned the suction strainer and confirmed flow.,none,7.5
+WO-15177,Chiller 1,Ice on suction tube; evap blocked with frost -- intermittent per operator,Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,8.5
+WO-15135,Packaging sealer 8,Top seal peels apart; jaw not warming,Upper heater element burned out,Replaced the upper heater element and checked jaw temperature.,heater element,8.75
+WO-15201,Forklift 7,Hard to steer; steer axle dry and creaks.,Dry steering kingpins,Lubricated the steering kingpins and checked steering effort.,grease,0.5
+WO-15144,Packaging sealer 8,Ops called. Pk8 web wandering; edge guide roller drags. Checked in place.,Guide roller bearing seized,Replaced the guide roller bearing and centered the film.,roller bearing,1.0
+WO-15183,Forklift 7,Night shift: Mast drifts down with load held still,Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,7.25
+WO-15363,Boiler feed pump 2,Night shift: Coupling clacks with each revolution,Worn flexible coupling insert,Replaced the coupling insert and aligned the shafts.,coupling insert,3.75
+WO-15239,Truck 21,"Engine slow crank, grounds green. Reproduced on site.",Corroded engine ground cable,Replaced the engine ground cable and checked cranking voltage.,ground cable,3.0
+WO-15174,Chiller 1,"Ops called. Ch1 evap ices solid, airflow low. Checked in place.",Evaporator fan motor failed,Replaced the evaporator fan motor and defrosted the coil.,fan motor,6.25
+WO-15060,Air compressor 2,Repeat call: Comp2 dryer dewpoint high; drain not spitting,Automatic condensate drain stuck,Replaced the automatic drain and drained the receiver.,drain assembly,7.25
+WO-15394,Palletizer 9,Ops called. Pal9 home flag bent away from sensor. Checked in place.,Bent home sensor flag,Straightened the home sensor flag and checked detection.,none,1.0
+WO-15189,Forklift 7,Mast drifts down with load held still. Reproduced on site.,Lift cylinder rod seal leaking,Replaced the lift cylinder rod seal and checked mast hold.,rod seal,3.0
+WO-15356,Dust collector 5,"Found: DC5 solenoid coil open, no bag shake pulses",Failed pulse solenoid coil,Replaced the pulse solenoid coil and verified cleaning pulses.,solenoid coil,4.25
+WO-15076,Hydraulic press 4,Found: Press platen sinks slow with valve centered,Cylinder piston seal bypass,Replaced the piston seals and checked ram hold.,seal kit,7.75
+WO-15349,Dust collector 5,Suction weak; filter DP pegged high. Reproduced on site.,Dust filter bags clogged,Replaced the filter bags and checked suction.,filter bags,4.75
+WO-15029,Conveyor 3,Belt walks left and rubs guard. Reproduced on site.,Skewed tail roller,Squared the tail roller and adjusted belt tracking.,none,1.25
+WO-15009,Conveyor 3,"Belt drive shrieks cold, OL opens after 8 sec. Reproduced on site.",Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,6.5
+WO-15123,Centrifugal pump 6,Night shift: Motor runs but pump no output after service,Pump lost prime,Primed the pump casing and vented trapped air.,none,5.5
+WO-15081,Hydraulic press 4,Pump whining and fluid foamy.,Suction hose drawing air,Replaced the suction hose and bled the hydraulic circuit.,suction hose,5.75
+WO-15019,Reefer 12,"Condensing pressure high in afternoon, compressor cycling. Reproduced on site.",Blocked condenser fins,Cleaned the condenser fins and verified stable head pressure.,coil cleaner,8.25
+WO-15377,Dock leveler 4,Lip won't extend but deck raises -- intermittent per operator,Ruptured lip cylinder hose,Replaced the lip cylinder hose and checked lip travel.,hydraulic hose,8.5
+WO-15267,Truck 21,Engine hot only sitting in traffic -- intermittent per operator,Failed radiator fan clutch,Replaced the radiator fan clutch and checked idle temperature.,fan clutch,6.75
+WO-15006,Conveyor 3,Found: Conv3 squeeling first thing; motor overload kicked,Seized drive-end bearing,Replaced the drive-end bearing and aligned the pulley.,6205 bearing,4.25
+WO-15107,Centrifugal pump 6,Water dripping around shaft at seal -- intermittent per operator,Mechanical seal worn,Replaced the mechanical seal and checked for leakage.,mechanical seal,5.0

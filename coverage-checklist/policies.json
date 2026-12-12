@@ -1,0 +1,206 @@
+{
+  "H": [
+    {
+      "id": "H01",
+      "head": "Residence and other structures",
+      "text": "The insured premises include the occupied house, its fixtures and a detached garage. Only causes listed below qualify."
+    },
+    {
+      "id": "H02",
+      "head": "Fire and smoke damage",
+      "text": "We cover accidental burning of the home or contents and smoke residue deposited indoors by a sudden fire, including a nearby wildfire."
+    },
+    {
+      "id": "H03",
+      "head": "Lightning and electronics",
+      "text": "A direct lightning strike that ruins household appliances or electronics is covered. A routine utility surge is excluded."
+    },
+    {
+      "id": "H04",
+      "head": "Falling trees and branches",
+      "text": "We cover physical damage to a house, garage or carport struck by a falling tree or limb. Clearing a tree that hits no structure is excluded."
+    },
+    {
+      "id": "H05",
+      "head": "Wind and hail",
+      "text": "We cover a storm that tears off siding, shatters windows or damages roofing with wind or hail. Roof settlement follows H16."
+    },
+    {
+      "id": "H06",
+      "head": "Burst pipes and appliance leaks",
+      "text": "We cover damage to floors, walls or furniture from a sudden escape of water from indoor plumbing or a household appliance. Repair of the failed part is excluded."
+    },
+    {
+      "id": "H07",
+      "head": "Theft of belongings",
+      "text": "We cover personal possessions stolen from inside the residence. A missing item with no evidence of theft does not qualify."
+    },
+    {
+      "id": "H08",
+      "head": "Temporary housing",
+      "text": "Hotel expenses are covered only while a listed loss makes the residence unsafe to occupy. Voluntary relocation is excluded."
+    },
+    {
+      "id": "H09",
+      "head": "Flood and runoff exclusion",
+      "text": "Overflow of a creek, river or lake and surface water flowing across the ground into a building are excluded, even during a rainstorm."
+    },
+    {
+      "id": "H10",
+      "head": "Earth movement exclusion",
+      "text": "There is no coverage for earthquake damage, landslides, sinkholes or soil movement that cracks a foundation."
+    },
+    {
+      "id": "H11",
+      "head": "Slow leaks and rot exclusion",
+      "text": "Repeated seepage, decay and mold from long-term moisture are excluded. A damp area of unknown origin requires a cause and timeline review."
+    },
+    {
+      "id": "H12",
+      "head": "Vandalism during vacancy",
+      "text": "We cover deliberate defacement by strangers unless the dwelling has been empty for more than 60 consecutive days. Confirm the vacancy period."
+    },
+    {
+      "id": "H13",
+      "head": "Wear and maintenance",
+      "text": "Worn shingles, rust and deterioration from age alone are excluded. Scheduled upkeep is the owner's expense."
+    },
+    {
+      "id": "H14",
+      "head": "Freezing condition",
+      "text": "Damage from frozen plumbing is covered only if the owner kept the heat on or drained the lines during an absence."
+    },
+    {
+      "id": "H15",
+      "head": "Water backup endorsement",
+      "text": "We cover up to $5,000 of interior damage from sewage or water reversing through a drain or from sump pump failure. The flood exclusion still applies."
+    },
+    {
+      "id": "H16",
+      "head": "Roof actual cash value endorsement",
+      "text": "Settlement for a covered loss to roof shingles is limited to actual cash value. We subtract depreciation for age and condition from replacement cost."
+    },
+    {
+      "id": "H17",
+      "head": "Rain entry rule",
+      "text": "Indoor rain damage qualifies only if the storm first created an opening in the exterior. Rain through a window left open is excluded."
+    },
+    {
+      "id": "H18",
+      "head": "Notice and documentation",
+      "text": "The homeowner must report damage promptly, keep receipts for emergency repairs and make affected rooms available for inspection."
+    },
+    {
+      "id": "H19",
+      "head": "Personal liability",
+      "text": "We cover liability for unintentional injury to visitors on the premises when the insured is legally responsible. Establish responsibility before settlement."
+    },
+    {
+      "id": "H20",
+      "head": "Home office endorsement",
+      "text": "Equipment used for paid work is covered for theft inside the home only when owned by the insured. Employer property is excluded."
+    }
+  ],
+  "A": [
+    {
+      "id": "A01",
+      "head": "Listed vehicles and drivers",
+      "text": "This contract applies to the personal vehicle on the schedule and anyone driving it with the owner's permission. Unauthorized use by a driver is excluded from driver benefits."
+    },
+    {
+      "id": "A02",
+      "head": "Collision with vehicles and objects",
+      "text": "We cover accidental impact damage to the listed car from striking another vehicle, a fence, a pole or any other stationary object. A rollover also qualifies."
+    },
+    {
+      "id": "A03",
+      "head": "Animal contact",
+      "text": "Comprehensive protection pays for direct contact between the car and wildlife or a domestic animal."
+    },
+    {
+      "id": "A04",
+      "head": "Vehicle theft",
+      "text": "We cover a stolen automobile and missing factory parts after a theft. Report the incident to law enforcement and retain the report number."
+    },
+    {
+      "id": "A05",
+      "head": "Glass endorsement",
+      "text": "A windshield chip or fracture caused by flying gravel is covered without a deductible. Preexisting cracks are excluded."
+    },
+    {
+      "id": "A06",
+      "head": "Weather and falling objects",
+      "text": "We cover hail dents, windblown debris and roof damage from a falling branch or other object hitting the vehicle."
+    },
+    {
+      "id": "A07",
+      "head": "Vehicle fire",
+      "text": "We cover accidental engine fires and damage to the passenger compartment from flames. Mechanical repairs unrelated to combustion are excluded."
+    },
+    {
+      "id": "A08",
+      "head": "Flooded vehicles",
+      "text": "We cover water damage from a rising river or street flooding when the car was parked. Driving into standing floodwater is excluded."
+    },
+    {
+      "id": "A09",
+      "head": "Damage to another person's property",
+      "text": "We pay for damage the insured driver is legally responsible for causing to someone else's car or property. Liability must be established."
+    },
+    {
+      "id": "A10",
+      "head": "Medical payments",
+      "text": "We cover reasonable treatment costs for a passenger hurt in an accident in the listed car. Illness unrelated to a crash is excluded."
+    },
+    {
+      "id": "A11",
+      "head": "Breakdown exclusion",
+      "text": "Failure of an engine, transmission or battery from an internal mechanical or electrical defect is excluded."
+    },
+    {
+      "id": "A12",
+      "head": "Tires and routine upkeep",
+      "text": "We exclude worn tires, routine brake service and oil changes. A tire puncture alone is also excluded."
+    },
+    {
+      "id": "A13",
+      "head": "Personal items exclusion",
+      "text": "We do not pay for loose belongings such as a computer, handbag or phone taken from the car."
+    },
+    {
+      "id": "A14",
+      "head": "Delivery and rideshare exclusion",
+      "text": "A crash during a paid food delivery or an active fare is excluded. Personal trips while the driver is off duty remain eligible for collision protection."
+    },
+    {
+      "id": "A15",
+      "head": "Track use exclusion",
+      "text": "We exclude damage during timed racing, competitive driving or practice on a closed speedway."
+    },
+    {
+      "id": "A16",
+      "head": "Rental reimbursement endorsement",
+      "text": "We pay for a temporary rental car up to $40 per day only during repairs for a covered accident. Verify why the vehicle is in the shop."
+    },
+    {
+      "id": "A17",
+      "head": "Roadside assistance endorsement",
+      "text": "We cover one tow to a repair facility after a breakdown or accident, up to 25 miles. Additional mileage is the driver's expense."
+    },
+    {
+      "id": "A18",
+      "head": "Vandalism",
+      "text": "We cover intentional scratches to paint or broken side mirrors caused by someone outside the insured household."
+    },
+    {
+      "id": "A19",
+      "head": "Claim conditions",
+      "text": "Tell us when and where the incident happened. Preserve repair estimates and give us a chance to inspect the car before disposal."
+    },
+    {
+      "id": "A20",
+      "head": "Custom parts endorsement",
+      "text": "Aftermarket wheels and audio systems qualify for theft protection only if listed separately on the equipment schedule."
+    }
+  ]
+}
