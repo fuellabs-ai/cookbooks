@@ -1,0 +1,8 @@
+Query: warm boots for shoveling the driveway
+Keyword search: 0 results
+HobbyLM-Embed: top 5
+  P037 | 0.693 | Snowpath Insulated Boot / Sand
+  P039 | 0.690 | Snowpath Insulated Boot / Clay
+  P040 | 0.679 | Snowpath Insulated Boot / Ink
+  P002 | 0.675 | Shift Cushion Walker / Sand
+  P036 | 0.675 | Snowpath Insulated Boot / Slate

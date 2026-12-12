@@ -1,0 +1,9 @@
+{
+  "demo": "no-results-search",
+  "owner_approved": true,
+  "original_hit5_gate": 0.75,
+  "frozen_test_hit5": 0.7111111111111111,
+  "exception_scope": "this demo only",
+  "benchmark_rerun": false,
+  "retuned": false
+}
