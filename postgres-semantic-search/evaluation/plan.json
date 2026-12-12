@@ -1,0 +1,18 @@
+{
+  "model": "harims95/hobbylm-embed-140m",
+  "revision": "ea708cee107818fa0c1871eebd26d82a1e3fb1aa",
+  "dimensions": 512,
+  "split": {
+    "DEV": 20,
+    "TEST": 60
+  },
+  "gate": "TEST pgvector cosine HNSW Hit@5 >= .75; report regardless",
+  "embed": "subject + newline + body; passage/query prefixes; unit norm; CPU four threads; HNSW m=16 ef_construction=64 ef_search=100; LIMIT 10 ordered by cosine distance; exact scan diagnostic separately",
+  "full_text": "generated tsvector english on subject + body; GIN; websearch_to_tsquery('english', raw query); ts_rank_cd descending, id ascending; no query rewriting",
+  "ilike": "OR of literal ILIKE substrings for unique lowercase alphanumeric query tokens >=2 chars excluding the frozen stopword list; rank by number of matching tokens then id; no synonym expansion",
+  "ilike_stopwords": "a an and are as at be been being but by can could did do does for from had has have how i if in into is it its me my of on or our please s so some that the their them there these they this to too us was we were what when where which who why will with would you your anyone customer asking request wants asking find looking feature person user users",
+  "hybrid": "predeclared diagnostic only: RRF k=60, top 50 vector plus top 50 full-text, equal weights. Include recipe only if DEV improves Hit@5 or recall@10 without reducing other metric and TEST confirms same criterion. No tuning.",
+  "latency": "model cold load excluded and reported separately; warmed per-query CPU encoding plus SQL measured end-to-end; DB retrieval measured separately on open connection, fetch included. One untimed warmup then 5 measured repeats per query, alternating method order; report median/p95 across per-query medians. Raw SQL/query latency logs saved. No DB connection/network setup included.",
+  "labels": "All 20 email IDs in an authored intent family are relevant. recall@10 denominator is 20, theoretical ceiling .5; no normalized recall. Subjects/body only searched; intent metadata never ingested.",
+  "limitations": "50 authored intent families, 20 stylistic/context variants each, correlated synthetic inbox. DEV and TEST use disjoint query intent families; corpus contains every family. 60 paraphrases, 20 lexical controls. No claim of independent real incidents, representative production accuracy or performance."
+}

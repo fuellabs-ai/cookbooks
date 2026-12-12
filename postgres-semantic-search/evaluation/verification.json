@@ -1,0 +1,23 @@
+{
+  "python": "3.12.13",
+  "cpu": "Apple M4",
+  "threads": 4,
+  "postgres": "16.16 (private source build)",
+  "pgvector": "0.8.1",
+  "compose": "not executed: Docker unavailable; official image multiarchitecture manifest resolved and digest pinned",
+  "fresh_venv": true,
+  "pip_check": "No broken requirements found.",
+  "real_ingest": 1000,
+  "repeat_ingest_skipped": 1000,
+  "smoke_tests": 15,
+  "evaluation_before_cookbook": true,
+  "no_page": true,
+  "no_deploy": true,
+  "no_commit": true,
+  "packaged_evaluator_reproduction": "all DEV/TEST Hit@1, Hit@5 and recall@10 values reproduced exactly",
+  "existing_table_snippet": "15 lines applied and prepared lookup parsed in Postgres",
+  "compose_validation": "YAML parsed; required credential/bind variables and pinned image digest checked; Docker runtime unavailable",
+  "temporary_venv_deleted": true,
+  "private_postgres_stopped_and_build_deleted": true,
+  "source_database_services_untouched": true
+}
