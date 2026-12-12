@@ -1,0 +1,904 @@
+[
+  {
+    "sample": "ecommerce_supplier_spec",
+    "response": {
+      "counts": {
+        "changed": 5,
+        "added": 0,
+        "removed": 0,
+        "reworded": 3,
+        "unchanged": 7
+      },
+      "word_diff_lines": 16,
+      "pairs": [
+        {
+          "label": "unchanged",
+          "old": "[Sample data: fictional supplier spec sheet for the Ridgeline 750 bottle by Karst Goods]",
+          "new": "[Sample data: fictional supplier spec sheet for the Ridgeline 750 bottle by Karst Goods]",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Product: Ridgeline 750, insulated steel bottle",
+          "new": "Product: Ridgeline 750, insulated steel bottle",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Capacity: 750 ml",
+          "new": "Capacity: 750 ml",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Body material: 18/8 stainless steel with a powder-coated finish",
+          "new": "Body material: 18/8 stainless steel with a powder-coated finish",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Empty weight: 340 g",
+          "new": "Empty weight: 340 g",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Packaging: individual boxes, 24 units per carton",
+          "new": "Packaging: individual boxes, 24 units per carton",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Warranty: 2 years against manufacturing defects",
+          "new": "Warranty: 2 years against manufacturing defects",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "reworded",
+          "old": "Certifications: FDA food contact compliant",
+          "new": "Certifications: compliant with FDA food contact requirements",
+          "similarity": 0.9748606085777283,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "Dimensions: 26.5 cm tall, 7.2 cm diameter",
+          "new": "Dimensions: 27.5 cm tall, 7.2 cm diameter",
+          "similarity": 0.9713709950447083,
+          "reason": "numbers/dates differ (old: 26.5 | new: 27.5)"
+        },
+        {
+          "label": "changed",
+          "old": "Lead time: 45 days from confirmed purchase order",
+          "new": "Lead time: 60 days from confirmed purchase order",
+          "similarity": 0.9683887958526611,
+          "reason": "numbers/dates differ (old: 45 | new: 60)"
+        },
+        {
+          "label": "changed",
+          "old": "Minimum order quantity: 500 units",
+          "new": "Minimum order quantity: 250 units",
+          "similarity": 0.9472349882125854,
+          "reason": "numbers/dates differ (old: 500 | new: 250)"
+        },
+        {
+          "label": "reworded",
+          "old": "Colors available: slate, moss, sand",
+          "new": "Available colors: sand, slate and moss",
+          "similarity": 0.9441317915916443,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Insulation: keeps drinks cold for 24 hours and hot for 12 hours",
+          "new": "Insulation performance: cold drinks stay cold for 24 hours, hot drinks stay hot for 12 hours",
+          "similarity": 0.9415994882583618,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "Care: hand wash only, do not use in a microwave",
+          "new": "Care instructions: hand wash only, keep away from microwave ovens",
+          "similarity": 0.9255357384681702,
+          "reason": "claim words differ (old: negation | new: none)"
+        },
+        {
+          "label": "changed",
+          "old": "Lid material: polypropylene, BPA free",
+          "new": "Lid material: bamboo with a silicone gasket",
+          "similarity": 0.7830824851989746,
+          "reason": "claim words differ (old: free | new: none)"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Lid material: polypropylene, BPA free",
+        "new": "Lid material: bamboo with a silicone gasket",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Dimensions: 26.5 cm tall, 7.2 cm diameter",
+        "new": "Dimensions: 27.5 cm tall, 7.2 cm diameter",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Minimum order quantity: 500 units",
+        "new": "Minimum order quantity: 250 units",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Lead time: 45 days from confirmed purchase order",
+        "new": "Lead time: 60 days from confirmed purchase order",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Insulation: keeps drinks cold for 24 hours and hot for 12 hours",
+        "new": "Insulation performance: cold drinks stay cold for 24 hours, hot drinks stay hot for 12 hours",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Colors available: slate, moss, sand",
+        "new": "Available colors: sand, slate and moss",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Certifications: FDA food contact compliant",
+        "new": "Certifications: compliant with FDA food contact requirements",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Care: hand wash only, do not use in a microwave",
+        "new": "Care instructions: hand wash only, keep away from microwave ovens",
+        "kind": "same",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "gtm_pricing_page",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 5,
+        "removed": 0,
+        "reworded": 5,
+        "unchanged": 15
+      },
+      "word_diff_lines": 19,
+      "pairs": [
+        {
+          "label": "unchanged",
+          "old": "[Sample data: fictional pricing page for Nimbus Metrics, a made-up analytics tool]",
+          "new": "[Sample data: fictional pricing page for Nimbus Metrics, a made-up analytics tool]",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Nimbus Metrics pricing",
+          "new": "Nimbus Metrics pricing",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Starter plan",
+          "new": "Starter plan",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "$29 per month.",
+          "new": "$29 per month.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Includes 3 dashboards and email support.",
+          "new": "Includes 3 dashboards and email support.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Growth plan",
+          "new": "Growth plan",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Track up to 100,000 events per month.",
+          "new": "Track up to 100,000 events per month.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Includes unlimited dashboards and priority email support.",
+          "new": "Includes unlimited dashboards and priority email support.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Adds retention reports and cohort analysis.",
+          "new": "Adds retention reports and cohort analysis.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Enterprise plan",
+          "new": "Enterprise plan",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Custom pricing.",
+          "new": "Custom pricing.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Includes SSO, audit logs and a dedicated manager.",
+          "new": "Includes SSO, audit logs and a dedicated manager.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Data retention up to 3 years.",
+          "new": "Data retention up to 3 years.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Why teams choose Nimbus",
+          "new": "Why teams choose Nimbus",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "All plans include unlimited seats.",
+          "new": "All plans include unlimited seats.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "reworded",
+          "old": "Setup takes less than 15 minutes.",
+          "new": "Setup takes under 15 minutes.",
+          "similarity": 0.9821233749389648,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "$79 per month.",
+          "new": "$89 per month.",
+          "similarity": 0.9576528072357178,
+          "reason": "numbers/dates differ (old: $79 | new: $89)"
+        },
+        {
+          "label": "changed",
+          "old": "Track up to 10,000 events per month.",
+          "new": "Track unlimited events per month.",
+          "similarity": 0.9325433969497681,
+          "reason": "numbers/dates differ (old: 10,000 | new: none)"
+        },
+        {
+          "label": "reworded",
+          "old": "Contact sales for a quote.",
+          "new": "Get in touch with our sales team for a quote.",
+          "similarity": 0.9248706698417664,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "30-day free trial.",
+          "new": "Free trial lasts 30 days.",
+          "similarity": 0.9208143949508667,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "No credit card required.",
+          "new": "Credit card not needed.",
+          "similarity": 0.9174368381500244,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Nimbus processes events in real time.",
+          "new": "Events are processed by Nimbus as they happen.",
+          "similarity": 0.9128684401512146,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Scale plan",
+          "similarity": null,
+          "reason": "no close match in old"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "$199 per month.",
+          "similarity": null,
+          "reason": "no close match in old"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Everything in Growth, with data residency in EU and US regions.",
+          "similarity": null,
+          "reason": "no close match in old"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "A named onboarding contact is included.",
+          "similarity": null,
+          "reason": "no close match in old"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Nimbus is SOC 2 Type II certified.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Track up to 10,000 events per month.",
+        "new": "Track unlimited events per month.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "$79 per month.",
+        "new": "$89 per month.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "",
+        "new": "Scale plan",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "$199 per month.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Everything in Growth, with data residency in EU and US regions.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "A named onboarding contact is included.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Nimbus is SOC 2 Type II certified.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "30-day free trial.",
+        "new": "Free trial lasts 30 days.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "No credit card required.",
+        "new": "Credit card not needed.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Contact sales for a quote.",
+        "new": "Get in touch with our sales team for a quote.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Nimbus processes events in real time.",
+        "new": "Events are processed by Nimbus as they happen.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Setup takes less than 15 minutes.",
+        "new": "Setup takes under 15 minutes.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "npd_product_brief",
+    "response": {
+      "counts": {
+        "changed": 1,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 11
+      },
+      "word_diff_lines": 10,
+      "pairs": [
+        {
+          "label": "unchanged",
+          "old": "[Sample data: fictional front-of-pack label copy for the Morning Blend granola by Willow and Oat]",
+          "new": "[Sample data: fictional front-of-pack label copy for the Morning Blend granola by Willow and Oat]",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Morning Blend granola, front of pack",
+          "new": "Morning Blend granola, front of pack",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Tagline: Start your morning the slow way.",
+          "new": "Tagline: Start your morning the slow way.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Sub-line: Toasted oats with maple and sea salt.",
+          "new": "Sub-line: Toasted oats with maple and sea salt.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Front claims:",
+          "new": "Front claims:",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "High in fiber.",
+          "new": "High in fiber.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Contains whole grains.",
+          "new": "Contains whole grains.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Nutrition callout:",
+          "new": "Nutrition callout:",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Allergen note:",
+          "new": "Allergen note:",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Contains oats.",
+          "new": "Contains oats.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Back of pack teaser:",
+          "new": "Back of pack teaser:",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "reworded",
+          "old": "8 g of protein per 55 g serving.",
+          "new": "Each 55 g serving has 8 g of protein.",
+          "similarity": 0.9745467305183411,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "190 calories per serving.",
+          "new": "170 calories per serving.",
+          "similarity": 0.9597873091697693,
+          "reason": "numbers/dates differ (old: 190 | new: 170)"
+        },
+        {
+          "label": "reworded",
+          "old": "No artificial flavors.",
+          "new": "Made without artificial flavors.",
+          "similarity": 0.9589454531669617,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Scan the code for the full nutrition table.",
+          "new": "Scan the QR code to see the full nutrition information.",
+          "similarity": 0.9071071147918701,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "removed",
+          "old": "Made in a facility that processes tree nuts.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Now with chia seeds.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "190 calories per serving.",
+        "new": "170 calories per serving.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Made in a facility that processes tree nuts.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Now with chia seeds.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "No artificial flavors.",
+        "new": "Made without artificial flavors.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "8 g of protein per 55 g serving.",
+        "new": "Each 55 g serving has 8 g of protein.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Scan the code for the full nutrition table.",
+        "new": "Scan the QR code to see the full nutrition information.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "sales_proposal_v7",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 4,
+        "unchanged": 11
+      },
+      "word_diff_lines": 14,
+      "pairs": [
+        {
+          "label": "unchanged",
+          "old": "[Sample data: fictional proposal from Bramble Analytics to Cedar Grove Retail]",
+          "new": "[Sample data: fictional proposal from Bramble Analytics to Cedar Grove Retail]",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Proposal: demand forecasting for Cedar Grove Retail",
+          "new": "Proposal: demand forecasting for Cedar Grove Retail",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Scope of work",
+          "new": "Scope of work",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Phase 1: audit of the current forecasting process, 3 weeks.",
+          "new": "Phase 1: audit of the current forecasting process, 3 weeks.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Phase 2: pilot forecast model for 2 product categories, 6 weeks.",
+          "new": "Phase 2: pilot forecast model for 2 product categories, 6 weeks.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Pricing",
+          "new": "Pricing",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Total project fee: $58,000, invoiced monthly.",
+          "new": "Total project fee: $58,000, invoiced monthly.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Timeline",
+          "new": "Timeline",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Pilot results presented: March 30, 2026.",
+          "new": "Pilot results presented: March 30, 2026.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Final delivery: May 29, 2026.",
+          "new": "Final delivery: May 29, 2026.",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "unchanged",
+          "old": "Assumptions",
+          "new": "Assumptions",
+          "similarity": 1.0,
+          "reason": "identical text"
+        },
+        {
+          "label": "changed",
+          "old": "Payment terms: 50% upfront, 50% on final delivery.",
+          "new": "Payment terms: 40% upfront, 60% on final delivery.",
+          "similarity": 0.9875041246414185,
+          "reason": "numbers/dates differ (old: 50%, 50% | new: 40%, 60%)"
+        },
+        {
+          "label": "changed",
+          "old": "Deliverables: audit report, pilot model, rollout playbook, 2 training sessions.",
+          "new": "Deliverables: audit report, pilot model, rollout playbook.",
+          "similarity": 0.9672520756721497,
+          "reason": "numbers/dates differ (old: 2 | new: none)"
+        },
+        {
+          "label": "reworded",
+          "old": "Cedar Grove provides historical sales data within 5 business days of kickoff.",
+          "new": "Historical sales data will be supplied by Cedar Grove within 5 business days of kickoff.",
+          "similarity": 0.9650781154632568,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "One review cycle per deliverable, additional cycles billed hourly.",
+          "new": "Each deliverable includes one review cycle; extra review cycles are billed hourly.",
+          "similarity": 0.9612174034118652,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Project start: February 2, 2026.",
+          "new": "Start date: February 2, 2026.",
+          "similarity": 0.9176845550537109,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Travel costs billed at cost, capped at $2,000.",
+          "new": "Travel expenses passed through at cost with a $2,000 cap.",
+          "similarity": 0.9028913378715515,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "removed",
+          "old": "Phase 3: rollout support and training for the merchandising team, 4 weeks.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Also included: an executive dashboard for weekly forecast review, delivered with the pilot model.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Phase 3: rollout support and training for the merchandising team, 4 weeks.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Deliverables: audit report, pilot model, rollout playbook, 2 training sessions.",
+        "new": "Deliverables: audit report, pilot model, rollout playbook.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Payment terms: 50% upfront, 50% on final delivery.",
+        "new": "Payment terms: 40% upfront, 60% on final delivery.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "",
+        "new": "Also included: an executive dashboard for weekly forecast review, delivered with the pilot model.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Travel costs billed at cost, capped at $2,000.",
+        "new": "Travel expenses passed through at cost with a $2,000 cap.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Project start: February 2, 2026.",
+        "new": "Start date: February 2, 2026.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Cedar Grove provides historical sales data within 5 business days of kickoff.",
+        "new": "Historical sales data will be supplied by Cedar Grove within 5 business days of kickoff.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "One review cycle per deliverable, additional cycles billed hourly.",
+        "new": "Each deliverable includes one review cycle; extra review cycles are billed hourly.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      }
+    ]
+  }
+]

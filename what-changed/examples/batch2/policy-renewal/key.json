@@ -1,0 +1,143 @@
+[
+  {
+    "name": "car-cover",
+    "rows": [
+      {
+        "old": "Glass cover includes replacement windshields.",
+        "new": "Glass cover excludes replacement windshields.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "The accident excess is $200.",
+        "new": "The accident excess is $500.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "The insurer shall provide a courtesy vehicle.",
+        "new": "The insurer may provide a courtesy vehicle.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Report theft to the police promptly.",
+        "new": "Promptly report any theft to the police.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Keep receipts for repairs.",
+        "new": "Retain the receipts from any repairs.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Roadside assistance is included.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Claims involving an unlisted driver are excluded.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "home-cover",
+    "rows": [
+      {
+        "old": "Water damage includes gradual pipe leaks.",
+        "new": "Water damage excludes gradual pipe leaks.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Contents cover is limited to $50000.",
+        "new": "Contents cover is limited to $30000.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Report loss within 30 days.",
+        "new": "Report loss within 3 days.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Lock all external doors when leaving.",
+        "new": "When leaving, lock every external door.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Store photographs of valuable belongings.",
+        "new": "Keep photographs of your valuable belongings.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Emergency accommodation is covered.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "The property must be inspected weekly when empty.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "travel-cover",
+    "rows": [
+      {
+        "old": "Medical cover includes mountain rescue.",
+        "new": "Medical cover excludes mountain rescue.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Baggage cover is limited to $2000.",
+        "new": "Baggage cover is limited to $800.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "The insurer shall pay a delayed-flight allowance.",
+        "new": "The insurer may pay a delayed-flight allowance.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Carry a copy of the policy while travelling.",
+        "new": "When travelling, carry the policy copy.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Save tickets for your claim.",
+        "new": "Keep your tickets to support a claim.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Cancellation due to transport strikes is covered.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Claims for trips booked after a weather warning are excluded.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  }
+]

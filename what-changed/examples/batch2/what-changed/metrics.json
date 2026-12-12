@@ -1,0 +1,13 @@
+{
+  "changes": 18,
+  "caught": 18,
+  "recall": 1.0,
+  "same": 16,
+  "false_alarms": 1,
+  "false_alarm_rate": 0.0625,
+  "review": 19,
+  "word_diff": 59,
+  "numeric": 8,
+  "numeric_caught": 8,
+  "passed": true
+}

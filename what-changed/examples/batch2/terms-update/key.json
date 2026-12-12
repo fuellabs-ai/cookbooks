@@ -1,0 +1,143 @@
+[
+  {
+    "name": "app-terms",
+    "rows": [
+      {
+        "old": "We shall delete your activity history when you close the account.",
+        "new": "We may delete your activity history when you close the account.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Account cancellation takes effect within 30 days.",
+        "new": "Account cancellation takes effect within 3 days.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "The service does not renew automatically.",
+        "new": "The service renews automatically.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "You can download a copy of your account records.",
+        "new": "A copy of your account records is available for download.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Contact the help desk to report a problem.",
+        "new": "Report a problem by contacting the help desk.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Your messages remain private.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "We share activity with advertising partners.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "streaming",
+    "rows": [
+      {
+        "old": "The monthly subscription costs $8.",
+        "new": "The monthly subscription costs $12.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "You may cancel at any time without a cancellation charge.",
+        "new": "You may cancel at any time with a cancellation charge.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "The household plan includes offline downloads.",
+        "new": "The household plan excludes offline downloads.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Playback can be paused whenever you like.",
+        "new": "You can pause playback at any time.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Use the account menu to change your password.",
+        "new": "Your password can be changed in the account menu.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Unused gift credit is refundable.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Disputes must be resolved through private arbitration.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "bank-terms",
+    "rows": [
+      {
+        "old": "The monthly account fee is capped at $5.",
+        "new": "The monthly account fee has no cap.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Dispute a transaction within 30 days.",
+        "new": "Dispute a transaction within 3 days.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "The bank shall notify you before a fee increase.",
+        "new": "The bank may notify you before a fee increase.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "You can view your statements in the account portal.",
+        "new": "Your statements are available to view in the account portal.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Keep your access code confidential.",
+        "new": "Your access code must be kept confidential.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "The first replacement card is free.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Dormant accounts incur a $10 monthly charge.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  }
+]

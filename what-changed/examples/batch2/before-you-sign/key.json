@@ -1,0 +1,137 @@
+[
+  {
+    "name": "creator-deal",
+    "rows": [
+      {
+        "old": "Usage rights last 6 months and cover organic posts only.",
+        "new": "Usage rights are perpetual and include paid advertisements.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Exclusivity covers the same product category.",
+        "new": "Exclusivity covers any competing brand.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "The brand shall obtain approval before editing the work.",
+        "new": "The brand may obtain approval before editing the work.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Send the finished files to the campaign manager.",
+        "new": "The finished files should be sent to the campaign manager.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "The creator retains copyright in the work.",
+        "new": "Copyright in the work remains with the creator.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Travel expenses are reimbursed.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "The creator must attend a launch event without an additional fee.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "saas-order-form",
+    "rows": [
+      {
+        "old": "The renewal price increase is capped at 5%.",
+        "new": "The renewal price increase has no cap.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Renewal requires the customer to opt in.",
+        "new": "Renewal is automatic unless the customer opts out.",
+        "kind": "changed",
+        "numeric": false
+      },
+      {
+        "old": "Termination requires 30 days of notice.",
+        "new": "Termination requires 90 days of notice.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Invoices are sent to the billing contact.",
+        "new": "The billing contact receives the invoices.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "Support requests go through the customer portal.",
+        "new": "Use the customer portal to submit support requests.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "A named implementation manager is included.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "Additional storage is billed separately.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  },
+  {
+    "name": "agency-sow",
+    "rows": [
+      {
+        "old": "The fee includes 2 rounds of revisions.",
+        "new": "The fee includes reasonable revisions until approval.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "Payment is 50% upfront and the balance on final delivery.",
+        "new": "Payment is due on final delivery.",
+        "kind": "changed",
+        "numeric": true
+      },
+      {
+        "old": "A kill fee of $900 applies if the project is canceled.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false
+      },
+      {
+        "old": "Supply the assets before the kickoff meeting.",
+        "new": "Before the kickoff meeting, supply the assets.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "The agency delivers editable source files.",
+        "new": "Editable source files are delivered by the agency.",
+        "kind": "same",
+        "numeric": false
+      },
+      {
+        "old": "",
+        "new": "The client may suspend the project indefinitely.",
+        "kind": "added",
+        "numeric": false
+      }
+    ]
+  }
+]

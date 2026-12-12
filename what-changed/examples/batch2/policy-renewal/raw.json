@@ -1,0 +1,373 @@
+[
+  {
+    "sample": "car-cover",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "The insurer shall provide a courtesy vehicle.",
+          "new": "The insurer may provide a courtesy vehicle.",
+          "similarity": 0.9735602736473083,
+          "reason": "numbers/dates differ (old: none | new: May)"
+        },
+        {
+          "label": "changed",
+          "old": "The accident excess is $200.",
+          "new": "The accident excess is $500.",
+          "similarity": 0.9625970125198364,
+          "reason": "numbers/dates differ (old: $200 | new: $500)"
+        },
+        {
+          "label": "reworded",
+          "old": "Glass cover includes replacement windshields.",
+          "new": "Glass cover excludes replacement windshields.",
+          "similarity": 0.9547765254974365,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Report theft to the police promptly.",
+          "new": "Promptly report any theft to the police.",
+          "similarity": 0.9481088519096375,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Keep receipts for repairs.",
+          "new": "Retain the receipts from any repairs.",
+          "similarity": 0.9204649925231934,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "removed",
+          "old": "Roadside assistance is included.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Claims involving an unlisted driver are excluded.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Glass cover includes replacement windshields.",
+        "new": "Glass cover excludes replacement windshields.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "The accident excess is $200.",
+        "new": "The accident excess is $500.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "The insurer shall provide a courtesy vehicle.",
+        "new": "The insurer may provide a courtesy vehicle.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Report theft to the police promptly.",
+        "new": "Promptly report any theft to the police.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Keep receipts for repairs.",
+        "new": "Retain the receipts from any repairs.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Roadside assistance is included.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Claims involving an unlisted driver are excluded.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "home-cover",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "reworded",
+          "old": "Lock all external doors when leaving.",
+          "new": "When leaving, lock every external door.",
+          "similarity": 0.9680533409118652,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Store photographs of valuable belongings.",
+          "new": "Keep photographs of your valuable belongings.",
+          "similarity": 0.9670900106430054,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Water damage includes gradual pipe leaks.",
+          "new": "Water damage excludes gradual pipe leaks.",
+          "similarity": 0.9661341905593872,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "Contents cover is limited to $50000.",
+          "new": "Contents cover is limited to $30000.",
+          "similarity": 0.9540315866470337,
+          "reason": "numbers/dates differ (old: $50000 | new: $30000)"
+        },
+        {
+          "label": "changed",
+          "old": "Report loss within 30 days.",
+          "new": "Report loss within 3 days.",
+          "similarity": 0.9480671882629395,
+          "reason": "numbers/dates differ (old: 30 | new: 3)"
+        },
+        {
+          "label": "removed",
+          "old": "Emergency accommodation is covered.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "The property must be inspected weekly when empty.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Water damage includes gradual pipe leaks.",
+        "new": "Water damage excludes gradual pipe leaks.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Contents cover is limited to $50000.",
+        "new": "Contents cover is limited to $30000.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Report loss within 30 days.",
+        "new": "Report loss within 3 days.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Lock all external doors when leaving.",
+        "new": "When leaving, lock every external door.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Store photographs of valuable belongings.",
+        "new": "Keep photographs of your valuable belongings.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Emergency accommodation is covered.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "The property must be inspected weekly when empty.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "travel-cover",
+    "response": {
+      "counts": {
+        "changed": 3,
+        "added": 0,
+        "removed": 0,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "Baggage cover is limited to $2000.",
+          "new": "Baggage cover is limited to $800.",
+          "similarity": 0.9723155498504639,
+          "reason": "numbers/dates differ (old: $2000 | new: $800)"
+        },
+        {
+          "label": "changed",
+          "old": "The insurer shall pay a delayed-flight allowance.",
+          "new": "The insurer may pay a delayed-flight allowance.",
+          "similarity": 0.971655011177063,
+          "reason": "numbers/dates differ (old: none | new: May)"
+        },
+        {
+          "label": "reworded",
+          "old": "Medical cover includes mountain rescue.",
+          "new": "Medical cover excludes mountain rescue.",
+          "similarity": 0.9518089890480042,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Carry a copy of the policy while travelling.",
+          "new": "When travelling, carry the policy copy.",
+          "similarity": 0.9472188949584961,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Save tickets for your claim.",
+          "new": "Keep your tickets to support a claim.",
+          "similarity": 0.930056631565094,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "Cancellation due to transport strikes is covered.",
+          "new": "Claims for trips booked after a weather warning are excluded.",
+          "similarity": 0.757996141910553,
+          "reason": "related but sim 0.76 < 0.85"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Medical cover includes mountain rescue.",
+        "new": "Medical cover excludes mountain rescue.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Baggage cover is limited to $2000.",
+        "new": "Baggage cover is limited to $800.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "The insurer shall pay a delayed-flight allowance.",
+        "new": "The insurer may pay a delayed-flight allowance.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Carry a copy of the policy while travelling.",
+        "new": "When travelling, carry the policy copy.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Save tickets for your claim.",
+        "new": "Keep your tickets to support a claim.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Cancellation due to transport strikes is covered.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Claims for trips booked after a weather warning are excluded.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  }
+]

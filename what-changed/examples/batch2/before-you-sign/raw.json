@@ -1,0 +1,365 @@
+[
+  {
+    "sample": "creator-deal",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "The brand shall obtain approval before editing the work.",
+          "new": "The brand may obtain approval before editing the work.",
+          "similarity": 0.9806956052780151,
+          "reason": "numbers/dates differ (old: none | new: May)"
+        },
+        {
+          "label": "reworded",
+          "old": "Send the finished files to the campaign manager.",
+          "new": "The finished files should be sent to the campaign manager.",
+          "similarity": 0.9670901894569397,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "The creator retains copyright in the work.",
+          "new": "Copyright in the work remains with the creator.",
+          "similarity": 0.9361360669136047,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Exclusivity covers the same product category.",
+          "new": "Exclusivity covers any competing brand.",
+          "similarity": 0.9175345301628113,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "Usage rights last 6 months and cover organic posts only.",
+          "new": "Usage rights are perpetual and include paid advertisements.",
+          "similarity": 0.8267529606819153,
+          "reason": "numbers/dates differ (old: 6 | new: none)"
+        },
+        {
+          "label": "removed",
+          "old": "Travel expenses are reimbursed.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "The creator must attend a launch event without an additional fee.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "Usage rights last 6 months and cover organic posts only.",
+        "new": "Usage rights are perpetual and include paid advertisements.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Exclusivity covers the same product category.",
+        "new": "Exclusivity covers any competing brand.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "The brand shall obtain approval before editing the work.",
+        "new": "The brand may obtain approval before editing the work.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Send the finished files to the campaign manager.",
+        "new": "The finished files should be sent to the campaign manager.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "The creator retains copyright in the work.",
+        "new": "Copyright in the work remains with the creator.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Travel expenses are reimbursed.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "The creator must attend a launch event without an additional fee.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "saas-order-form",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 3,
+        "unchanged": 0
+      },
+      "word_diff_lines": 12,
+      "pairs": [
+        {
+          "label": "changed",
+          "old": "Termination requires 30 days of notice.",
+          "new": "Termination requires 90 days of notice.",
+          "similarity": 0.9764947891235352,
+          "reason": "numbers/dates differ (old: 30 | new: 90)"
+        },
+        {
+          "label": "reworded",
+          "old": "Invoices are sent to the billing contact.",
+          "new": "The billing contact receives the invoices.",
+          "similarity": 0.9245827198028564,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Support requests go through the customer portal.",
+          "new": "Use the customer portal to submit support requests.",
+          "similarity": 0.9233744144439697,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "Renewal requires the customer to opt in.",
+          "new": "Renewal is automatic unless the customer opts out.",
+          "similarity": 0.910506010055542,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "The renewal price increase is capped at 5%.",
+          "new": "The renewal price increase has no cap.",
+          "similarity": 0.8816772103309631,
+          "reason": "numbers/dates differ (old: 5% | new: none)"
+        },
+        {
+          "label": "removed",
+          "old": "A named implementation manager is included.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "Additional storage is billed separately.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "The renewal price increase is capped at 5%.",
+        "new": "The renewal price increase has no cap.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Renewal requires the customer to opt in.",
+        "new": "Renewal is automatic unless the customer opts out.",
+        "kind": "changed",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Termination requires 30 days of notice.",
+        "new": "Termination requires 90 days of notice.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Invoices are sent to the billing contact.",
+        "new": "The billing contact receives the invoices.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "Support requests go through the customer portal.",
+        "new": "Use the customer portal to submit support requests.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "A named implementation manager is included.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "Additional storage is billed separately.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  },
+  {
+    "sample": "agency-sow",
+    "response": {
+      "counts": {
+        "changed": 2,
+        "added": 1,
+        "removed": 1,
+        "reworded": 2,
+        "unchanged": 0
+      },
+      "word_diff_lines": 10,
+      "pairs": [
+        {
+          "label": "reworded",
+          "old": "Supply the assets before the kickoff meeting.",
+          "new": "Before the kickoff meeting, supply the assets.",
+          "similarity": 0.9667255282402039,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "reworded",
+          "old": "The agency delivers editable source files.",
+          "new": "Editable source files are delivered by the agency.",
+          "similarity": 0.9456503391265869,
+          "reason": "same meaning, different words"
+        },
+        {
+          "label": "changed",
+          "old": "The fee includes 2 rounds of revisions.",
+          "new": "The fee includes reasonable revisions until approval.",
+          "similarity": 0.9242082834243774,
+          "reason": "numbers/dates differ (old: 2 | new: none)"
+        },
+        {
+          "label": "changed",
+          "old": "Payment is 50% upfront and the balance on final delivery.",
+          "new": "Payment is due on final delivery.",
+          "similarity": 0.8971487283706665,
+          "reason": "numbers/dates differ (old: 50% | new: none)"
+        },
+        {
+          "label": "removed",
+          "old": "A kill fee of $900 applies if the project is canceled.",
+          "new": null,
+          "similarity": null,
+          "reason": "no close match in new"
+        },
+        {
+          "label": "added",
+          "old": null,
+          "new": "The client may suspend the project indefinitely.",
+          "similarity": null,
+          "reason": "no close match in old"
+        }
+      ],
+      "threshold": 0.85,
+      "floor": 0.74,
+      "token_limit": 512,
+      "summaries_enabled": false
+    },
+    "grades": [
+      {
+        "old": "The fee includes 2 rounds of revisions.",
+        "new": "The fee includes reasonable revisions until approval.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "Payment is 50% upfront and the balance on final delivery.",
+        "new": "Payment is due on final delivery.",
+        "kind": "changed",
+        "numeric": true,
+        "flagged": true,
+        "number_caught": true
+      },
+      {
+        "old": "A kill fee of $900 applies if the project is canceled.",
+        "new": "",
+        "kind": "removed",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      },
+      {
+        "old": "Supply the assets before the kickoff meeting.",
+        "new": "Before the kickoff meeting, supply the assets.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "The agency delivers editable source files.",
+        "new": "Editable source files are delivered by the agency.",
+        "kind": "same",
+        "numeric": false,
+        "flagged": false,
+        "number_caught": null
+      },
+      {
+        "old": "",
+        "new": "The client may suspend the project indefinitely.",
+        "kind": "added",
+        "numeric": false,
+        "flagged": true,
+        "number_caught": null
+      }
+    ]
+  }
+]

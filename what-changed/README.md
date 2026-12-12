@@ -2,7 +2,19 @@
 
 # What really changed in v2?
 
-![What really changed in v2?](card.png)
+HobbyLM-Embed caught **18 of 18** planted meaning changes in the frozen document-revision test. Read every important clause; similarity can miss a small-word change.
+
+Tested with Python 3.12. Use the pinned `requirements.txt`.
+
+## Models
+
+| Model | Role | Get it |
+| --- | --- | --- |
+| HobbyLM-Embed 140M | Pairs clauses; deterministic rules check numbers and claim words | [Hugging Face](https://huggingface.co/harims95/hobbylm-embed-140m) |
+
+No language model is enabled. No helper passed the retained summary check.
+
+The model revision is pinned in `what_changed.py`. This similarity task embeds plain text without prompt prefixes.
 
 For marketers, store owners and account managers: compare two versions of a document and see only what changed in meaning.
 
@@ -621,3 +633,40 @@ HARD CASES: examples/npd_product_brief/hard_cases.csv
    new: (empty, clause removed)
 accuracy: 8/8 = 100%
 ```
+
+
+## Batch 2: Document revisions
+
+[Samples, frozen keys and results](examples/batch2/what-changed). HobbyLM-Embed caught 18 of 18 planted meaning changes. Same-meaning false alarms 1/16; review items 19 vs word diff 59; numeric catches 8/8. Ship gate: PASS. No original measurements changed.
+
+
+## Batch 2: Terms updates
+
+[Samples, frozen keys and results](examples/batch2/terms-update). HobbyLM-Embed caught 14 of 15 planted meaning changes. Same-meaning false alarms 0/6; review items 14 vs word diff 36; numeric catches 3/3. Ship gate: PASS. No original measurements changed.
+
+
+## Batch 2: Signing step
+
+[Samples, frozen keys and results](examples/batch2/before-you-sign). HobbyLM-Embed caught 12 of 14 planted meaning changes. Same-meaning false alarms 0/6; review items 12 vs word diff 34; numeric catches 5/5. Ship gate: PASS. No original measurements changed.
+
+
+## Batch 2: Insurance renewals
+
+[Samples, frozen keys and results](examples/batch2/policy-renewal). HobbyLM-Embed caught 12 of 15 planted meaning changes. Same-meaning false alarms 0/6; review items 11 vs word diff 36; numeric catches 4/4. Ship gate: PASS. No original measurements changed.
+
+
+## Full family measurements and limits
+
+| Variant | Meaning changes caught | Same-meaning false alarms | Frozen gate |
+| --- | --- | --- | --- |
+| what-changed | 18/18 | 1/16 | PASS |
+| terms-update | 14/15 | 0/6 | PASS |
+| before-you-sign | 12/14 | 0/6 | PASS |
+| policy-renewal | 12/15 | 0/6 | PASS |
+
+The US spelling reruns for signing and renewal were frozen before inference on December 12, 2026. The other two tests retain the December 11 samples. No thresholds or scoring rules changed. All samples are fictional. No reading-time claim is made.
+
+
+## Smoke test
+
+After installing `requirements.txt`, run `python smoke_test.py`. It loads the pinned public weights on CPU, checks identical text and an independently written price edit, then compares all four original sample pairs.
